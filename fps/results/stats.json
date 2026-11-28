@@ -1,7 +1,7 @@
 {
- "collected": "2026-11-27T16:36:41Z",
+ "collected": "2026-11-28T15:28:04Z",
  "channel": {
-  "viewCount": "817",
+  "viewCount": "822",
   "subscriberCount": "8",
   "hiddenSubscriberCount": false,
   "videoCount": "75"
@@ -77,10 +77,10 @@
    "published": "2026-11-10T15:00:07Z",
    "privacy": "public",
    "seconds": 1907,
-   "views": 33,
+   "views": 34,
    "likes": 2,
    "comments": 0,
-   "like_rate": 0.0606
+   "like_rate": 0.0588
   },
   {
    "id": "g1tm4quo7HU",
@@ -1082,7 +1082,7 @@
    "published": "2026-11-26T01:30:13Z",
    "privacy": "public",
    "seconds": 46,
-   "views": 3,
+   "views": 4,
    "likes": 0,
    "comments": 0,
    "like_rate": 0.0
@@ -1112,7 +1112,7 @@
    "published": "2026-11-25T17:30:27Z",
    "privacy": "public",
    "seconds": 60,
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "comments": 0,
    "like_rate": 0.0
