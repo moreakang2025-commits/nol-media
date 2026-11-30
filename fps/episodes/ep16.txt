@@ -1,6 +1,7 @@
 TITLE: My Daughter-in-Law Said Put My Old Dog Down Before Christmas. She Never Asked Why He Has No Teeth.
 THUMB_TOP: PUT THAT DOG DOWN!
 THUMB_BOTTOM: HE HAS NO TEETH...
+THUMB_LIB: dog_vet
 THUMB_PROMPT: Dramatic scene in a warm farmhouse kitchen with butter-yellow walls and a few Christmas decorations at night. On the left third, an 81-year-old man with thick white hair, bushy white eyebrows and a red plaid flannel shirt sits at a wooden table looking straight at the viewer, calm and quietly fierce, one hand resting on the head of an old golden retriever with a gray muzzle and a worn red collar lying at his feet. In soft focus on the right, a 40-year-old woman with sleek blond hair in a white sweater points angrily down at the dog, mouth open, a little girl in a pink sweater behind her looking scared. Strong contrast, warm light on the old man and the dog, empty dark space in the upper right. No readable text.
 VOICE_STYLE: This is an audio drama for older American listeners. Natural and intimate, like a true story told on a porch, with tension, warmth and a little bite. Never rushed.
 TAGS: senior stories, old dog story, daughter-in-law, grandpa story, golden retriever, dog loyalty, granddaughter, family drama, audio story, christmas story

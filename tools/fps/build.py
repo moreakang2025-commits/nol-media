@@ -55,7 +55,10 @@ def thumbnail(ep, refs, out):
     rf = IM.refs_for(prompt, ep["cast"], refs)
     im = IM.generate(prompt, rf, tag="thumb")
     if im is None:   # Gemini and Pollinations both failed: use the closest existing library picture, never a blank card
-        iid = FB.nearest_library(prompt, os.path.join(LB.LIB, "library.txt"), os.path.join(LB.LIB, "img"))
+        imgdir = os.path.join(LB.LIB, "img")
+        own = ep.get("thumb_lib", "").split() + [i for it in ep["items"] if it["kind"] == "shot" for i in (it.get("lib") or [])]
+        own = [i for i in own if os.path.exists(os.path.join(imgdir, i + ".jpg"))]   # prefer THUMB_LIB, then the episode's own pictures
+        iid = own[0] if own else FB.nearest_library(prompt, os.path.join(LB.LIB, "library.txt"), imgdir)
         if iid: im = Image.open(os.path.join(LB.LIB, "img", iid + ".jpg")).convert("RGB"); print(f"[thumb] library fallback {iid}", flush=True)
     if im is None: im = Image.new("RGB", (1344, 768), (40, 30, 30))
     im = cover(im, 1280, 720).convert("RGBA")
