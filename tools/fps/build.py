@@ -53,7 +53,11 @@ def end_card(im):
 def thumbnail(ep, refs, out):
     prompt = ep.get("thumb_prompt", "") + " Any printed text on objects (tickets, papers, signs) is out of focus and unreadable."
     rf = IM.refs_for(prompt, ep["cast"], refs)
-    im = IM.generate(prompt, rf, tag="thumb") or Image.new("RGB", (1344, 768), (40, 30, 30))
+    im = IM.generate(prompt, rf, tag="thumb")
+    if im is None:   # Gemini and Pollinations both failed: use the closest existing library picture, never a blank card
+        iid = FB.nearest_library(prompt, os.path.join(LB.LIB, "library.txt"), os.path.join(LB.LIB, "img"))
+        if iid: im = Image.open(os.path.join(LB.LIB, "img", iid + ".jpg")).convert("RGB"); print(f"[thumb] library fallback {iid}", flush=True)
+    if im is None: im = Image.new("RGB", (1344, 768), (40, 30, 30))
     im = cover(im, 1280, 720).convert("RGBA")
     g = Image.new("L", (1280, 720), 0); d = ImageDraw.Draw(g)
     for x in range(1280):   # darken the right side where the words go
