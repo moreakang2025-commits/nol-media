@@ -1,7 +1,7 @@
 {
- "collected": "2026-11-29T15:29:52Z",
+ "collected": "2026-11-30T19:05:21Z",
  "channel": {
-  "viewCount": "824",
+  "viewCount": "826",
   "subscriberCount": "8",
   "hiddenSubscriberCount": false,
   "videoCount": "75"
@@ -227,10 +227,10 @@
    "published": "2026-11-12T15:00:09Z",
    "privacy": "public",
    "seconds": 845,
-   "views": 50,
+   "views": 52,
    "likes": 3,
    "comments": 0,
-   "like_rate": 0.06
+   "like_rate": 0.0577
   },
   {
    "id": "ehxvRBDuiFo",
@@ -752,7 +752,7 @@
    "published": "2026-11-19T15:00:08Z",
    "privacy": "public",
    "seconds": 901,
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "comments": 0,
    "like_rate": 0.0
@@ -1133,6 +1133,51 @@
    "like_rate": null
   },
   {
+   "id": "njImyvMpDCE",
+   "ep": "ep16",
+   "kind": "s1",
+   "theme": "B",
+   "publish_at": "2026-12-02T01:30:00Z",
+   "title": "My Daughter-in-Law Said Put My Dog Down #Shorts",
+   "published": "2026-11-30T08:41:19Z",
+   "privacy": "private",
+   "seconds": 51,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "like_rate": null
+  },
+  {
+   "id": "I50lBhaI_YU",
+   "ep": "ep16",
+   "kind": "s4",
+   "theme": "B",
+   "publish_at": "2026-12-02T17:30:00Z",
+   "title": "My Daughter-in-Law Lied At The Dog Hearing #Shorts",
+   "published": "2026-11-30T08:41:21Z",
+   "privacy": "private",
+   "seconds": 40,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "like_rate": null
+  },
+  {
+   "id": "iIeb9Fi48RM",
+   "ep": "ep16",
+   "kind": "long",
+   "theme": "B",
+   "publish_at": "2026-12-01T15:00:00Z",
+   "title": "My Daughter-in-Law Said Put My Old Dog Down Before Christmas. She Never Asked Why He Has No Teeth.",
+   "published": "2026-11-30T08:39:09Z",
+   "privacy": "private",
+   "seconds": 924,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "like_rate": null
+  },
+  {
    "id": "BvOMdoRBCP8",
    "ep": "sh001",
    "kind": "solo",
@@ -1146,6 +1191,36 @@
    "likes": 0,
    "comments": 0,
    "like_rate": 0.0
+  },
+  {
+   "id": "shdQxrYtv1Q",
+   "ep": "sh002",
+   "kind": "solo",
+   "theme": "A",
+   "publish_at": "2026-11-30T23:30:00Z",
+   "title": "My Daughter Said My Homemade Christmas Gifts Embarrass Her Kids. So I Showed Her Listing. #Shorts",
+   "published": "2026-11-30T08:21:29Z",
+   "privacy": "private",
+   "seconds": 68,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "like_rate": null
+  },
+  {
+   "id": "E8YnhoKaSYQ",
+   "ep": "sh003",
+   "kind": "solo",
+   "theme": "C",
+   "publish_at": "2026-12-01T23:30:00Z",
+   "title": "My Son Said The Homeless Kid Was Wearing My Stolen Watch. Then I Read The Pawn Ticket. #Shorts",
+   "published": "2026-11-30T08:23:36Z",
+   "privacy": "private",
+   "seconds": 63,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "like_rate": null
   }
  ],
  "analytics": {
