@@ -4,16 +4,104 @@
   "title": "Front Porch Stories",
   "handle": "@thefrontporchstoriestv",
   "country": "US",
-  "subscribers": "7",
+  "subscribers": "8",
   "keywords": "\"family drama\" \"revenge story\" \"senior stories\" inheritance \"daughter in law\" \"mother in law\" \"grandma stories\" \"audio stories\" \"family betrayal\" \"life lessons\""
  },
- "total": 89,
+ "total": 95,
  "by_privacy": {
-  "private": 24,
-  "public": 65
+  "private": 20,
+  "public": 75
  },
  "changed": [],
  "videos": [
+  {
+   "id": "vLiMQJsu2mc",
+   "title": "My Daughter Said Talk Normal, He Can't Hear #Shorts",
+   "privacy": "public",
+   "publishAt": null,
+   "published": "2026-11-26T01:30:13Z",
+   "duration": "PT46S"
+  },
+  {
+   "id": "BvOMdoRBCP8",
+   "title": "My Daughter-in-Law Said Count The Silverware Before The Homeless Man Leaves #Shorts",
+   "privacy": "public",
+   "publishAt": null,
+   "published": "2026-11-25T23:30:18Z",
+   "duration": "PT1M5S"
+  },
+  {
+   "id": "QafXRsXsX90",
+   "title": "My Daughter Toasted Me. I Took The Mic. #Shorts",
+   "privacy": "public",
+   "publishAt": null,
+   "published": "2026-11-25T17:30:27Z",
+   "duration": "PT1M"
+  },
+  {
+   "id": "VX6om1hMY_0",
+   "title": "My Daughter Said I'm Too Deaf To Decide #Shorts",
+   "privacy": "public",
+   "publishAt": null,
+   "published": "2026-11-25T01:30:32Z",
+   "duration": "PT37S"
+  },
+  {
+   "id": "pSxQZpKJ2A4",
+   "title": "My Daughter Talked Slow and Loud Because She Thought I Was Deaf. I Was a Court Reporter 41 Years.",
+   "privacy": "public",
+   "publishAt": null,
+   "published": "2026-11-24T15:00:19Z",
+   "duration": "PT13M36S"
+  },
+  {
+   "id": "rLnNaQjm39k",
+   "title": "I Cut Hair 44 Years. I Know A Fake Photo. #Shorts",
+   "privacy": "public",
+   "publishAt": null,
+   "published": "2026-11-24T01:30:33Z",
+   "duration": "PT56S"
+  },
+  {
+   "id": "JtXVisJALc8",
+   "title": "My Daughter-in-Law Told Him To Leave Town #Shorts",
+   "privacy": "public",
+   "publishAt": null,
+   "published": "2026-11-23T23:30:36Z",
+   "duration": "PT54S"
+  },
+  {
+   "id": "ITeNMR5ExG8",
+   "title": "My Daughter-in-Law Called My Boyfriend A Con Man #Shorts",
+   "privacy": "public",
+   "publishAt": null,
+   "published": "2026-11-23T20:30:23Z",
+   "duration": "PT48S"
+  },
+  {
+   "id": "FN2PxMB-XjY",
+   "title": "A Con Man Takes Your Money. He Paid Your Bill. #Shorts",
+   "privacy": "public",
+   "publishAt": null,
+   "published": "2026-11-23T17:30:11Z",
+   "duration": "PT52S"
+  },
+  {
+   "id": "hQYBH-5IHUo",
+   "title": "My Daughter-in-Law Showed the Church My Boyfriend's Mugshot. I Cut Hair 44 Years. Look at His Ears.",
+   "privacy": "public",
+   "publishAt": null,
+   "published": "2026-11-23T15:00:27Z",
+   "duration": "PT14M12S"
+  },
+  {
+   "id": "JPBNap8Eb5k",
+   "title": "My Daughter Grabbed My Notepad. Big Mistake. #Shorts",
+   "privacy": "private",
+   "publishAt": null,
+   "published": "2026-11-23T08:43:45Z",
+   "duration": "PT53S"
+  },
   {
    "id": "WICq3sSad8s",
    "title": "I Took The Microphone At The Talent Show #Shorts",
@@ -53,46 +141,6 @@
    "publishAt": null,
    "published": "2026-11-22T15:00:14Z",
    "duration": "PT14M47S"
-  },
-  {
-   "id": "FN2PxMB-XjY",
-   "title": "A Con Man Takes Your Money. He Paid Your Bill. #Shorts",
-   "privacy": "private",
-   "publishAt": "2026-11-23T17:30:00Z",
-   "published": "2026-11-22T08:34:35Z",
-   "duration": "PT52S"
-  },
-  {
-   "id": "rLnNaQjm39k",
-   "title": "I Cut Hair 44 Years. I Know A Fake Photo. #Shorts",
-   "privacy": "private",
-   "publishAt": "2026-11-24T01:30:00Z",
-   "published": "2026-11-22T08:34:32Z",
-   "duration": "PT56S"
-  },
-  {
-   "id": "JtXVisJALc8",
-   "title": "My Daughter-in-Law Told Him To Leave Town #Shorts",
-   "privacy": "private",
-   "publishAt": "2026-11-23T23:30:00Z",
-   "published": "2026-11-22T08:34:30Z",
-   "duration": "PT54S"
-  },
-  {
-   "id": "ITeNMR5ExG8",
-   "title": "My Daughter-in-Law Called My Boyfriend A Con Man #Shorts",
-   "privacy": "private",
-   "publishAt": "2026-11-23T20:30:00Z",
-   "published": "2026-11-22T08:34:28Z",
-   "duration": "PT48S"
-  },
-  {
-   "id": "hQYBH-5IHUo",
-   "title": "My Daughter-in-Law Showed the Church My Boyfriend's Mugshot. I Cut Hair 44 Years. Look at His Ears.",
-   "privacy": "private",
-   "publishAt": "2026-11-23T15:00:00Z",
-   "published": "2026-11-22T08:32:45Z",
-   "duration": "PT14M12S"
   },
   {
    "id": "TXgKjIDZrQw",
