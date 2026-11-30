@@ -1,0 +1,142 @@
+TITLE: My Daughter-in-Law Said Put My Old Dog Down Before Christmas. She Never Asked Why He Has No Teeth.
+THUMB_TOP: PUT THAT DOG DOWN!
+THUMB_BOTTOM: HE HAS NO TEETH...
+THUMB_PROMPT: Dramatic scene in a warm farmhouse kitchen with butter-yellow walls and a few Christmas decorations at night. On the left third, an 81-year-old man with thick white hair, bushy white eyebrows and a red plaid flannel shirt sits at a wooden table looking straight at the viewer, calm and quietly fierce, one hand resting on the head of an old golden retriever with a gray muzzle and a worn red collar lying at his feet. In soft focus on the right, a 40-year-old woman with sleek blond hair in a white sweater points angrily down at the dog, mouth open, a little girl in a pink sweater behind her looking scared. Strong contrast, warm light on the old man and the dog, empty dark space in the upper right. No readable text.
+VOICE_STYLE: This is an audio drama for older American listeners. Natural and intimate, like a true story told on a porch, with tension, warmth and a little bite. Never rushed.
+TAGS: senior stories, old dog story, daughter-in-law, grandpa story, golden retriever, dog loyalty, granddaughter, family drama, audio story, christmas story
+CAST Vernon | voice=Gacrux | style=an 81-year-old widower and retired railroad signalman from Iowa telling his own story, slow, dry, observant, gentle humor, steel underneath | look=lib:grandpa
+CAST Kristen | voice=Leda | style=a 40-year-old daughter-in-law, polished and sweet in public, cold, clipped and impatient in private | look=lib:dil
+CAST Kyle | voice=Orus | style=a 43-year-old son, tired, avoids conflict, ashamed, then finally firm | look=lib:son
+CAST Maisie | voice=Kore | style=a 9-year-old girl, small clear voice, scared at first, then very brave | look=lib:kidgirl
+CAST Hanley | voice=Charon | style=a 60-year-old township hearing officer, dry, fair, by-the-book, quietly moved | look=lib:lawyer
+CAST Joan | voice=Sulafat | style=a 68-year-old director of the county humane society, warm, plain-spoken, firm | look=lib:friend
+
+DESCRIPTION:
+My daughter-in-law pointed at my old golden retriever under the kitchen table and said, put that dog down before Christmas, or you won't see your granddaughter again. Then she told the county he bit her.
+
+She never once asked me why Biscuit eats his breakfast soaked in warm broth. Stay until the dog hearing at the township hall, when a nine-year-old girl stood up on a folding chair.
+
+Chapters
+{chapters}
+
+Has a dog ever been braver than the people around you? Tell me in the comments. I read every one.
+
+This story is a work of fiction for entertainment. Names, characters, places and events are fictional. Legal, veterinary and county details are simplified for the story and are not advice. Narration and visuals were made with the help of AI tools.
+
+#dogstory #seniorstories #audiostory
+END_DESCRIPTION
+
+## Before Christmas
+[LIB] bisc_insult dog_porch
+[SHORT] My Daughter-in-Law Said Put My Dog Down
+KRISTEN: That dog is old, he stinks, and he bit my daughter. Put him down before Christmas, Vernon, or you won't see Maisie again.
+VERNON: My daughter-in-law Kristen said that in my kitchen, pointing a manicured finger under the table at Biscuit, my thirteen-year-old golden retriever. My son Kyle stood by the door looking at his shoes.
+[LIB] bisc_broth place_kitchen_empty
+VERNON: Biscuit didn't even lift his head. He just thumped his tail once, the way he does for everybody, even people who want him dead.
+VERNON: What Kristen didn't know is that every morning I pour warm broth over Biscuit's food and let it soak ten minutes. Because since March, that old dog hasn't had a single front tooth in his head.
+[LIB] dog_gp_walk place_house_night
+VERNON: My name is Vernon Hale. I'm eighty-one. I spent forty years as a railroad signalman in Iowa, and a signalman learns one thing above everything else. You don't trust what somebody tells you. You trust what the signal shows. Pour yourself some coffee. This one's about a dog, a little girl, and a signal my daughter-in-law never thought to check.
+
+## Marlene's Yellow Kitchen
+[LIB] gp_young_couple place_kitchen_empty
+VERNON: My wife Marlene painted this kitchen butter yellow in nineteen seventy-nine. Said a kitchen should look like a sunrise. I've never had the heart to change it. She passed four years ago this January.
+[LIB] dog_window gp_funeral_photo
+VERNON: Biscuit was hers first. She found him at the county shelter, a skinny yellow pup nobody wanted, and she said, Vern, he picked me. After the funeral, Biscuit slept by her side of the bed for a month. Then he moved over to mine. We've been looking after each other ever since.
+[LIB] kids_homework dog_porch
+VERNON: And then there's Maisie. My only grandchild. Nine years old, freckles, and the worst knock-knock jokes in the state of Iowa. Since she was little, she's spent every other weekend at my place. Biscuit sleeps across her bedroom door like a furry speed bump. Nobody gets in or out without him knowing.
+[LIB] son_dil_whisper dil_brochures
+VERNON: Kristen never liked those weekends. She'd been leaving brochures on my counter since summer. Maple Crest Senior Living. Lovely place, Vernon. They don't allow pets, of course. I always set them face down under the fruit bowl.
+
+## The Letter From the County
+[LIB] bisc_letter dog_collar
+VERNON: Three days after Thanksgiving, a letter came from the township. A complaint had been filed. A dangerous dog. Biscuit. A hearing on December fourteenth at the township hall, and if the dog was found dangerous, he could be ordered destroyed.
+[LIB] bisc_letter gp_overhear
+VERNON: Attached was a copy of the complaint. Filed by Kristen Hale. On Thanksgiving Day, at the home of Vernon Hale, the dog attacked my nine-year-old daughter without warning. And there was a photo. A little forearm with two deep, red puncture wounds and a bandage half peeled back.
+[LIB] dog_vet dog_porch
+VERNON: I sat down hard at the table. Because I knew two things. Maisie was at my house on Thanksgiving for maybe three hours, and she never left my sight. And Biscuit could not have made those marks if he'd tried. Dr. Patel pulled both of his big fangs, and nine more teeth besides, on March fourteenth. I had the bill on my fridge. Eleven hundred and forty dollars.
+[LIB] gm_cellphone obj_phone_screen
+VERNON: I called Kyle. I said, son, your wife filed a lie with the county. He said, Dad, please. Don't make this harder. Just let the dog go. It's what's best for everybody. And he hung up before I could ask him who everybody was.
+
+## Step One
+[LIB] christmas_living dil_phone_porch
+VERNON: The next Sunday they came to help me put up the Christmas tree. Kristen's idea. She was very sweet that day. She brought cookies from a bakery. Then she stepped out onto my back porch to take a phone call, and she left the storm door open a crack.
+[LIB] dil_phone_porch gp_overhear
+[SHORT] My Daughter-in-Law Said The Dog Is Step One
+KRISTEN: The dog is step one, Tara. Once the dog's gone, he's got nothing keeping him in that house. He'll fall apart by January, my cousin at the clinic signs the doctor letter, and the house is listed by spring. Sixty-one thousand on the cards, Tara. It's gone. All of it.
+[LIB] gp_overhear bisc_broth
+VERNON: Tara is Kristen's sister. And sixty-one thousand dollars on the cards was news to me, and I'd bet my pension it was news to my son.
+VERNON: I didn't make a sound. Biscuit was lying at my feet by the half-built tree, and I reached down and found his ear. He leaned into my hand like he always does. Step one, she called him. Thirteen years of loyalty, and to her he was step one.
+[LIB] place_house_night dog_window
+VERNON: That night I couldn't sleep. So I did what a signalman does when a train's running wrong. I went looking for the signal.
+
+## The Purple Wall
+[LIB] bisc_photo gp_writing
+VERNON: I took that complaint photo to the drugstore and had them blow it up as big as a dinner plate. Then I sat at the kitchen table with Marlene's magnifying glass, the one she used for crossword puzzles, and I looked at the edges. Not the arm. The edges.
+[LIB] bisc_photo place_kitchen_empty
+VERNON: Behind that little arm was a wall. And the wall was purple. Not yellow. Purple. Kristen said that dog bit Maisie in my kitchen. There hasn't been a purple wall in my house in fifty years.
+[LIB] dog_bowl bisc_photo
+VERNON: And down in the corner of the picture, half cut off, there was a dog bowl. Pink plastic. Painted on the side, in curly white letters, a name. Duchess.
+VERNON: I knew Duchess. Duchess is a big, nervous, three-thousand-dollar doodle that belongs to Kristen's sister Tara. Who has, God help her, a purple kitchen. And who hosted Thanksgiving morning brunch, before they all drove over to my place for pie.
+
+## What Maisie Said
+[LIB] dog_porch bisc_maisie_confess
+VERNON: That Saturday was my weekend with Maisie. Kristen almost didn't send her. But Kyle dropped her off, and he didn't come in. Maisie walked straight past me and sat on the back step and put her face in Biscuit's fur and didn't say a word for a long time.
+[LIB] bisc_maisie_confess kids_drawing
+VERNON: I sat down next to her with two cups of cocoa. I didn't ask her anything. A signalman learns to wait for the light. And finally she said it, real small.
+[SHORT] My Granddaughter Said Mom Told Me To Lie
+MAISIE: Grandpa, it wasn't Biscuit. It was Duchess. At Aunt Tara's. Mom said if I told the truth, Aunt Tara's dog would get taken away. And she said if Biscuit's gone, you'll finally move closer to us. She said it was a good lie.
+[LIB] bisc_maisie_confess dog_reunion
+VERNON: I put my arm around her. I said, sweetheart, there's no such thing as a good lie about a dog who loves you. And then she said the thing that took the air out of me.
+MAISIE: Grandpa, does Mom know? About the pond?
+VERNON: I said, no, honey. Nobody knows about the pond. That's our secret. It's been our secret since March.
+MAISIE: Then I want to tell it. At the hearing. Biscuit kept our secret. I can keep my promise to him.
+
+## The Hearing
+[LIB] bisc_hall place_small_town
+VERNON: December fourteenth. The township hall, the old brick one by the grain elevator. I expected five people. There were sixty. Word gets around a small town when somebody wants to put down a dog, and half the people in those folding chairs had been scratching Biscuit's ears at the feed store for thirteen years.
+[LIB] bisc_hall dil_smirk
+VERNON: Kristen came in a white wool coat with a little red pin on it. A paw print. She's the chairwoman of the county humane society's Christmas gala, you see. And sitting in the second row was Joan Whitcomb, who has run that humane society for thirty years. Kristen waved to her like they were old friends.
+[LIB] bisc_dil_testify courtroom
+VERNON: Mister Hanley, the hearing officer, read the complaint out loud. Then Kristen stood up at the microphone and held up her phone with that photo, and her voice shook just right.
+KRISTEN: I love animals. Everyone here knows that. But that dog attacked my baby girl in my father-in-law's kitchen on Thanksgiving. He's old and he's unpredictable, and Vernon is too old to control him. I'm sorry. Somebody has to be the grown-up.
+[LIB] bisc_dil_testify gp_overhear
+VERNON: People murmured. A couple of folks looked at me with that sad, kind look you get after eighty. Then Hanley asked if the owner had anything to say. I stood up slow, with my folder, and Biscuit got up with me.
+
+## No Teeth
+[LIB] bisc_gp_folder dog_vet
+VERNON: Mister Hanley, I said. A signalman doesn't argue with people. He reads the signal. Here's three. And I laid them on his table one at a time.
+VERNON: Number one. Dr. Patel's dental record. March fourteenth. Both upper canines and both lower canines removed, nine more teeth besides. This dog cannot make a puncture wound. He eats his breakfast soaked in broth.
+[LIB] bisc_gp_folder bisc_photo
+VERNON: Number two. Her own photo, blown up. Look behind the arm. A purple wall. My kitchen is yellow, and has been since Jimmy Carter. And in the corner, a pink bowl that says Duchess. Duchess is her sister's dog. Tara's here tonight. Third row. Ask her what color her kitchen is.
+[LIB] dil_shocked bisc_hall
+VERNON: Every head in that hall turned to the third row. Tara looked at her lap and didn't say a word, which said everything.
+KRISTEN: That's ridiculous. That photo could be from anywhere. He's confused. He's eighty-one!
+VERNON: Then Hanley asked the question I was waiting for.
+HANLEY: Mister Hale, why did a healthy dog lose eleven teeth in one afternoon?
+[LIB] bisc_maisie_stands bisc_hall
+[SHORT] My Daughter-in-Law Lied At The Dog Hearing
+VERNON: And before I could answer, a little girl in a pink coat climbed up onto a folding chair in the fourth row, so she could see over the grown-ups.
+MAISIE: Because of me! It was March. I went out on Grandpa's pond when I wasn't supposed to, and the ice broke, and I went in. Biscuit came out on the ice and he grabbed my hood with his teeth and he held on. He held on till Grandpa got there. He broke his teeth on the ice, holding me. Mom, Biscuit didn't bite me. Biscuit saved me.
+[LIB] bisc_pond dog_vet
+VERNON: The hall went so quiet you could hear the radiator tick. I'd kept that secret nine months, because a scared little girl made me promise, and because Kristen would've used it to say I couldn't watch a child. Dr. Patel's record said it plain. Fractured canines, ice injury. He'd written it down. Signals don't lie.
+
+## The Truth Has Teeth
+[LIB] bisc_dil_exposed dil_exposed
+VERNON: Kristen stood there with that phone still in her hand. Mister Hanley took off his glasses.
+HANLEY: The complaint is dismissed. And Mrs. Hale, a false report to animal control is a misdemeanor in this county. I'm sending this file to the sheriff tonight.
+[LIB] friend_advice bisc_dil_exposed
+VERNON: Then Joan Whitcomb stood up in the second row. Thirty years running the humane society, and her voice didn't waver once.
+JOAN: Kristen, the gala raises money to keep old dogs alive. You tried to have one killed with a lie. Please leave the pin with me. You won't be chairing anything for us again.
+[LIB] dil_furious son_guilty
+VERNON: Kristen unpinned that little red paw print and set it on the table, and her hand was shaking for real this time. Then she turned to Kyle, waiting for him to fix it. And my son, who'd stood by my kitchen door looking at his shoes, finally looked up.
+KYLE: Sixty-one thousand on the cards, Kristen? The doctor letter? You lied about our daughter's arm. I'm done covering. Dad's not moving, and that dog is coming home with us for Christmas dinner.
+[LIB] bisc_son_hug dog_reunion
+VERNON: Then my son walked down that aisle and hugged me in front of sixty people, the way he used to when he was small. And Maisie climbed down off her chair and buried her face in Biscuit's neck, and that old dog, with no teeth and a gray muzzle, licked the tears right off her cheek.
+VERNON: Half the hall was crying. Hanley pretended he had something in his eye. I didn't pretend. Marlene picked that pup at the shelter. She always said, Vern, he picked me. Turns out he picked all of us.
+[LIB] bisc_gp_folder bisc_hall
+VERNON: Kristen was halfway to the door when I said the last thing I had to say.
+VERNON: He can't bite anymore, Kristen. He doesn't need to. The truth still has teeth.
+[LIB] bisc_end dog_porch
+VERNON: Christmas morning, Kyle and Maisie were at my yellow kitchen table at seven. Biscuit got a Christmas breakfast soaked in warm broth, and a bow on his collar that Maisie tied herself. Kristen is working things out with a lawyer and with the sheriff, in that order.
+VERNON: Here's what I learned. Old doesn't mean useless, and quiet doesn't mean blind. Before you call somebody dangerous, check the signal. If this story touched your heart, subscribe so you don't miss the next one.
+VERNON: And tell me in the comments, has a dog ever been braver than the people around you? Biscuit's asleep on my slippers. I read every one.
