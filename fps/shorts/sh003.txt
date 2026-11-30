@@ -1,0 +1,33 @@
+KIND: short
+TITLE: My Son Said The Homeless Kid Was Wearing My Stolen Watch. Then I Read The Pawn Ticket.
+VOICE_STYLE: A one-minute audio story for older American listeners. Natural and intimate, a little bite, quick but never rushed.
+TAGS: homeless young man, son, grandpa story, pawn shop, family drama, storytime, senior stories
+CAST Walter | voice=Gacrux | style=a 79-year-old widower and retired mailman from Michigan telling his own story, calm, dry, warm, steel underneath | look=lib:grandpa
+CAST Brent | voice=Orus | style=a 48-year-old son, loud, accusing, sure of himself, then caught | look=lib:son
+CAST Marcus | voice=Puck | style=a 22-year-old young man who has lived on the street, quiet, polite, shy | look=lib:youngman
+
+DESCRIPTION:
+My son burst into Sunday dinner shouting that the homeless kid who shovels my walk was wearing my stolen watch. He was. And I knew exactly how it got there.
+
+Who did the right thing for you when nobody was watching? Tell me in the comments.
+
+This story is a work of fiction for entertainment. Names, characters and events are fictional. Narration and visuals were made with the help of AI tools.
+
+#familydrama #homeless #storytime #shorts
+END_DESCRIPTION
+
+[LIB] son_angry ym_accused
+[SHORT] My Son Said The Homeless Kid Stole My Watch
+BRENT: Dad, that homeless kid is wearing your watch. Call the cops.
+[LIB] place_city_winter ym_fix_roof
+WALTER: My son said it at Sunday dinner. Marcus sleeps at the shelter and shovels my walk every morning at five. He never takes a dime.
+[LIB] ym_accused family_meeting
+WALTER: My late wife gave me that watch in 1971. It went missing in October, the week Brent borrowed my car.
+[LIB] obj_bills son_guilty
+WALTER: So I set a pawn ticket on the table. Gold watch, sixty dollars. Signed, Brent Miller.
+[LIB] ym_shelter_meal
+WALTER: Marcus saw it in the pawn shop window. He paid a hundred and eighty to get it back. Every dollar he had saved for a winter coat.
+MARCUS: I just wanted to give it back to you, sir.
+[LIB] ym_hug_gp
+WALTER: I put that watch on his wrist and left it there.
+WALTER: You sold my watch for sixty dollars, son. He bought it back with everything he had.

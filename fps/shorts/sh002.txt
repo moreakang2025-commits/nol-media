@@ -1,0 +1,33 @@
+KIND: short
+TITLE: My Daughter Said My Homemade Christmas Gifts Embarrass Her Kids. So I Showed Her Listing.
+VOICE_STYLE: A one-minute audio story for older American listeners. Natural and intimate, a little bite, quick but never rushed.
+TAGS: christmas story, daughter, grandma story, handmade quilt, family drama, storytime, senior stories
+CAST Dolores | voice=Gacrux | style=a 77-year-old grandmother from Kansas who quilts, telling her own story, calm, warm, dry, steel underneath | look=lib:grandma
+CAST Kayla | voice=Leda | style=a 45-year-old daughter, impatient, cool, embarrassed by her mother | look=lib:daughter
+CAST Ethan | voice=Puck | style=a 15-year-old grandson, quiet, sincere | look=lib:grandson
+
+DESCRIPTION:
+My daughter told me to skip Christmas because my homemade gifts embarrass her kids. Then I found out where last year's quilt went.
+
+What's the best handmade gift you ever got? Tell me in the comments.
+
+This story is a work of fiction for entertainment. Names, characters and events are fictional. Narration and visuals were made with the help of AI tools.
+
+#christmas #familydrama #storytime #shorts
+END_DESCRIPTION
+
+[LIB] dau_argue christmas_living
+[SHORT] My Daughter Said My Gifts Embarrass Her Kids
+KAYLA: Mom, skip Christmas this year. Your homemade gifts embarrass the kids.
+[LIB] gm_kitchen_night gm_photo_album
+DOLORES: My daughter said that at the Thanksgiving table. I've made every grandchild a quilt since 1998. Two hundred hours each. Their names stitched in the corner.
+[LIB] gm_laptop obj_phone_screen
+DOLORES: Last week my neighbor showed me a listing online. Handmade quilt, sold, nine hundred dollars. Seller: Kayla's shop. In the corner, my stitching. For Lily, love Nana.
+[LIB] thanksgiving_table dau_tears
+DOLORES: So I set my phone in the middle of the table, next to the pie. Kayla went white. Her husband read it out loud.
+[LIB] gs_hug gm_porch_tears
+DOLORES: Then my grandson Ethan stood up.
+ETHAN: I kept mine, Grandma. I sleep under it every night.
+DOLORES: I hugged that boy for a long time.
+[LIB] gm_triumph
+DOLORES: My gifts embarrass you, Kayla? Funny. They sold for nine hundred dollars.
