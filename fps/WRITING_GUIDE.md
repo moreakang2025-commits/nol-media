@@ -60,6 +60,15 @@ A complete one-minute story that works for a total stranger. Copy the layout of 
 
 ## What the data says (update every Monday from fps/results/insights.md)
 Data loop: workflow fps-stats runs daily 06:17 UTC (15:17 KST) → `fps/results/stats.json` (+ history in `fps/results/stats/`) → `tools/fps/analyze.py` → `fps/results/insights.md`. Read-only; changes nothing on YouTube.
+Weekly read, 2026-11-30 (Mon; 75 public videos = ep01-ep15 + sh001, 8 subscribers (+1 in a week), 824 total views (+280)). n>=6 = pattern, else hint:
+- Pattern (n=15 each): s1 (the insult) is now the strongest Short: views@48h s1 21.8, s4 13.5, s2 4.1, s3 2.0. ep15 s1 "My Daughter Said I'm Too Deaf To Decide" 42 views (9/day) in 5 days = family role + taboo in the title works again. Not uploading s2/s3 was right.
+- Pattern (n=8-19): Shorts lanes C (homeless young man, 23.4@48h) and A (family betrayal, 15.9) carry; B (old dog) middle (9.8); D, E, F are dead (0.5-1.9). → Standalone Shorts: alternate C and A, B sometimes; use D/E/F only when the cruel line comes from a family member and the title names that role.
+- Pattern (n=14-16): 15:30 ET still dead (2.1@48h); 18:30 (13.8) and 20:30 (14.9) best, 12:30 10.4. The new cadence (long 10:00, s1 20:30, solo 18:30, s4 12:30) already avoids 15:30. Nothing to change.
+- Pattern (n=10 each): weekend + Monday are dead (Sat 1.6@48h, Sun 1.5, Mon 2.0) vs Fri 27.9, Thu 14.4, Tue 13.8. Saturday long-forms will likely start slow; their s4 lands on Sunday. Hint only for now; re-check on 12-07 with the first Saturday episodes (ep17).
+- Hint (n=1): the first standalone Short (sh001, Wed 11-25, Thanksgiving eve) got 2 views@48h. Too early. Owner's judgment date stays ~2026-12-08 (solo views@48h vs s1/s4, subscribers per week).
+- Hint: subscribers since Shorts-first (2026-11-25): +1 in 5 days (7 → 8). Note: the daily run did not fire from 11-25 to 11-29, so only sh001 is out; real comparison starts with sh002 (11-30) onward.
+- Hint (long-form, n<=5 per lane): A still best (15.2@48h, 7% like rate); every other lane 1.5-5.0.
+-> Used in ep16 (lane B, the lane due by rotation): daughter-in-law antagonist named in every Short title; s1 = the insult with a deadline ("before Christmas"). Solos: sh002 lane A (daughter), sh003 lane C (son).
 Weekly read, 2026-11-23 (Mon; ep01-ep12 public = 60 videos, 7 subscribers (+1 in a week), 544 total views (+72)). Groups with n>=6 are called patterns; the rest are hints:
 - Pattern (n=12 each): s1 (the insult) and s4 (the payoff) carry the Shorts: views@48h s4 18.2, s1 13.6, s2 3.4, s3 2.3. The ep06 confrontation rule did NOT revive s2/s3. One Short per episode still takes almost everything (ep11 s1 "My Niece Said Fire The Homeless Kid Or Else" 182 views = a third of all channel views).
 - Pattern (n=12 each): 15:30 ET is the dead slot (2.5 views@48h, 0.2/day). 20:30 (20.3@48h) and 12:30 (13.2) are best; 18:30 views/day is high only because of the ep11 outlier (2.0@48h). Hint only for 20:30 vs 12:30: the 20:30 group still holds five pre-rotation s4 payoffs (content and slot mixed). Next step (not yet applied, needs one more week): stop giving 15:30 to s1/s4.
