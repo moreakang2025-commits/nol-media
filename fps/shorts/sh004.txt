@@ -1,0 +1,34 @@
+KIND: short
+TITLE: My Son-In-Law Demanded My Car Keys At The Christmas Tree. Then My Dashcam Played.
+VOICE_STYLE: A one-minute audio story for older American listeners. Natural and intimate, a little bite, quick but never rushed.
+TAGS: son-in-law, grandma story, dashcam, car keys, christmas, family drama, storytime, senior stories
+CAST Ruth | voice=Gacrux | style=a 76-year-old widow and retired school bus driver from Indiana telling her own story, calm, dry, warm, steel underneath | look=lib:grandma
+CAST Kyle | voice=Charon | style=a 45-year-old son-in-law, loud, smug, sure of himself, then caught | look=lib:sil
+CAST Lily | voice=Kore | style=a 16-year-old granddaughter, soft, shy, loving | look=lib:granddaughter
+
+DESCRIPTION:
+My son-in-law told the whole family I hit the mailbox and demanded my car keys in front of the Christmas tree. My granddaughter had put a little camera in my car in October.
+
+Has someone in your family ever blamed you for their mistake? Tell me in the comments.
+
+This story is a work of fiction for entertainment. Names, characters and events are fictional. Narration and visuals were made with the help of AI tools.
+
+#familydrama #grandma #storytime #shorts
+END_DESCRIPTION
+
+[LIB] christmas_living sil_smug
+[SHORT] My Son-In-Law Demanded My Car Keys
+KYLE: Mom, hand over your car keys before you hurt somebody.
+[LIB] dau_argue
+RUTH: My son-in-law said it while we trimmed the tree. He told everyone I backed into the mailbox Saturday night.
+[LIB] gd_laptop obj_phone_screen
+RUTH: I drove a school bus for forty years. Not one scratch. So I plugged my dashcam into the TV.
+[LIB] sil_caught christmas_living
+RUTH: Saturday, eleven forty at night. I'm asleep by nine. My car backs out, hits the mailbox, and a man's voice says, "The old lady will take the blame."
+[LIB] dau_argue gd_defend
+RUTH: It was Kyle. My daughter held out her hand. "Your keys, Kyle. And you pay for that mailbox."
+[LIB] gd_visit
+LILY: I put that camera in so nobody could ever call you confused, Grandma.
+[LIB] dau_hug christmas_living
+RUTH: I hugged her for a long time.
+RUTH: Forty years behind the wheel, Kyle. My first dent was you.
