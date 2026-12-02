@@ -1,10 +1,10 @@
 {
- "collected": "2026-11-30T19:05:21Z",
+ "collected": "2026-12-02T02:17:12Z",
  "channel": {
-  "viewCount": "826",
+  "viewCount": "833",
   "subscriberCount": "8",
   "hiddenSubscriberCount": false,
-  "videoCount": "75"
+  "videoCount": "79"
  },
  "videos": [
   {
@@ -557,7 +557,7 @@
    "published": "2026-11-17T17:30:11Z",
    "privacy": "public",
    "seconds": 33,
-   "views": 12,
+   "views": 13,
    "likes": 0,
    "comments": 0,
    "like_rate": 0.0
@@ -1082,7 +1082,7 @@
    "published": "2026-11-26T01:30:13Z",
    "privacy": "public",
    "seconds": 46,
-   "views": 4,
+   "views": 5,
    "likes": 0,
    "comments": 0,
    "like_rate": 0.0
@@ -1139,8 +1139,8 @@
    "theme": "B",
    "publish_at": "2026-12-02T01:30:00Z",
    "title": "My Daughter-in-Law Said Put My Dog Down #Shorts",
-   "published": "2026-11-30T08:41:19Z",
-   "privacy": "private",
+   "published": "2026-12-02T01:30:24Z",
+   "privacy": "public",
    "seconds": 51,
    "views": 0,
    "likes": 0,
@@ -1169,8 +1169,8 @@
    "theme": "B",
    "publish_at": "2026-12-01T15:00:00Z",
    "title": "My Daughter-in-Law Said Put My Old Dog Down Before Christmas. She Never Asked Why He Has No Teeth.",
-   "published": "2026-11-30T08:39:09Z",
-   "privacy": "private",
+   "published": "2026-12-01T15:00:24Z",
+   "privacy": "public",
    "seconds": 924,
    "views": 0,
    "likes": 0,
@@ -1199,13 +1199,13 @@
    "theme": "A",
    "publish_at": "2026-11-30T23:30:00Z",
    "title": "My Daughter Said My Homemade Christmas Gifts Embarrass Her Kids. So I Showed Her Listing. #Shorts",
-   "published": "2026-11-30T08:21:29Z",
-   "privacy": "private",
+   "published": "2026-11-30T23:30:38Z",
+   "privacy": "public",
    "seconds": 68,
-   "views": 0,
+   "views": 4,
    "likes": 0,
    "comments": 0,
-   "like_rate": null
+   "like_rate": 0.0
   },
   {
    "id": "E8YnhoKaSYQ",
@@ -1214,9 +1214,24 @@
    "theme": "C",
    "publish_at": "2026-12-01T23:30:00Z",
    "title": "My Son Said The Homeless Kid Was Wearing My Stolen Watch. Then I Read The Pawn Ticket. #Shorts",
-   "published": "2026-11-30T08:23:36Z",
-   "privacy": "private",
+   "published": "2026-12-01T23:30:14Z",
+   "privacy": "public",
    "seconds": 63,
+   "views": 1,
+   "likes": 0,
+   "comments": 0,
+   "like_rate": 0.0
+  },
+  {
+   "id": "f6_cqBW2AGY",
+   "ep": "sh004",
+   "kind": "solo",
+   "theme": "A",
+   "publish_at": "2026-12-02T23:30:00Z",
+   "title": "My Son-In-Law Demanded My Car Keys At The Christmas Tree. Then My Dashcam Played. #Shorts",
+   "published": "2026-12-01T08:17:20Z",
+   "privacy": "private",
+   "seconds": 62,
    "views": 0,
    "likes": 0,
    "comments": 0,
