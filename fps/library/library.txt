@@ -449,3 +449,6 @@ IMG bisc_maisie_stands | {kidgirl} in a pink coat standing on a metal folding ch
 IMG bisc_dil_exposed | {dil} in a white wool coat frozen at a microphone in a township hall, phone lowered, sixty people on folding chairs staring at her in silence, pale
 IMG bisc_son_hug | {son} hugging {grandpa} tightly in the aisle of a crowded township hall, both emotional, {kidgirl} hugging {dog} beside them, people on folding chairs wiping their eyes
 IMG bisc_end | {grandpa}, {son} and {kidgirl} at a farmhouse kitchen table with butter-yellow walls on Christmas morning, {dog} wearing a red bow on its collar eating from a bowl on the floor, a small Christmas tree, warm morning light
+
+# ---- sh005 standalone Short (church potluck, grandson exposed) ----
+IMG sh005_gs_exposed | {grandson} as a young man in his twenties in a red hand-knitted Christmas sweater, frozen in a church fellowship hall during a Christmas potluck, a sheriff's deputy in uniform standing beside him holding out an open hand, people at long tables with casseroles turned to stare, paper snowflakes on the walls, no readable text
