@@ -1,10 +1,10 @@
 {
- "collected": "2026-12-02T02:17:12Z",
+ "collected": "2026-12-03T07:09:36Z",
  "channel": {
-  "viewCount": "833",
+  "viewCount": "851",
   "subscriberCount": "8",
   "hiddenSubscriberCount": false,
-  "videoCount": "79"
+  "videoCount": "81"
  },
  "videos": [
   {
@@ -1142,10 +1142,10 @@
    "published": "2026-12-02T01:30:24Z",
    "privacy": "public",
    "seconds": 51,
-   "views": 0,
-   "likes": 0,
+   "views": 32,
+   "likes": 1,
    "comments": 0,
-   "like_rate": null
+   "like_rate": 0.0312
   },
   {
    "id": "I50lBhaI_YU",
@@ -1154,13 +1154,13 @@
    "theme": "B",
    "publish_at": "2026-12-02T17:30:00Z",
    "title": "My Daughter-in-Law Lied At The Dog Hearing #Shorts",
-   "published": "2026-11-30T08:41:21Z",
-   "privacy": "private",
+   "published": "2026-12-02T17:30:31Z",
+   "privacy": "public",
    "seconds": 40,
-   "views": 0,
+   "views": 4,
    "likes": 0,
    "comments": 0,
-   "like_rate": null
+   "like_rate": 0.0
   },
   {
    "id": "iIeb9Fi48RM",
@@ -1202,7 +1202,7 @@
    "published": "2026-11-30T23:30:38Z",
    "privacy": "public",
    "seconds": 68,
-   "views": 4,
+   "views": 7,
    "likes": 0,
    "comments": 0,
    "like_rate": 0.0
@@ -1217,7 +1217,7 @@
    "published": "2026-12-01T23:30:14Z",
    "privacy": "public",
    "seconds": 63,
-   "views": 1,
+   "views": 4,
    "likes": 0,
    "comments": 0,
    "like_rate": 0.0
@@ -1229,9 +1229,24 @@
    "theme": "A",
    "publish_at": "2026-12-02T23:30:00Z",
    "title": "My Son-In-Law Demanded My Car Keys At The Christmas Tree. Then My Dashcam Played. #Shorts",
-   "published": "2026-12-01T08:17:20Z",
-   "privacy": "private",
+   "published": "2026-12-02T23:30:19Z",
+   "privacy": "public",
    "seconds": 62,
+   "views": 1,
+   "likes": 0,
+   "comments": 0,
+   "like_rate": 0.0
+  },
+  {
+   "id": "LQTPn2MQ1iY",
+   "ep": "sh005",
+   "kind": "solo",
+   "theme": "C",
+   "publish_at": "2026-12-03T23:30:00Z",
+   "title": "My Grandson Called The Homeless Man A Thief At Church. Then My Bank Sent One Photo. #Shorts",
+   "published": "2026-12-02T08:18:26Z",
+   "privacy": "private",
+   "seconds": 67,
    "views": 0,
    "likes": 0,
    "comments": 0,
