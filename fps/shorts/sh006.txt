@@ -1,0 +1,33 @@
+KIND: short
+TITLE: My Grandson Said I Never Sent Him One Christmas Card. So I Asked My Bank.
+VOICE_STYLE: A one-minute audio story for older American listeners. Natural and intimate, a little bite, quick but never rushed.
+TAGS: grandson, grandma story, christmas card, daughter, family drama, storytime, senior stories, christmas
+CAST Carol | voice=Gacrux | style=a 77-year-old widow and retired school librarian from Pennsylvania telling her own story, warm, dry, quietly fierce | look=lib:grandma
+CAST Cody | voice=Puck | style=a 17-year-old grandson, hurt and angry, showing off for the room, then breaking | look=lib:grandson
+
+DESCRIPTION:
+My grandson told the whole family I never sent him a single Christmas card in seventeen years. My daughter just sipped her eggnog. So I asked my bank one question.
+
+Has someone in your family ever been blamed for what somebody else did? Tell me in the comments.
+
+This story is a work of fiction for entertainment. Names, characters and events are fictional. Narration and visuals were made with the help of AI tools.
+
+#familydrama #grandma #christmas #storytime #shorts
+END_DESCRIPTION
+
+[LIB] christmas_living
+[SHORT] My Grandson Said I Forgot Him Every Christmas
+CODY: Grandma, you never sent me one Christmas card. Not in seventeen years.
+[LIB] gm_porch_tears
+CAROL: My grandson said it at our family Christmas party, loud enough for everyone. My daughter Amber just sipped her eggnog.
+[LIB] gm_letter_hold
+CAROL: I mailed him a card every December. A hundred dollar check inside. For Cody, love Grandma.
+[LIB] bank_desk
+CAROL: So I asked my bank for the backs of all seventeen checks.
+[LIB] sh006_dau_exposed
+CAROL: This year I handed Cody a gift box at the tree. Seventeen copies. Every check signed over by his mother, into her own account. The whole room read along. Amber went white, and her husband made her send Cody every dollar back, right there.
+[LIB] gs_hug
+CODY: Grandma, I thought you forgot me. I hated you for it.
+CAROL: I held him like he was five years old again.
+[LIB] gm_triumph
+CAROL: Merry Christmas, Cody. From now on, I deliver them myself.
