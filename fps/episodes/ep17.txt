@@ -1,0 +1,137 @@
+TITLE: My Son Said The Homeless Kid Was Casing My House. He Forgot I Caught Liars For 38 Years.
+THUMB_TOP: HE'S CASING YOUR HOUSE!
+THUMB_BOTTOM: I CAUGHT LIARS 38 YEARS...
+THUMB_LIB: harm_insult
+THUMB_PROMPT: Dramatic scene in a warm farmhouse kitchen at night with a few Christmas decorations. On the left third, a 77-year-old woman with a silver chin-length bob, pale blue eyes and a soft gray cardigan sits at a wooden table looking straight at the viewer, calm, a small knowing smile, a coffee mug in her hands. In soft focus on the right, a 45-year-old man with short dark receding hair in a navy quarter-zip pullover points angrily out of a frosted window toward a lit glass bus shelter across a snowy street, where a young man in an olive jacket and a blue knitted hat sits alone. Strong contrast, warm light on the old woman, empty dark space in the upper right. No readable text.
+VOICE_STYLE: This is an audio drama for older American listeners. Natural and intimate, like a true story told on a porch, with tension, warmth and a little bite. Never rushed.
+TAGS: senior stories, homeless young man, grandma story, son, family betrayal, insurance fraud, harmonica, christmas story, audio story, family drama
+CAST Irene | voice=Gacrux | style=a 77-year-old widow and retired insurance fraud investigator from Pennsylvania telling her own story, warm, dry, unhurried, sharp as a tack, steel underneath | look=lib:grandma
+CAST Greg | voice=Algenib | style=a 46-year-old son and car-dealership finance manager, smooth and confident in public, impatient and condescending with his mother, rattled when cornered | look=lib:son
+CAST Theo | voice=Puck | style=a 23-year-old young man living on the street, quiet, polite, few words, a gentle voice that breaks once | look=lib:youngman
+CAST Marcus | voice=Charon | style=a 62-year-old head of an insurance fraud unit, calm, precise, deeply respectful of his old mentor | look=lib:lawyer
+CAST Frank | voice=Sadaltager | style=a 70-year-old car dealership owner and chamber of commerce president, booming small-town voice, honest, slow to anger, then very firm | look=lib:banker
+
+DESCRIPTION:
+My son stood at my kitchen window, pointed at the young man sleeping in the bus shelter across the street and said, that homeless kid is casing your house, Mom. He goes, or you go.
+
+Two weeks later my late husband's silver dollars were gone, and that young man was in the back of a sheriff's car. My son forgot one thing. For thirty-eight years, catching people who lie to insurance companies was my job. Stay until the Christmas breakfast at the diner, when my son got his award.
+
+Chapters
+{chapters}
+
+Has someone ever judged a person you knew was good? Tell me in the comments. I read every one.
+
+This story is a work of fiction for entertainment. Names, characters, places and events are fictional. Insurance, police and legal details are simplified for the story and are not advice. Narration and visuals were made with the help of AI tools.
+
+#seniorstories #audiostory #familydrama
+END_DESCRIPTION
+
+## He Goes, or You Go
+[LIB] harm_insult place_house_night
+[SHORT] My Son Said The Homeless Kid Is Casing My House
+GREG: That homeless kid is casing your house, Mom. Every night he sits there and stares at it. He goes, or you go to Whispering Pines before Christmas.
+IRENE: My son Greg said that at my kitchen window, with the curtain pulled back and his finger on the glass. Across the street, in the bus shelter, a young man in a blue knitted hat was sitting very still in the snow.
+[LIB] harm_shelter gm_porch_smile
+IRENE: I didn't argue. I just stirred my coffee. Because what Greg didn't know, or had forgotten, is what his mother did for a living for thirty-eight years.
+IRENE: I was a fraud investigator for Keystone Mutual Insurance. Special investigations. People lied to me every day for thirty-eight years. Burned their own barns, crashed their own cars, reported jewelry stolen that was sitting in a safe deposit box. I can smell a lie the way some people smell rain.
+[LIB] gm_kitchen_night place_small_town
+IRENE: My name is Irene Kowalski. I'm seventy-seven, and I live in Millbrook, Pennsylvania, in the same white house where I raised that boy. Pour yourself a cup of something warm. This is the story of a harmonica, a box of silver dollars, and the easiest case I ever closed.
+
+## The Boy in the Bus Shelter
+[LIB] harm_shelter ym_street
+IRENE: He showed up in October. The bus shelter across from my house has a little bench and a glass wall that blocks the wind, and one night there he was, a thin young man in an olive army jacket, with a backpack for a pillow.
+[LIB] harm_shelter place_house_night
+IRENE: Around ten o'clock every night, he took out a harmonica and played. Softly. Always the same three songs. Amazing Grace, Red River Valley, and Silent Night. And on Silent Night, the high note was always a little flat.
+IRENE: My husband Stan played the harmonica. His old one had a dent in the corner, and the high C was flat, and he refused to buy a new one. He said a flat note just means the thing has been loved. I lay there in bed and thought, well, I suppose every old harmonica goes flat after a while.
+[LIB] harm_soup ym_porch_coffee
+IRENE: After a week I walked across the street with a thermos of chicken soup. He stood up when I came. Stood up, took his hat off, and said, thank you, ma'am. His name was Theo. Twenty-three. He didn't ask me for one thing.
+[LIB] harm_shovel gm_kitchen_coffee
+IRENE: The first big snow, I woke up at six and my front walk was already shoveled. Driveway, steps, even the path to the mailbox. Nobody knocked. Nobody asked for money. So I knitted him a hat. Blue, with a white stripe. He wore it every single day.
+
+## The Broken Window
+[LIB] son_dil_whisper dil_brochures
+IRENE: Greg did not like Theo. Greg also did not like that I still drove, still lived alone, and still had my own opinions. He'd had my financial power of attorney since my hip surgery two years ago. Just for emergencies, Mom. And every Sunday he left another brochure for Whispering Pines under my fruit bowl.
+[LIB] harm_shovel harm_hat_rail
+IRENE: On December ninth, Theo shoveled my walk in the afternoon, and he hung his wet blue hat on my porch rail to dry. I saw it there at four o'clock. I remember thinking I'd bring it in before dark. I forgot.
+[LIB] harm_broken_window harm_coins
+IRENE: The next morning, December tenth, Greg let himself in at five past seven. Then he called me down to the kitchen. The glass in my back door was broken. Stan's wooden box was gone from the hall closet. Forty silver dollars, graded and sealed in little plastic cases, insured for thirty-eight thousand dollars. And on my kitchen floor, in the broken glass, lay a blue knitted hat with a white stripe.
+[LIB] harm_deputy ym_accused
+IRENE: By eight o'clock a sheriff's deputy was walking Theo to the car. Theo didn't fight. He didn't shout. He just looked across the street at me with his hands open. Greg stood on my porch with his arms crossed.
+GREG: I told you, Mom. I told you. Now will you please look at the brochure?
+
+## The Garage Door
+[LIB] gm_kitchen_night harm_garage
+IRENE: That night Greg stayed for dinner. Very attentive. Very sweet. He even washed the dishes. Then he took a phone call in my garage, and the door to the kitchen doesn't latch. It hasn't latched since nineteen ninety-one.
+[LIB] harm_garage son_phone_lie
+[SHORT] My Son Said Once He's Charged, She'll Sign
+GREG: Relax. Once the homeless kid is charged, she's scared enough to sign anything. Whispering Pines by January, the house listed by March. And the claim pays thirty-eight grand, so the betting site gets paid off first. Nobody believes a bum over a son.
+[LIB] gm_window gm_determined
+IRENE: I stood behind that door in my slippers with a dish towel in my hand. The betting site. I had no idea. And thirty-eight grand. I had not filed any claim. I had not called Keystone Mutual. I hadn't even found my reading glasses yet.
+IRENE: I went back to the sink and dried a plate. When Greg came in, I smiled at him. Thirty-eight years in fraud teaches you one thing above all. You never let the liar know you heard the lie.
+
+## Filed Too Soon
+[LIB] harm_letter gm_reading_glasses
+IRENE: Three days later, a letter came from Keystone Mutual. Thank you for your homeowner's theft claim. Payment of thirty-eight thousand dollars will be deposited to your account ending in four four seven one. I have never in my life had an account ending in four four seven one.
+[LIB] harm_letter gm_phone_shock
+IRENE: And at the bottom, the claim date and time. December ninth, nine fourteen PM.
+IRENE: Read that again with me. The claim for the burglary was filed at nine fourteen on the night of the ninth. Greg discovered the burglary at five past seven on the morning of the tenth. My son reported the theft ten hours before it happened.
+[LIB] harm_marcus gm_phone_shock
+IRENE: So I picked up the phone and called Marcus Bell. Thirty years ago, Marcus was a nervous young adjuster I trained in a tiny office over a shoe store. Today he runs the whole special investigations unit at Keystone.
+MARCUS: Irene Kowalski. You taught me everything I know. What do you need?
+IRENE: I said, Marcus, pull claim number such and such, and tell me where it came from. And then tell me something else. Those forty coins were graded. Every case has a certification number. I gave you the list in two thousand and six.
+[LIB] harm_marcus harm_auction
+MARCUS: Irene, the claim was filed from a computer at Carraway Motors. Your son's office. And three of your coins are listed right now on a coin auction website. Certification numbers match. Seller name, G Man Collectibles.
+
+## Visiting Hours
+[LIB] harm_jail_visit place_city_winter
+IRENE: They were holding Theo at the county jail until a hearing. I drove there myself, on my bad hip, in the snow. He sat across a little table from me in his olive jacket, and the first thing he said was, ma'am, I'm sorry about your coins. Not, I didn't do it. I'm sorry about your coins.
+[LIB] harm_jail_visit ym_bench
+THEO: I saw a truck at your back door that night, Mrs. Kowalski. Around nine forty. Silver pickup. A man carried out a wooden box. I banged on the shelter glass, but nobody hears a guy like me. I told the deputy. He wrote it down and smiled.
+IRENE: Greg drives a silver pickup. Carraway Motors gives him one every year.
+[LIB] harm_son_sneer harm_jail_visit
+IRENE: On my way out, Greg was in the lobby. Somebody had told him I'd come. He didn't look at me. He looked straight through the glass at Theo, and he said it loud enough for the deputy to hear.
+[SHORT] My Son Told The Homeless Kid Nobody Believes Him
+GREG: Save your breath, buddy. You sleep in a bus stop. I sell cars to half this county. Nobody believes a bum over a son.
+[LIB] gm_determined place_small_town
+IRENE: That was twice he'd said it. And it gave me an idea. Because Greg was about to stand up in front of half this county and talk about that very burglary.
+
+## Businessman of the Year
+[LIB] harm_diner place_diner
+IRENE: Every December, the Millbrook Chamber of Commerce holds a Christmas breakfast at Rosie's Diner on Main Street. Seventy people in Christmas sweaters, pancakes, and a Businessman of the Year. This year it was Greg. His speech was called Keeping Millbrook Safe. He'd told everybody about his poor mother's break-in.
+[LIB] harm_diner harm_son_award
+IRENE: Frank Carraway, who owns the dealership and runs the Chamber, handed Greg a glass plaque. And in the kitchen doorway, in a white apron, holding a tray of clean coffee mugs, stood Theo. Released the night before, pending charges. Rosie had given him dish work, because Rosie is a better judge of people than most sheriffs.
+[LIB] harm_son_award ym_accused
+GREG: Two weeks ago, a drifter broke into my seventy-seven-year-old mother's house. That's him, right there, in the kitchen. Rosie, I love you, but you hired a thief. We have to stop being so soft in this town.
+[LIB] harm_gm_stands harm_diner
+[SHORT] I Exposed My Son At His Own Award Breakfast
+IRENE: Seventy heads turned to that kitchen door. And I stood up at table six with a manila folder, and I said, Greg, honey, since you brought up my break-in, may I add a few details?
+IRENE: Exhibit one. The claim for my coins. Filed December ninth at nine fourteen PM. From a computer at Carraway Motors. My son found the burglary the next morning at seven. Greg filed the theft ten hours before he discovered it.
+[LIB] harm_gm_stands harm_auction
+IRENE: Exhibit two. Three of my husband's coins, for sale online. Certification numbers match. Seller, G Man Collectibles. The account is in my son's name.
+IRENE: Exhibit three. The payout was going to an account ending in four four seven one. Opened with my power of attorney. Mailing address, Greg's house.
+[LIB] harm_son_exposed harm_diner
+IRENE: Marcus Bell stood up at table two, in his good suit, and put a business card on Greg's plate. Next to him, a woman in a gray coat stood up too. Detective Sergeant Ana Ruiz, county sheriff's office. She'd been eating blueberry pancakes the whole time.
+MARCUS: Mister Kowalski, the claim is denied and referred for fraud. Keystone Mutual would like a word. So would the detective.
+
+## The Flat High Note
+[LIB] harm_son_exposed son_angry
+GREG: Mom, you're taking the side of a bum you met in October over your own son? He's nobody. He's a stranger!
+[LIB] harm_harmonica harm_diner
+IRENE: And then Theo set down his tray. He reached into his apron and took out his harmonica, and he walked over and laid it on my folder. Silver, old, a little dent in the corner. And engraved on the side, worn almost smooth, two letters. S. K.
+THEO: You gave me this, Mrs. Kowalski. Christmas Eve, two thousand nine. Our house burned down. The company wanted to deny my mom's claim. You paid it anyway, and you drove to the motel with a box of presents, and you gave a six-year-old boy your husband's harmonica. You said Stan would want it played, not kept in a drawer.
+[LIB] harm_motel_2009 gm_letter_read
+THEO: My mom passed when I was fifteen. Foster care, then the street. In October I saw the name on your mailbox. I wasn't casing your house, ma'am. I was watching over it. I just didn't want you to think I wanted something.
+[LIB] harm_son_exposed harm_diner
+IRENE: Seventeen years. That flat high note on Silent Night, every night at ten, right across the street. It was Stan's harmonica. It had come home.
+IRENE: Frank Carraway walked over to Greg and held out his hand. Not to shake. For the plaque.
+FRANK: You used my computer to steal from your own mother and put an innocent boy in jail. Clean out your desk today, Greg. And leave the truck keys with Rosie.
+[LIB] harm_hug ym_hug_gp
+IRENE: Greg set the plaque down and walked out past the pie case with Detective Ruiz right behind him. Nobody clapped. Nobody had to.
+IRENE: Then Theo, still in his apron, said very quietly, I'm sorry I never told you. And I put both arms around that boy in front of seventy people, and he cried like he was six years old again, in a motel room on Christmas Eve. Rosie was crying. Marcus was crying. Frank Carraway blew his nose on a Christmas napkin.
+[LIB] harm_gm_stands gm_triumph
+IRENE: As Greg reached the door, I said the last thing I had to say to him.
+IRENE: Thirty-eight years catching liars, Greg. You were the easiest claim I ever denied.
+[LIB] harm_end gm_new_start
+IRENE: Theo lives in my spare room now. The coins came back, all forty of them. Frank hired Theo at the dealership, and the deposit for his first apartment is already paid, by his own hand. Greg is talking to a lawyer and a counselor, in that order. On Christmas Eve, Theo played Silent Night in my living room. The high note was flat. It was perfect.
+IRENE: Here's what I learned. The person who sits outside your house in the cold is not always the danger. Sometimes the danger has a key. If this story touched your heart, subscribe so you don't miss the next one.
+IRENE: And tell me in the comments, has someone ever judged a person you knew was good? I read every one.
