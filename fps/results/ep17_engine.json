@@ -1,0 +1,32 @@
+{
+ "tts": "gemini",
+ "tts_fallback_chunks": 0,
+ "img_gemini": 23,
+ "img_pollinations": 0,
+ "img_substituted": 0,
+ "library_made": [
+  "harm_auction",
+  "harm_broken_window",
+  "harm_coins",
+  "harm_deputy",
+  "harm_diner",
+  "harm_end",
+  "harm_garage",
+  "harm_gm_stands",
+  "harm_harmonica",
+  "harm_hat_rail",
+  "harm_hug",
+  "harm_insult",
+  "harm_jail_visit",
+  "harm_letter",
+  "harm_marcus",
+  "harm_motel_2009",
+  "harm_shelter",
+  "harm_shovel",
+  "harm_son_award",
+  "harm_son_exposed",
+  "harm_son_sneer",
+  "harm_soup"
+ ],
+ "gemini_error": ""
+}

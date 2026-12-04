@@ -1,0 +1,128 @@
+{
+ "chunks": [
+  {
+   "chunk": 0,
+   "secs": 85.3,
+   "smacks": 20,
+   "clipped": 0,
+   "jumps": [
+    0.95
+   ]
+  },
+  {
+   "chunk": 1,
+   "secs": 87.3,
+   "smacks": 33,
+   "clipped": 0,
+   "jumps": []
+  },
+  {
+   "chunk": 2,
+   "secs": 27.5,
+   "smacks": 6,
+   "clipped": 0,
+   "jumps": []
+  },
+  {
+   "chunk": 3,
+   "secs": 85.3,
+   "smacks": 35,
+   "clipped": 0,
+   "jumps": []
+  },
+  {
+   "chunk": 4,
+   "secs": 73.2,
+   "smacks": 11,
+   "clipped": 0,
+   "jumps": [
+    39.53
+   ]
+  },
+  {
+   "chunk": 5,
+   "secs": 83.6,
+   "smacks": 31,
+   "clipped": 0,
+   "jumps": []
+  },
+  {
+   "chunk": 6,
+   "secs": 18.0,
+   "smacks": 5,
+   "clipped": 0,
+   "jumps": []
+  },
+  {
+   "chunk": 7,
+   "secs": 72.5,
+   "smacks": 19,
+   "clipped": 0,
+   "jumps": []
+  },
+  {
+   "chunk": 8,
+   "secs": 21.6,
+   "smacks": 3,
+   "clipped": 0,
+   "jumps": []
+  },
+  {
+   "chunk": 9,
+   "secs": 103.6,
+   "smacks": 32,
+   "clipped": 0,
+   "jumps": []
+  },
+  {
+   "chunk": 10,
+   "secs": 62.7,
+   "smacks": 8,
+   "clipped": 0,
+   "jumps": []
+  },
+  {
+   "chunk": 11,
+   "secs": 34.8,
+   "smacks": 14,
+   "clipped": 0,
+   "jumps": []
+  },
+  {
+   "chunk": 12,
+   "secs": 64.1,
+   "smacks": 20,
+   "clipped": 0,
+   "jumps": []
+  },
+  {
+   "chunk": 13,
+   "secs": 104.4,
+   "smacks": 47,
+   "clipped": 0,
+   "jumps": []
+  },
+  {
+   "chunk": 14,
+   "secs": 23.9,
+   "smacks": 9,
+   "clipped": 0,
+   "jumps": []
+  }
+ ],
+ "post_master_ticks_removed": 64,
+ "final_decoded": {
+  "clipped": 0,
+  "jumps": [
+   169.88,
+   275.95,
+   296.69,
+   657.58,
+   800.53,
+   827.75,
+   842.77
+  ]
+ },
+ "final_isolated_ticks": 16,
+ "final_peak": 26265
+}
