@@ -479,3 +479,6 @@ IMG harm_harmonica | Close-up of an old silver harmonica with a small dent in on
 IMG harm_motel_2009 | {grandma} as a 60-year-old woman with darker silver hair in a winter coat kneeling in a small motel room on Christmas Eve, handing a small silver harmonica to a 6-year-old Latino boy in pajamas, a tired young mother crying on the bed, a box of wrapped presents, warm lamp light
 IMG harm_hug | {grandma} hugging {youngman} in a white diner apron tightly in the middle of a Christmas-decorated diner, both crying, people at tables wiping their eyes, {banker} blowing his nose on a napkin
 IMG harm_end | {youngman} playing a small silver harmonica beside a decorated Christmas tree in a cozy living room on Christmas Eve, {grandma} in an armchair listening with her eyes closed and a gentle smile, a wooden coin box on the side table, warm lamp light
+
+# ---- sh007 standalone Short (Christmas party, granddaughter exposed by a fake dog-surgery fundraiser) ----
+IMG sh007_gd_exposed | {granddaughter} in a red Christmas sweater frozen in a decorated apartment living room beside a big wall TV showing a blurry fundraiser web page with a photo of an old golden retriever, {grandpa} holding the remote calmly with {dog} at his feet, relatives on the sofa staring at her in silence, screen text unreadable
