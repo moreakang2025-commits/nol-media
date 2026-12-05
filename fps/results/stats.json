@@ -1,10 +1,10 @@
 {
- "collected": "2026-12-04T14:46:50Z",
+ "collected": "2026-12-05T15:33:48Z",
  "channel": {
-  "viewCount": "881",
+  "viewCount": "889",
   "subscriberCount": "8",
   "hiddenSubscriberCount": false,
-  "videoCount": "82"
+  "videoCount": "84"
  },
  "videos": [
   {
@@ -557,7 +557,7 @@
    "published": "2026-11-17T17:30:11Z",
    "privacy": "public",
    "seconds": 33,
-   "views": 15,
+   "views": 14,
    "likes": 0,
    "comments": 0,
    "like_rate": 0.0
@@ -1214,8 +1214,8 @@
    "theme": "C",
    "publish_at": "2026-12-05T15:00:00Z",
    "title": "My Son Said The Homeless Kid Was Casing My House. He Forgot I Caught Liars For 38 Years.",
-   "published": "2026-12-04T08:33:42Z",
-   "privacy": "private",
+   "published": "2026-12-05T15:00:35Z",
+   "privacy": "public",
    "seconds": 975,
    "views": 0,
    "likes": 0,
@@ -1304,13 +1304,13 @@
    "theme": "A",
    "publish_at": "2026-12-04T23:30:00Z",
    "title": "My Grandson Said I Never Sent Him One Christmas Card. So I Asked My Bank. #Shorts",
-   "published": "2026-12-03T08:18:01Z",
-   "privacy": "private",
+   "published": "2026-12-04T23:30:33Z",
+   "privacy": "public",
    "seconds": 65,
-   "views": 0,
+   "views": 2,
    "likes": 0,
    "comments": 0,
-   "like_rate": null
+   "like_rate": 0.0
   },
   {
    "id": "jhLx4SXHyNI",
@@ -1322,6 +1322,21 @@
    "published": "2026-12-04T08:21:06Z",
    "privacy": "private",
    "seconds": 68,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "like_rate": null
+  },
+  {
+   "id": "UZ_7AIMTmhE",
+   "ep": "sh008",
+   "kind": "solo",
+   "theme": "A",
+   "publish_at": "2026-12-06T23:30:00Z",
+   "title": "My Daughter-in-Law Said I Signed My House Over To Her. Then I Opened My Purse. #Shorts",
+   "published": "2026-12-05T08:17:16Z",
+   "privacy": "private",
+   "seconds": 66,
    "views": 0,
    "likes": 0,
    "comments": 0,
