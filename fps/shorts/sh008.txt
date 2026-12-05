@@ -1,0 +1,32 @@
+KIND: short
+TITLE: My Daughter-in-Law Said I Signed My House Over To Her. Then I Opened My Purse.
+VOICE_STYLE: A one-minute audio story for older American listeners. Natural and intimate, a little bite, quick but never rushed.
+TAGS: daughter in law, grandma story, family drama, house deed, forged deed, inheritance, storytime, senior stories, birthday
+CAST Rose | voice=Gacrux | style=a 79-year-old widow and retired church secretary from Ohio telling her own story, warm, sharp, unhurried | look=lib:grandma
+CAST Megan | voice=Leda | style=a 40-year-old daughter-in-law, sugary and loud for the room, patronizing to her mother-in-law | look=lib:dil
+
+DESCRIPTION:
+At my 80th birthday party, my daughter-in-law waved a deed and told forty people I had signed my house over to her and forgotten. Then I opened my purse.
+
+Has someone in your family ever told you that you "forgot" something you never did? Tell me in the comments.
+
+This story is a work of fiction for entertainment. Names, characters and events are fictional. Legal details are a drama device. Narration and visuals were made with the help of AI tools.
+
+#daughterinlaw #grandma #familydrama #storytime #shorts
+END_DESCRIPTION
+
+[LIB] dil_pen
+[SHORT] My Daughter-in-Law Said I Gave Her My House
+MEGAN: Mom, you forgot again. You signed this house over to us in June.
+[LIB] obj_cake
+ROSE: My daughter-in-law Megan said it at my eightieth birthday, forty people around the cake, waving a deed.
+[LIB] obj_deed
+ROSE: Signed and notarized, June fourteenth.
+[LIB] gm_cemetery
+ROSE: On June fourteenth I was in Tucson, burying my little sister. The funeral program, with the date, has been in my purse ever since.
+[LIB] dil_exposed
+ROSE: My grandson Owen held the program next to the deed. The notary was her own cousin, standing by the punch bowl. He went white and said, Megan, you told me she was resting upstairs. My son took the deed out of her hand. Monday he drove it to the county himself.
+[LIB] gs_hug
+ROSE: Owen hugged me and whispered, you didn't forget anything, Grandma. You never do.
+[LIB] gm_triumph
+ROSE: I remember every day of my life, Megan. You'll remember this one too.
