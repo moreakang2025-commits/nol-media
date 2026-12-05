@@ -1,0 +1,9 @@
+{
+ "tts": "gemini",
+ "tts_fallback_chunks": 0,
+ "img_gemini": 0,
+ "img_pollinations": 0,
+ "img_substituted": 0,
+ "library_made": [],
+ "gemini_error": ""
+}
