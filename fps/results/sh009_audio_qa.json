@@ -1,0 +1,25 @@
+{
+ "chunks": [
+  {
+   "chunk": 0,
+   "secs": 48.8,
+   "smacks": 6,
+   "clipped": 0,
+   "jumps": []
+  },
+  {
+   "chunk": 1,
+   "secs": 12.3,
+   "smacks": 4,
+   "clipped": 0,
+   "jumps": []
+  }
+ ],
+ "post_master_ticks_removed": 1,
+ "final_decoded": {
+  "clipped": 0,
+  "jumps": []
+ },
+ "final_isolated_ticks": 0,
+ "final_peak": 26067
+}
