@@ -1,0 +1,33 @@
+KIND: short
+TITLE: My Daughter Called The Homeless Kid A Leech. My Doorbell Camera Disagreed.
+VOICE_STYLE: A one-minute audio story for older American listeners. Natural and intimate, a little bite, quick but never rushed.
+TAGS: daughter, grandpa story, homeless, family drama, caregiver, doorbell camera, storytime, senior stories, christmas
+CAST Frank | voice=Gacrux | style=an 82-year-old widower and retired Navy cook from Pennsylvania telling his own story, gravelly, warm, dry humor | look=lib:grandpa
+CAST Linda | voice=Leda | style=a 50-year-old daughter, loud and self-righteous, playing the martyr for the whole table | look=lib:daughter
+CAST Andre | voice=Puck | style=a 22-year-old homeless young man, soft-spoken, shy, close to tears | look=lib:youngman
+
+DESCRIPTION:
+At Sunday dinner, my daughter told the whole family the homeless kid who helps me was a leech, and that she was the one who takes care of me. So I turned on the TV.
+
+Who really shows up for the people you love? Tell me in the comments.
+
+This story is a work of fiction for entertainment. Names, characters and events are fictional. Program details are a drama device. Narration and visuals were made with the help of AI tools.
+
+#daughter #homeless #familydrama #storytime #shorts
+END_DESCRIPTION
+
+[LIB] sh009_insult
+[SHORT] My Daughter Called The Homeless Kid A Leech
+LINDA: Dad, throw out that homeless leech. I'm the one who takes care of you.
+[LIB] christmas_living
+FRANK: My daughter Linda said it at Sunday dinner, pointing at Andre, the homeless boy behind the hardware store.
+[LIB] ym_fix_roof
+FRANK: I'm Frank, eighty-two. Since June, Andre has shoveled my walk and counted out my pills every morning.
+[LIB] obj_phone_screen
+FRANK: Linda? The state pays her fourteen hundred a month as my caregiver. Her timesheets say every day.
+[LIB] sh009_dau_exposed
+FRANK: So I put my doorbell camera on the TV. Since June, Linda came twice. Both times on the first, for the check. Andre? A hundred and sixty mornings, snow and all. Her husband read the dates aloud. Monday, the state got the video.
+[LIB] ym_hug_gp
+ANDRE: I never came for anything, Mr. Frank. You're the only one who says my name.
+[LIB] jan_leon_calm
+FRANK: You're right, Linda. Somebody does take care of me. Starting now, the state pays him.
