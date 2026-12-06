@@ -1,10 +1,10 @@
 {
- "collected": "2026-12-05T15:33:48Z",
+ "collected": "2026-12-06T15:36:32Z",
  "channel": {
-  "viewCount": "889",
+  "viewCount": "890",
   "subscriberCount": "8",
   "hiddenSubscriberCount": false,
-  "videoCount": "84"
+  "videoCount": "86"
  },
  "videos": [
   {
@@ -557,7 +557,7 @@
    "published": "2026-11-17T17:30:11Z",
    "privacy": "public",
    "seconds": 33,
-   "views": 14,
+   "views": 15,
    "likes": 0,
    "comments": 0,
    "like_rate": 0.0
@@ -827,7 +827,7 @@
    "published": "2026-11-20T15:00:12Z",
    "privacy": "public",
    "seconds": 814,
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "comments": 0,
    "like_rate": 0.0
@@ -1184,13 +1184,13 @@
    "theme": "C",
    "publish_at": "2026-12-06T01:30:00Z",
    "title": "My Son Said The Homeless Kid Is Casing My House #Shorts",
-   "published": "2026-12-04T08:35:48Z",
-   "privacy": "private",
+   "published": "2026-12-06T01:30:22Z",
+   "privacy": "public",
    "seconds": 44,
-   "views": 0,
+   "views": 55,
    "likes": 0,
    "comments": 0,
-   "like_rate": null
+   "like_rate": 0.0
   },
   {
    "id": "UtrJEGFfo6U",
@@ -1247,7 +1247,7 @@
    "published": "2026-11-30T23:30:38Z",
    "privacy": "public",
    "seconds": 68,
-   "views": 7,
+   "views": 8,
    "likes": 0,
    "comments": 0,
    "like_rate": 0.0
@@ -1319,13 +1319,13 @@
    "theme": "B",
    "publish_at": "2026-12-05T23:30:00Z",
    "title": "My Granddaughter Said Leave My Old Dog At The Shelter. Then I Turned On Her TV. #Shorts",
-   "published": "2026-12-04T08:21:06Z",
-   "privacy": "private",
+   "published": "2026-12-05T23:30:35Z",
+   "privacy": "public",
    "seconds": 68,
-   "views": 0,
+   "views": 2,
    "likes": 0,
    "comments": 0,
-   "like_rate": null
+   "like_rate": 0.0
   },
   {
    "id": "UZ_7AIMTmhE",
@@ -1337,6 +1337,21 @@
    "published": "2026-12-05T08:17:16Z",
    "privacy": "private",
    "seconds": 66,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "like_rate": null
+  },
+  {
+   "id": "66_rQVhPSno",
+   "ep": "sh009",
+   "kind": "solo",
+   "theme": "C",
+   "publish_at": "2026-12-07T23:30:00Z",
+   "title": "My Daughter Called The Homeless Kid A Leech. My Doorbell Camera Disagreed. #Shorts",
+   "published": "2026-12-06T08:17:45Z",
+   "privacy": "private",
+   "seconds": 65,
    "views": 0,
    "likes": 0,
    "comments": 0,
