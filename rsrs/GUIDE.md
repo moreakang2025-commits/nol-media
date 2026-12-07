@@ -54,6 +54,10 @@ CAPTION: <ending text cards, 2–4 of them; the last one "True story. <Place>, <
 Borrow freely the hook / title / thumbnail-copy patterns that work on the reference channels (통신보안, 인생 녹음 중, 받아볼까)
 and on viral posts, Americanized: e.g. "한밤중에 직원에게 걸려온 전화" -> "My Boss Called Me At 2 AM", "~하는 이유" -> "Why My Husband ___".
 The dialogue itself is always our own: take the situation type and the beat structure, write new lines and a new punchline.
+Lane "K-call adaptation" (owner 2026-12-07): about every third video, take a top-viewed short from 통신보안
+(youtube.com/@통신보안유튜브/shorts, sort by popular) as the premise: same situation, same relationship, same twist idea and the
+title/thumbnail hook Americanized — but American characters and setting and entirely new English lines and a new last line.
+These are not news stories: no "True story" label.
 
 ## Title formulas that work (reference channels)
 "She Called 911 To ___", "He Thought He Lived Alone", "What The Police Found In ___", "The Dispatcher Realized ___",
