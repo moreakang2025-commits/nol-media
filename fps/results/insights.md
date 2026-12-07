@@ -1,18 +1,18 @@
-# Front Porch Stories — insights (2026-12-07 15:26 UTC)
-Channel: 8 subscribers, 949 total views. Public FPS videos analysed: 88.
+# Front Porch Stories — insights (2026-12-07 19:10 UTC)
+Channel: 8 subscribers, 961 total views. Public FPS videos analysed: 88.
 Analytics API (watch time, retention, audience, traffic): ON
 
 ### Long-form vs Shorts
 | group | n | views | views/day | views@48h avg | likes | like rate |
 |---|---|---|---|---|---|---|
-| Shorts | 71 | 805 | 1.3 | 10.1 | 9 | 1.1% |
+| Shorts | 71 | 808 | 1.2 | 10.7 | 9 | 1.1% |
 | long-form | 17 | 157 | 0.4 | 6.3 | 8 | 5.1% |
 
 ### Short role (which part of the story)
 | group | n | views | views/day | views@48h avg | likes | like rate |
 |---|---|---|---|---|---|---|
-| s1 insult | 17 | 452 | 3.6 | 22.5 | 7 | 1.5% |
-| standalone Short | 8 | 31 | 1.9 | 3.3 | 1 | 3.2% |
+| s1 insult | 17 | 452 | 3.4 | 24.4 | 7 | 1.5% |
+| standalone Short | 8 | 34 | 1.8 | 3.4 | 1 | 2.9% |
 | s4 payoff | 17 | 205 | 0.6 | 13.1 | 1 | 0.5% |
 | s2 plan | 15 | 83 | 0.3 | 4.1 | 0 | 0.0% |
 | s3 hidden card | 14 | 34 | 0.1 | 2.0 | 0 | 0.0% |
@@ -20,8 +20,8 @@ Analytics API (watch time, retention, audience, traffic): ON
 ### Shorts publish time (ET)
 | group | n | views | views/day | views@48h avg | likes | like rate |
 |---|---|---|---|---|---|---|
-| 20:30 ET | 17 | 312 | 3.0 | 16.1 | 2 | 0.6% |
-| 18:30 ET | 23 | 285 | 1.3 | 11.4 | 3 | 1.1% |
+| 20:30 ET | 17 | 312 | 2.8 | 18.4 | 2 | 0.6% |
+| 18:30 ET | 23 | 288 | 1.3 | 11.0 | 3 | 1.0% |
 | 12:30 ET | 16 | 172 | 0.6 | 10.1 | 4 | 2.3% |
 | 15:30 ET | 15 | 36 | 0.1 | 2.1 | 0 | 0.0% |
 
@@ -38,9 +38,9 @@ Analytics API (watch time, retention, audience, traffic): ON
 ### Theme lane (Shorts)
 | group | n | views | views/day | views@48h avg | likes | like rate |
 |---|---|---|---|---|---|---|
-| C | 13 | 273 | 3.8 | 19.8 | 2 | 0.7% |
-| A | 23 | 357 | 1.2 | 14.3 | 2 | 0.6% |
-| B | 11 | 126 | 1.2 | 11.8 | 5 | 4.0% |
+| C | 13 | 273 | 3.6 | 22.8 | 2 | 0.7% |
+| B | 11 | 127 | 1.2 | 11.1 | 5 | 3.9% |
+| A | 23 | 359 | 1.1 | 14.3 | 2 | 0.6% |
 | F | 8 | 25 | 0.2 | 1.2 | 0 | 0.0% |
 | E | 8 | 19 | 0.1 | 1.9 | 0 | 0.0% |
 | D | 8 | 5 | 0.0 | 0.5 | 0 | 0.0% |
@@ -48,21 +48,21 @@ Analytics API (watch time, retention, audience, traffic): ON
 ### Weekday (all)
 | group | n | views | views/day | views@48h avg | likes | like rate |
 |---|---|---|---|---|---|---|
-| Sat | 13 | 75 | 2.9 | 1.5 | 0 | 0.0% |
+| Sat | 13 | 76 | 2.7 | 5.8 | 0 | 0.0% |
 | Fri | 11 | 287 | 1.5 | 25.5 | 6 | 2.1% |
 | Tue | 17 | 280 | 1.1 | 13.5 | 4 | 1.4% |
-| Sun | 12 | 22 | 0.9 | 1.5 | 1 | 4.5% |
+| Sun | 12 | 22 | 0.8 | 1.5 | 1 | 4.5% |
 | Thu | 11 | 178 | 0.7 | 13.4 | 3 | 1.7% |
 | Wed | 13 | 87 | 0.4 | 5.4 | 3 | 3.4% |
-| Mon | 11 | 33 | 0.2 | 2.5 | 0 | 0.0% |
+| Mon | 11 | 35 | 0.3 | 2.5 | 0 | 0.0% |
 
 ### Top 5 videos by views/day
 | ep | kind | slot | views | views/day | likes | title |
 |---|---|---|---|---|---|---|
-| ep17 | s1 | 20:30 ET | 55 | 34.8 | 0 | My Son Said The Homeless Kid Is Casing My House #Shorts |
-| ep11 | s1 | 18:30 ET | 182 | 10.9 | 2 | My Niece Said Fire The Homeless Kid Or Else #Shorts |
-| sh008 | solo | 18:30 ET | 6 | 9.0 | 1 | My Daughter-in-Law Said I Signed My House Over To Her. Then I Opened M |
-| ep16 | s1 | 20:30 ET | 34 | 6.1 | 1 | My Daughter-in-Law Said Put My Dog Down #Shorts |
+| ep17 | s1 | 20:30 ET | 55 | 31.7 | 0 | My Son Said The Homeless Kid Is Casing My House #Shorts |
+| ep11 | s1 | 18:30 ET | 182 | 10.8 | 2 | My Niece Said Fire The Homeless Kid Or Else #Shorts |
+| sh008 | solo | 18:30 ET | 6 | 7.3 | 1 | My Daughter-in-Law Said I Signed My House Over To Her. Then I Opened M |
+| ep16 | s1 | 20:30 ET | 34 | 5.9 | 1 | My Daughter-in-Law Said Put My Dog Down #Shorts |
 | ep03 | s4 | 20:30 ET | 96 | 3.9 | 0 | I Took The Microphone At Our 50th Anniversary #Shorts |
 
 ### Watch time (Analytics API)
