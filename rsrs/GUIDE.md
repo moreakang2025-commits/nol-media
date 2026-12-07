@@ -15,6 +15,18 @@ One vertical Short per day, public at **20:30 ET** (best slot in our data). Engl
 - Every fact on screen and in the description must be in at least one reputable source; keep the source list in SOURCE.
 - No gore, no sexual content, no mocking victims. Sensitive topics (abuse, kidnapping) are told with respect; add a hotline line in FACT when it fits (US DV hotline 1-800-799-7233).
 
+## Where ideas come from (owner 2026-12-07)
+- Pick stories that ALREADY proved they work with real audiences: high-view YouTube Shorts/videos about real calls and incidents,
+  viral posts on Reddit (r/TalesFromTheFrontDesk, r/TalesFromRetail, r/TalesFromTechSupport, r/IDontWorkHereLady, r/LetsNotMeet,
+  r/Unexpected, r/MaliciousCompliance, r/911dispatchers, r/AskReddit threads such as "dispatchers, what call stuck with you"),
+  Threads and X posts with big likes/reposts, and the news coverage behind them.
+- Note the proof in SOURCE (e.g. "YouTube 4.2M views", "Reddit r/... 38k upvotes", "X 120k likes") plus the original link.
+- Keep what made people react: the exact punchline or turning-point phrase people quote in comments (one short phrase, under ~10 words),
+  the same beats and the twist. Write everything else as natural, everyday spoken English, the way people in the comments talk.
+  Do not copy a post, caption or script word for word, and never use anyone's original audio or video.
+- Labels must stay honest: only say "True story" when reputable news reported it. A viral Reddit/X/Threads story that news did not
+  confirm gets YEAR/caption "Based on a viral Reddit story" (or X/Threads) instead of "True story", and FACT says so.
+
 ## Script format (rsrs/scripts/rsNNN_slug.txt)
 ```
 TITLE: <max ~70 chars, hook formula, Title Case>
