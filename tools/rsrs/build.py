@@ -37,33 +37,33 @@ def parse(path):
 # ---------------- voice ----------------
 def tts(line, c):
     os.makedirs(CACHE, exist_ok=True)
-    prompt = (f"You are voice acting a real phone call. Speaker: {c['style']}. "
-              + (f"Delivery for this line: {line['dir']}. " if line["dir"] else "")
-              + "Sound natural and human, like a real recorded call, not like an announcer. "
-              "Say exactly the words below and nothing else:\n\n" + line["text"])
-    h = hashlib.sha1((c["voice"] + "|" + prompt).encode()).hexdigest()[:16]
+    who = c["style"].split(";")[0].split(",")[0].strip()
+    how = line["dir"] or "naturally, like a real phone call"
+    prompts = [f"Say {how}, as {who}: {line['text']}", f"Say {how}: {line['text']}", f"Say: {line['text']}"]
+    h = hashlib.sha1((c["voice"] + "|v3|" + prompts[0]).encode()).hexdigest()[:16]
     path = os.path.join(CACHE, h + ".wav")
     if os.path.exists(path): return read(path), "cache"
     key = os.environ.get("GEMINI_API_KEY")
     if not key:   # offline dry run: silence sized to the words
         return np.zeros(int(RATE * (0.6 + len(line["text"].split()) / 2.6)), np.float32), "offline"
     import requests, tts as MT
-    body = {"contents": [{"parts": [{"text": prompt}]}],
-            "generationConfig": {"responseModalities": ["AUDIO"],
-                                 "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": c["voice"]}}}}}
-    model = MT._pick_model(key); last = None
-    for attempt in range(5):
+    model = MT._pick_model(key); last = None; words = len(line["text"].split())
+    for attempt in range(6):
+        prompt = prompts[min(attempt // 2, 2)]
+        body = {"contents": [{"parts": [{"text": prompt}]}],
+                "generationConfig": {"responseModalities": ["AUDIO"],
+                                     "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": c["voice"]}}}}}
         try:
             r = requests.post(f"{API}/models/{model}:generateContent?key={key}", json=body, timeout=180)
-            if r.status_code in (429,) or r.status_code >= 500: raise RuntimeError(f"HTTP {r.status_code} {r.text[:150]}")
             if r.status_code == 402 or "prepayment" in r.text.lower(): raise SystemExit(f"GEMINI BILLING: {r.text[:300]}")
+            if r.status_code == 429 or r.status_code >= 500: raise RuntimeError(f"HTTP {r.status_code} {r.text[:150]}")
             r.raise_for_status()
             part = r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]
             a = np.frombuffer(MT._trim(MT._decode(base64.b64decode(part["data"]), part.get("mimeType", ""))), np.int16).astype(np.float32)
-            words = len(line["text"].split()); d = len(a) / RATE
-            if d > 1.2 + words * 0.9:   # runaway take (model added words) -> retry
-                last = f"too long {d:.1f}s for {words} words"; print("[voice]", last, flush=True); continue
-            write(path, a); print(f"[voice] {line['who']} {d:.1f}s {line['text'][:40]}", flush=True)
+            d = len(a) / RATE
+            if d > 1.5 + words * 0.75:   # it read the instructions too -> retry with a plainer prompt
+                last = f"too long {d:.1f}s for {words} words"; print("[voice]", last, "| prompt:", prompt[:60], flush=True); continue
+            write(path, a); print(f"[voice] OK {line['who']} {d:.1f}s ({words}w) {line['text'][:40]}", flush=True)
             return a, model
         except SystemExit: raise
         except Exception as e:
