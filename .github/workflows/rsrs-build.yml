@@ -1,0 +1,53 @@
+name: rsrs-build
+# Real Story, Real Situation — build sample call-recording Shorts (no upload).
+# rsrs/run.txt: one script id per line (rsrs/scripts/<id>.txt). Results: rsrs/results/<id>.mp4 + <id>_meta.json + <id>_frame.jpg
+on:
+  workflow_dispatch:
+  push:
+    paths: ["rsrs/run.txt"]
+permissions:
+  contents: write
+concurrency:
+  group: rsrs-build
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - name: Python packages and ffmpeg
+        run: |
+          pip install -q pillow numpy requests
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - name: Restore voice cache
+        uses: actions/cache/restore@v4
+        with:
+          path: rsrs/cache
+          key: rsrs-cache-${{ github.run_id }}
+          restore-keys: rsrs-cache-
+      - name: Build
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          mkdir -p rsrs/results
+          grep -v '^\s*$' rsrs/run.txt | while read -r ID _; do
+            python3 tools/rsrs/build.py rsrs/scripts/$ID.txt out/$ID || { echo "FAILED $ID" >> rsrs/results/errors.txt; continue; }
+            cp out/$ID/video.mp4 rsrs/results/$ID.mp4
+            cp out/$ID/meta.json rsrs/results/${ID}_meta.json
+            ffmpeg -v error -y -ss 8 -i out/$ID/video.mp4 -frames:v 1 -vf scale=540:-1 rsrs/results/${ID}_frame.jpg || true
+          done
+      - name: Save voice cache
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: rsrs/cache
+          key: rsrs-cache-${{ github.run_id }}
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "rsrs-bot"; git config user.email "rsrs-bot@users.noreply.github.com"
+          git add rsrs/results || true; git commit -m "rsrs: sample results" || true
+          for i in 1 2 3; do git pull --rebase -X theirs -q && git push && break; sleep 5; done || true

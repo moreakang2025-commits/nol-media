@@ -1,0 +1,33 @@
+TITLE: She Called 911 To Order A Pizza
+MOOD: tense
+SOURCE: Real case, Oregon (Ohio), November 2019 — NBC / CNN / Toledo Blade; the 911 audio was released. Caller not named; address invented.
+CAST: CALLER | Caller | caller | Leda | near | a young woman forcing herself to sound casual while she is terrified; someone dangerous is in the room
+CAST: DISPATCH | 911 | dispatch_m | Charon | phone | a calm, experienced male 911 dispatcher with 14 years on the job
+
+[CARD dial]
+[SFX ring]
+DISPATCH: 911, what's the address of your emergency?
+CALLER (too casual, forced brightness): Hi. I'd like to order a pizza.
+DISPATCH (confused): ...Ma'am, you called 911 to order a pizza?
+CALLER (casual, quick): Uh, yeah. It's for 214 Maple. Apartment six.
+DISPATCH (polite but firm): This is the wrong number to call for a pizza.
+CALLER (pressing, desperate under the calm): No. No, no. You're not understanding.
+[SFX silence]
+DISPATCH (slower, it clicks, quiet and serious): ...Okay. I'm getting it now. I got it.
+DISPATCH (gentle, low): Are you in danger right now? Just say yes or no.
+CALLER (casual voice, shaking underneath): Yes. A large pizza.
+DISPATCH: Is the other guy still there with you?
+CALLER (forced casual): Yes. With extra cheese.
+DISPATCH (calm): Is anyone hurt?
+CALLER (voice breaking for a second): ...My mom.
+DISPATCH (steady, reassuring): Okay. Stay on the line with me. You don't have to say anything else.
+[CARD off]
+[SFX radio]
+DISPATCH (into the radio, low and fast): All units, domestic in progress. Turn your sirens off before you get there. Caller ordered a pizza.
+[SFX radio]
+DISPATCH (warm, quiet): They're almost there. You did everything right.
+CALLER (whispering, about to cry): ...Thank you.
+[SFX knock]
+CAPTION: The dispatcher had 14 years on the job. He had never gotten a call like this.
+CAPTION: Officers arrived with their sirens off and arrested the man.
+CAPTION: True story. Ohio, 2019.

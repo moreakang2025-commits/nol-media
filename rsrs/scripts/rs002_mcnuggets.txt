@@ -1,0 +1,46 @@
+TITLE: She Called 911 Three Times Over McNuggets
+MOOD: funny
+SOURCE: Real case, Fort Pierce, Florida, March 2009 — AP / NBC / Fox reports; police released the 911 audio. Name changed.
+CAST: TASHA | Customer | tasha | Zephyr | near | a furious, dead-serious 27-year-old woman who truly believes this is an emergency
+CAST: DISPATCH1 | 911 | dispatch_f | Sulafat | phone | a patient, kind 911 dispatcher who is very confused
+CAST: DISPATCH2 | 911 | dispatch_m | Algenib | phone | a dry, tired male 911 dispatcher who has heard everything
+CAST: OFFICER | Officer | officer | Achird | room | a friendly police officer trying very hard not to laugh
+
+[BADGE CALL #1]
+[CARD receipt]
+[SFX ring]
+DISPATCH1: 911, what's your emergency?
+TASHA (serious, upset): Yes. I'm at McDonald's. I paid for a ten-piece McNuggets.
+DISPATCH1 (cautious): Okay...
+TASHA (outraged): And now they tell me they're OUT of McNuggets.
+DISPATCH1: Ma'am, is anybody hurt?
+TASHA (indignant): My money is hurt. They won't give it back. She's trying to make me eat a McDouble. I don't WANT a McDouble.
+DISPATCH1 (slow, confused): ...Is there a manager there?
+TASHA (sharp): Just send somebody.
+[SFX hangup]
+[BADGE CALL #2]
+[SFX ring]
+DISPATCH2 (flat): 911.
+TASHA (impatient): Hi, I called a minute ago. About the McNuggets.
+DISPATCH2 (long tired pause, deadpan): ...Yes. We're aware of the McNugget situation.
+TASHA: Is somebody coming or not?
+DISPATCH2 (deadpan): We've got an officer coming out there to talk to you.
+[SFX hangup]
+[BADGE CALL #3]
+[SFX ring]
+DISPATCH2 (starting to answer): 911—
+TASHA (immediately): It's me again.
+DISPATCH2 (big sigh, deadpan): ...Still no nuggets?
+TASHA (dead serious): Still no nuggets.
+[BADGE off]
+[CARD off]
+[SFX restaurant]
+OFFICER (gentle, holding back a laugh): Ma'am, I have to tell you. This is not an emergency.
+TASHA (passionate, dead serious): This IS an emergency. My McNuggets are an emergency.
+OFFICER (struggling not to laugh): ...I'm going to have to cite you for misusing 911.
+TASHA (shocked): For NUGGETS?
+OFFICER (deadpan): For calling 911. Three times. About nuggets.
+CAPTION: She was cited for misusing 911.
+CAPTION: Then McDonald's said she should have gotten a refund...
+CAPTION: ...and sent her a gift card for a free meal.
+CAPTION: True story. Florida, 2009.
