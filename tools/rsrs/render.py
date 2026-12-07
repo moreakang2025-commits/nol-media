@@ -22,9 +22,9 @@ AV = dict(
     grandma=dict(hair="bun", glasses=True, age="old", cardigan=True, pearls=True),
     man=dict(hair="short"), woman=dict(hair="long"),
     boss=dict(hair="parted", tie=True), clerk=dict(hair="ponytail", visor=True, nametag=True),
-    dispatch_f=dict(hair="bun", headset=True), dispatch_m=dict(hair="short", headset=True),
+    dispatch_f=dict(hair="bun"), dispatch_m=dict(hair="short"),   # no headsets: the ringing tone already says "phone call"
     officer=dict(hair="short", police=True), officer_f=dict(hair="bun", police=True),
-    tasha=dict(hair="curly"), caller=dict(hair="long", hoodie=True),
+    tasha=dict(hair="curly"), caller=dict(hair="long", hoodie=True, phone=False),
     girl=dict(hair="pigtails", child=True, bow=True), boy=dict(hair="spiky", child=True),
     teen=dict(hair="messy", hoodie=True), nurse=dict(hair="bun", nurse=True),
 )
@@ -155,7 +155,7 @@ def avatar(kind, size, mood="smile"):
         pen(_ell(cx, hy, hr * 1.12, vr * 1.12, 185, 355, 20))
         pen(_ell(cx - hr * 1.12, hy, hr * 0.1, vr * 0.16), close=True)
         pen([(cx - hr * 1.05, hy + vr * 0.12), (cx - hr * 0.55, my + vr * 0.06)]); dot(cx - hr * 0.5, my + vr * 0.06, w * 1.3)
-    if kind == "caller":   # phone at her ear
+    if k.get("phone"):   # phone at the ear (off by default, owner 2026-12-07)
         pen([(cx + hr * 1.0, hy - vr * 0.35), (cx + hr * 1.25, hy - vr * 0.35), (cx + hr * 1.25, hy + vr * 0.45), (cx + hr * 1.0, hy + vr * 0.45)], close=True)
     return im.resize((size, size), Image.LANCZOS)
 

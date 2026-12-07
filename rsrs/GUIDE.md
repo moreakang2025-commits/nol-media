@@ -45,10 +45,15 @@ KEY (delivery direction): line
 CAPTION: <ending text cards, 2–4 of them; the last one "True story. <Place>, <YYYY>.">
 ```
 - The first CAST is the person whose side we hear (top of screen); the other speaker appears at the bottom.
-- Characters (owner 2026-12-07: white pen doodles on black, no background, each with clear features): officer, officer_f (cap, star badge, uniform), grandpa (bald, glasses, mustache, cardigan), grandma (bun, glasses, pearls), girl (pigtails, bow), boy (spiky hair), teen (messy hair, hoodie), caller (long hair, phone), woman, man, tasha (curly hair), boss (tie), clerk (visor, name tag), nurse, dispatch_f, dispatch_m (headset), ken (older man, glasses). Pick the one that matches the real person; add a new one in tools/rsrs/render.py AV (features as flags) when a story needs it.
+- Characters (owner 2026-12-07: white pen doodles on black, no background, each with clear features): officer, officer_f (cap, star badge, uniform), grandpa (bald, glasses, mustache, cardigan), grandma (bun, glasses, pearls), girl (pigtails, bow), boy (spiky hair), teen (messy hair, hoodie), caller (long hair, phone), woman, man, tasha (curly hair), boss (tie), clerk (visor, name tag), nurse, dispatch_f, dispatch_m (no headsets or phones: the ringing tone already tells it's a call), ken (older man, glasses). Pick the one that matches the real person; add a new one in tools/rsrs/render.py AV (features as flags) when a story needs it.
 - Voices (Gemini prebuilt): women Kore, Zephyr, Leda, Sulafat, Aoede, Laomedeia; men Charon, Enceladus, Alnilam, Algenib, Achird, Orus, Puck.
 - 15–30 dialogue lines. First line must hook in 3 seconds. Short lines sound natural; use "...", interruptions, deadpan.
 - The last line of dialogue is the punch (twist / reveal / relief); then CAPTION cards deliver the real-world outcome.
+
+## Hooks and thumbnail copy (owner 2026-12-07)
+Borrow freely the hook / title / thumbnail-copy patterns that work on the reference channels (통신보안, 인생 녹음 중, 받아볼까)
+and on viral posts, Americanized: e.g. "한밤중에 직원에게 걸려온 전화" -> "My Boss Called Me At 2 AM", "~하는 이유" -> "Why My Husband ___".
+The dialogue itself is always our own: take the situation type and the beat structure, write new lines and a new punchline.
 
 ## Title formulas that work (reference channels)
 "She Called 911 To ___", "He Thought He Lived Alone", "What The Police Found In ___", "The Dispatcher Realized ___",
