@@ -1,7 +1,12 @@
 # Real Story, Real Situation — writing and publishing guide
 
 Channel: Front Porch Stories (@thefrontporchstoriestv), playlist "Real Story, Real Situation".
-One vertical Short per day, public at **20:30 ET** (best slot in our data). English only.
+**Two vertical Shorts per day** (owner 2026-12-08), English only:
+- **12:30 ET** — a PROVEN borrowed story: 통신보안 adaptation (top-viewed first) or a viral YouTube/Reddit/X/Threads story.
+- **20:30 ET** (our best slot) — the strongest story of the day: a real news story (funny / scary / moving), or a proven one if it is stronger.
+Never put two stories of the same lane on the same day. Keep 3 days (6 slots) scheduled ahead. Build at most 4 videos per run (Gemini quota).
+Review every Monday: per-video views@48h on 2-a-day vs the old 1-a-day data; if per-video views fall by more than half for two weeks,
+tell the owner and suggest going back to one a day.
 
 ## Owner rules (2026-12-07)
 - Screen shows ONLY the two people of the call, the captions and the waveform. No pictures, cards, badges or screens.
@@ -73,5 +78,5 @@ Note the original URL and view count in SOURCE.
 - Build + upload: put lines `rsNNN_slug true YYYY-MM-DD 20:30` in rsrs/run.txt and push → workflow rsrs-build
   (tools/rsrs/build.py voices/video/thumbnail/metadata → tools/rsrs/publish.py private upload with publishAt, captions, playlist).
 - Results: rsrs/results/<id>.mp4, _thumb.jpg, _meta.json, _upload.json (video_id, status_now.publishAt, playlist); errors in rsrs/results/errors.txt.
-- Record every scheduled date in rsrs/schedule.json and a row in rsrs/LOG.md (id, US date, lane, story, place/year, sources).
+- Record every scheduled slot ("YYYY-MM-DD HH:MM") in rsrs/schedule.json and a row in rsrs/LOG.md (id, US date, lane, story, place/year, sources).
 - Gemini 429 "exceeded your current quota" = out of quota/credits → tell the owner to check https://ai.studio/projects.
