@@ -4,7 +4,6 @@ SOURCE: Real case, Oregon (Ohio), November 2019 — NBC / CNN / Toledo Blade; th
 CAST: CALLER | Caller | caller | Leda | near | a young woman forcing herself to sound casual while she is terrified; someone dangerous is in the room
 CAST: DISPATCH | 911 | dispatch_m | Charon | phone | a calm, experienced male 911 dispatcher with 14 years on the job
 
-[CARD dial]
 [SFX ring]
 DISPATCH: 911, what's the address of your emergency?
 CALLER (too casual, forced brightness): Hi. I'd like to order a pizza.
@@ -21,7 +20,6 @@ CALLER (forced casual): Yes. With extra cheese.
 DISPATCH (calm): Is anyone hurt?
 CALLER (voice breaking for a second): ...My mom.
 DISPATCH (steady, reassuring): Okay. Stay on the line with me. You don't have to say anything else.
-[CARD off]
 [SFX radio]
 DISPATCH (into the radio, low and fast): All units, domestic in progress. Turn your sirens off before you get there. Caller ordered a pizza.
 [SFX radio]

@@ -58,15 +58,15 @@ def _gemini(prompt, sc, label):
             last = e; print(f"[voice] {label} attempt {attempt+1}: {e}", flush=True); time.sleep(8 * (attempt + 1))
     raise RuntimeError(f"TTS failed: {last}")
 
-def chunks(lines, maxw=110):
-    out, cur, spk, n = [], [], [], 0
-    for ln in lines:
-        w = len(ln["text"].split())
-        if cur and (n + w > maxw or (ln["who"] not in spk and len(spk) == 2)):
-            out.append(cur); cur, spk, n = [], [], 0
-        cur.append(ln); n += w
-        if ln["who"] not in spk: spk.append(ln["who"])
-    if cur: out.append(cur)
+def chunks(lines):
+    """One exchange per request: a line, plus the next line if another speaker says it.
+    Two lines give exactly one speaker change to find, so captions land on the right words."""
+    out, i = [], 0
+    while i < len(lines):
+        if i + 1 < len(lines) and lines[i + 1]["who"] != lines[i]["who"]:
+            out.append([lines[i], lines[i + 1]]); i += 2
+        else:
+            out.append([lines[i]]); i += 1
     return out
 
 def synth_chunk(ch, cast, scene):
@@ -97,32 +97,30 @@ def synth_chunk(ch, cast, scene):
     write(path, a); time.sleep(5)
     return a, "gemini"
 
-def split(a, texts):
-    """Cut one chunk into lines at the silences closest to where each line should end (by word count)."""
-    n = len(texts)
-    if n == 1: return [a]
+def pauses(a, min_ms=90):
     fr = 240; m = len(a) // fr
-    e = np.sqrt((a[: m * fr].reshape(m, fr) ** 2).mean(1)) if m else np.zeros(0)
-    thr = max(150.0, 0.06 * float(np.percentile(e, 95))) if m else 0
-    quiet = e < thr; cands = []; i = 0
+    if m < 3: return []
+    e = np.sqrt((a[: m * fr].reshape(m, fr) ** 2).mean(1))
+    thr = max(120.0, 0.05 * float(np.percentile(e, 95))); quiet = e < thr; out = []; i = 0
     while i < m:
         if quiet[i]:
             j = i
             while j < m and quiet[j]: j += 1
-            if j - i >= 10 and i > 0 and j < m: cands.append(((i + j) / 2 * fr / RATE, (j - i) * fr / RATE))
+            if j - i >= min_ms // 10 and i > 0 and j < m: out.append((i * fr / RATE, j * fr / RATE))
             i = j
         else: i += 1
-    total = len(a) / RATE; wts = [len(t.split()) + 1.5 for t in texts]; cum = np.cumsum(wts) / sum(wts)
-    cuts, prev = [], 0.0
-    for k in range(n - 1):
-        target = cum[k] * total
-        ok = [c for c in cands if c[0] > prev + 0.35 and c[0] < total - 0.35 * (n - 1 - k)]
-        if ok:
-            mid = min(ok, key=lambda c: abs(c[0] - target) - 0.8 * min(c[1], 0.8))[0]
-        else: mid = max(prev + 0.35, target)
-        cuts.append(mid); prev = mid
-    edges = [0] + [int(c * RATE) for c in cuts] + [len(a)]
-    return [a[edges[k]:edges[k + 1]] for k in range(n)]
+    return out
+
+def split(a, texts):
+    if len(texts) == 1: return [a]
+    total = len(a) / RATE; w0, w1 = len(texts[0].split()), len(texts[1].split())
+    target = total * (w0 + 1) / (w0 + w1 + 2)
+    c = [p for p in pauses(a) if 0.12 * total < (p[0] + p[1]) / 2 < 0.92 * total]
+    if c:   # the turn change is normally the longest pause; nearness to the word-count estimate breaks ties
+        best = max(c, key=lambda p: (p[1] - p[0]) - 0.15 * abs((p[0] + p[1]) / 2 - target))
+        cut = int((best[0] + best[1]) / 2 * RATE)
+    else: cut = int(target * RATE)
+    return [a[:cut], a[cut:]]
 
 def voices(items, cast, meta):
     lines = [it for it in items if it["t"] == "line"]
@@ -151,11 +149,9 @@ def bandpass(a, lo, hi):
     return np.fft.irfft(F * g, len(a))
 
 def mic(a, kind):
-    if kind == "phone":   # far end of a call: narrow band, slight crunch, line hiss
-        b = bandpass(a, 320, 3300); b = np.tanh(b / 14000) * 14000 * 1.05
-        return b + rng.normal(0, 90, len(b))
-    if kind == "near": return bandpass(a, 110, 7500) + rng.normal(0, 50, len(a))
-    return bandpass(a, 90, 9000) + rng.normal(0, 40, len(a))   # room
+    if kind == "phone": return bandpass(a, 260, 3600) * 1.1   # far end of the call: clean narrow band, no hiss
+    if kind == "near": return bandpass(a, 100, 8000)
+    return bandpass(a, 80, 9500)
 
 # ---------------- sound effects (synthesized) ----------------
 def t(sec): return np.arange(int(sec * RATE)) / RATE
@@ -177,10 +173,9 @@ def sfx(name):
         b = np.sign(np.sin(2 * np.pi * 150 * t(0.38))) * 2500 * env(int(0.38 * RATE))
         return np.concatenate([b, sil(0.2), b, sil(0.2), tone([1320, 1760], 0.18, 3000), sil(0.4)])
     if "ring" in n:
-        return np.concatenate([tone([440, 480], 1.4, 3500), sil(0.5), tone([440, 480], 0.9, 3500), sil(0.15),
-                               rng.normal(0, 1, int(0.03 * RATE)) * 5000, sil(0.3)])
+        return np.concatenate([tone([440, 480], 1.4, 3500), sil(0.5), tone([440, 480], 0.9, 3500), sil(0.4)])
     if "hangup" in n or "drop" in n:
-        return np.concatenate([rng.normal(0, 1, int(0.03 * RATE)) * 5000, sil(0.25)] +
+        return np.concatenate([sil(0.25)] +
                               [np.concatenate([tone([480, 620], 0.25, 3200), sil(0.25)]) for _ in range(3)] + [sil(0.3)])
     if "cardoor" in n:
         steps = [np.concatenate([thump(2500, 0.12, 120), sil(0.33)]) for _ in range(4)]
@@ -195,8 +190,7 @@ def sfx(name):
     if "restaurant" in n:
         x = bandpass(rng.normal(0, 1, int(1.6 * RATE)), 150, 2500) * 1500
         return np.concatenate([thump(8000, 0.3, 60), x * env(len(x), 0.2, 0.4)])
-    if "radio" in n:
-        return np.concatenate([bandpass(rng.normal(0, 1, int(0.22 * RATE)), 800, 4000) * 5000, sil(0.15)])
+    if "radio" in n: return sil(0.35)
     if "knock" in n:
         return np.concatenate([sil(0.3)] + [np.concatenate([thump(9000, 0.15, 110), sil(0.18)]) for _ in range(3)] + [sil(0.6)])
     if "silence" in n: return sil(1.6)
