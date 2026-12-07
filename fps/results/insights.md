@@ -1,18 +1,18 @@
-# Front Porch Stories — insights (2026-12-07 15:25 UTC)
+# Front Porch Stories — insights (2026-12-07 15:26 UTC)
 Channel: 8 subscribers, 949 total views. Public FPS videos analysed: 88.
 Analytics API (watch time, retention, audience, traffic): ON
 
 ### Long-form vs Shorts
 | group | n | views | views/day | views@48h avg | likes | like rate |
 |---|---|---|---|---|---|---|
-| Shorts | 71 | 806 | 1.3 | 10.1 | 9 | 1.1% |
+| Shorts | 71 | 805 | 1.3 | 10.1 | 9 | 1.1% |
 | long-form | 17 | 157 | 0.4 | 6.3 | 8 | 5.1% |
 
 ### Short role (which part of the story)
 | group | n | views | views/day | views@48h avg | likes | like rate |
 |---|---|---|---|---|---|---|
 | s1 insult | 17 | 452 | 3.6 | 22.5 | 7 | 1.5% |
-| standalone Short | 8 | 32 | 2.0 | 3.3 | 1 | 3.1% |
+| standalone Short | 8 | 31 | 1.9 | 3.3 | 1 | 3.2% |
 | s4 payoff | 17 | 205 | 0.6 | 13.1 | 1 | 0.5% |
 | s2 plan | 15 | 83 | 0.3 | 4.1 | 0 | 0.0% |
 | s3 hidden card | 14 | 34 | 0.1 | 2.0 | 0 | 0.0% |
@@ -21,7 +21,7 @@ Analytics API (watch time, retention, audience, traffic): ON
 | group | n | views | views/day | views@48h avg | likes | like rate |
 |---|---|---|---|---|---|---|
 | 20:30 ET | 17 | 312 | 3.0 | 16.1 | 2 | 0.6% |
-| 18:30 ET | 23 | 286 | 1.4 | 11.4 | 3 | 1.0% |
+| 18:30 ET | 23 | 285 | 1.3 | 11.4 | 3 | 1.1% |
 | 12:30 ET | 16 | 172 | 0.6 | 10.1 | 4 | 2.3% |
 | 15:30 ET | 15 | 36 | 0.1 | 2.1 | 0 | 0.0% |
 
@@ -39,8 +39,8 @@ Analytics API (watch time, retention, audience, traffic): ON
 | group | n | views | views/day | views@48h avg | likes | like rate |
 |---|---|---|---|---|---|---|
 | C | 13 | 273 | 3.8 | 19.8 | 2 | 0.7% |
-| B | 11 | 127 | 1.2 | 11.8 | 5 | 3.9% |
 | A | 23 | 357 | 1.2 | 14.3 | 2 | 0.6% |
+| B | 11 | 126 | 1.2 | 11.8 | 5 | 4.0% |
 | F | 8 | 25 | 0.2 | 1.2 | 0 | 0.0% |
 | E | 8 | 19 | 0.1 | 1.9 | 0 | 0.0% |
 | D | 8 | 5 | 0.0 | 0.5 | 0 | 0.0% |
@@ -48,7 +48,7 @@ Analytics API (watch time, retention, audience, traffic): ON
 ### Weekday (all)
 | group | n | views | views/day | views@48h avg | likes | like rate |
 |---|---|---|---|---|---|---|
-| Sat | 13 | 76 | 2.9 | 1.5 | 0 | 0.0% |
+| Sat | 13 | 75 | 2.9 | 1.5 | 0 | 0.0% |
 | Fri | 11 | 287 | 1.5 | 25.5 | 6 | 2.1% |
 | Tue | 17 | 280 | 1.1 | 13.5 | 4 | 1.4% |
 | Sun | 12 | 22 | 0.9 | 1.5 | 1 | 4.5% |
