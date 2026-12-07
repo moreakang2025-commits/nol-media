@@ -58,6 +58,12 @@ Lane "K-call adaptation" (owner 2026-12-07): about every third video, take a top
 (youtube.com/@통신보안유튜브/shorts, sort by popular) as the premise: same situation, same relationship, same twist idea and the
 title/thumbnail hook Americanized — but American characters and setting and entirely new English lines and a new last line.
 These are not news stories: no "True story" label.
+UPDATE 2026-12-07: the owner reports permission from 통신보안 ("영어 콘텐츠 제작에 써도됩니다." — use for English content).
+So for 통신보안 shorts a close English adaptation is allowed: keep the original conversation line by line, translated into natural
+American English (American names, places, money, workplaces), and keep their title/thumbnail hook Americanized.
+How to get their lines without downloading anything: open the short in the built-in browser, pause the <video> with JS, step
+currentTime every ~1.2 s and zoom-screenshot the caption area (their captions are burned into the video), read the Korean lines.
+Note the original URL and view count in SOURCE.
 
 ## Title formulas that work (reference channels)
 "She Called 911 To ___", "He Thought He Lived Alone", "What The Police Found In ___", "The Dispatcher Realized ___",

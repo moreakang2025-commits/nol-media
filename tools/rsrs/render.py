@@ -27,6 +27,7 @@ AV = dict(
     tasha=dict(hair="curly"), caller=dict(hair="long", hoodie=True, phone=False),
     girl=dict(hair="pigtails", child=True, bow=True), boy=dict(hair="spiky", child=True),
     teen=dict(hair="messy", hoodie=True), nurse=dict(hair="bun", nurse=True),
+    manager_f=dict(hair="bun", glasses=True, nametag=True),
 )
 INK = (245, 245, 240)
 
