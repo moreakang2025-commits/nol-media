@@ -35,43 +35,109 @@ def parse(path):
     return meta, cast, items
 
 # ---------------- voice ----------------
-def tts(line, c):
-    os.makedirs(CACHE, exist_ok=True)
-    how = line["dir"] or "naturally, like someone on a real phone call"
-    q = line["text"].replace('"', "'")
-    prompts = [f'Say {how}:\n"{q}"', f'Say {how}:\n"{q}"', f'Say:\n"{q}"']
-    h = hashlib.sha1((c["voice"] + "|v4|" + prompts[0]).encode()).hexdigest()[:16]
-    path = os.path.join(CACHE, h + ".wav")
-    if os.path.exists(path): return read(path), "cache"
-    key = os.environ.get("GEMINI_API_KEY")
-    if not key:   # offline dry run: silence sized to the words
-        return np.zeros(int(RATE * (0.6 + len(line["text"].split()) / 2.6)), np.float32), "offline"
+def _name(k): return k.title().replace("_", "")
+
+def _gemini(prompt, sc, label):
+    key = os.environ["GEMINI_API_KEY"]
     import requests, tts as MT
-    model = MT._pick_model(key); last = None; words = len(line["text"].split())
-    for attempt in range(9):
-        prompt = prompts[min(attempt // 3, 2)]
-        body = {"contents": [{"parts": [{"text": prompt}]}],
-                "generationConfig": {"responseModalities": ["AUDIO"],
-                                     "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": c["voice"]}}}}}
+    model = MT._pick_model(key); last = None
+    body = {"contents": [{"parts": [{"text": prompt}]}],
+            "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": sc}}
+    for attempt in range(8):
         try:
-            r = requests.post(f"{API}/models/{model}:generateContent?key={key}", json=body, timeout=180)
+            r = requests.post(f"{API}/models/{model}:generateContent?key={key}", json=body, timeout=300)
             if r.status_code == 402 or "prepayment" in r.text.lower(): raise SystemExit(f"GEMINI BILLING: {r.text[:300]}")
             if r.status_code == 429:
-                print("[voice] rate limit, waiting 45s", flush=True); time.sleep(45); continue
+                last = r.text[:300]; print(f"[voice] {label} 429: {r.text[:200]}", flush=True); time.sleep(40 + 20 * attempt); continue
             if r.status_code >= 500: raise RuntimeError(f"HTTP {r.status_code} {r.text[:150]}")
             r.raise_for_status()
             part = r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]
-            a = np.frombuffer(MT._trim(MT._decode(base64.b64decode(part["data"]), part.get("mimeType", ""))), np.int16).astype(np.float32)
-            d = len(a) / RATE
-            if d > 2.2 + words * 0.85:   # it read the instructions too -> retry with a plainer prompt
-                last = f"too long {d:.1f}s for {words} words"; print("[voice]", last, "| prompt:", prompt[:60], flush=True); continue
-            time.sleep(6)   # stay under the TTS per-minute limit
-            write(path, a); print(f"[voice] OK {line['who']} {d:.1f}s ({words}w) {line['text'][:40]}", flush=True)
-            return a, model
+            return np.frombuffer(MT._trim(MT._decode(base64.b64decode(part["data"]), part.get("mimeType", ""))), np.int16).astype(np.float32)
         except SystemExit: raise
         except Exception as e:
-            last = e; print(f"[voice] attempt {attempt+1}: {e}", flush=True); time.sleep(6 * (attempt + 1))
+            last = e; print(f"[voice] {label} attempt {attempt+1}: {e}", flush=True); time.sleep(8 * (attempt + 1))
     raise RuntimeError(f"TTS failed: {last}")
+
+def chunks(lines, maxw=110):
+    out, cur, spk, n = [], [], [], 0
+    for ln in lines:
+        w = len(ln["text"].split())
+        if cur and (n + w > maxw or (ln["who"] not in spk and len(spk) == 2)):
+            out.append(cur); cur, spk, n = [], [], 0
+        cur.append(ln); n += w
+        if ln["who"] not in spk: spk.append(ln["who"])
+    if cur: out.append(cur)
+    return out
+
+def synth_chunk(ch, cast, scene):
+    spk = list(dict.fromkeys(l["who"] for l in ch)); words = sum(len(l["text"].split()) for l in ch)
+    if len(spk) == 1:
+        c = cast[spk[0]]
+        prompt = (f"Read this aloud as {c['style']}. {scene} Say only these words, nothing else:\n\n"
+                  + "\n".join(l["text"] for l in ch))
+        sc = {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": c["voice"]}}}
+    else:
+        desc = " ".join(f"{_name(k)} is {cast[k]['style']}." for k in spk)
+        body = "\n".join(f"{_name(l['who'])}: {l['text']}" for l in ch)
+        prompt = (f"TTS the following real phone call between {_name(spk[0])} and {_name(spk[1])}. {desc} {scene} "
+                  f"Make it sound like a real recorded call, natural and human, with real pauses between turns. "
+                  f"Speak only the words after each name.\n\n{body}")
+        sc = {"multiSpeakerVoiceConfig": {"speakerVoiceConfigs": [
+            {"speaker": _name(k), "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": cast[k]["voice"]}}} for k in spk]}}
+    os.makedirs(CACHE, exist_ok=True)
+    h = hashlib.sha1(("v5|" + prompt + repr(sc)).encode()).hexdigest()[:16]
+    path = os.path.join(CACHE, h + ".wav")
+    if os.path.exists(path): return read(path), "cache"
+    if not os.environ.get("GEMINI_API_KEY"):
+        return np.concatenate([np.concatenate([np.ones(int(RATE * (0.4 + len(l["text"].split()) / 2.6))) * 1000, np.zeros(int(0.5 * RATE))]) for l in ch]), "offline"
+    best = None
+    for take in range(3):
+        a = _gemini(prompt, sc, h); d = len(a) / RATE; wpm = words / max(d, 0.1) * 60
+        print(f"[voice] chunk {h} take {take+1}: {d:.1f}s {words}w {wpm:.0f} wpm", flush=True)
+        if best is None or abs(wpm - 140) < abs(best[1] - 140): best = (a, wpm)
+        if 85 <= wpm <= 210: break
+        time.sleep(10)
+    write(path, best[0]); time.sleep(8)
+    return best[0], "gemini"
+
+def split(a, texts):
+    """Cut one chunk into lines at the silences closest to where each line should end (by word count)."""
+    n = len(texts)
+    if n == 1: return [a]
+    fr = 240; m = len(a) // fr
+    e = np.sqrt((a[: m * fr].reshape(m, fr) ** 2).mean(1)) if m else np.zeros(0)
+    thr = max(150.0, 0.06 * float(np.percentile(e, 95))) if m else 0
+    quiet = e < thr; cands = []; i = 0
+    while i < m:
+        if quiet[i]:
+            j = i
+            while j < m and quiet[j]: j += 1
+            if j - i >= 10 and i > 0 and j < m: cands.append(((i + j) / 2 * fr / RATE, (j - i) * fr / RATE))
+            i = j
+        else: i += 1
+    total = len(a) / RATE; wts = [len(t.split()) + 1.5 for t in texts]; cum = np.cumsum(wts) / sum(wts)
+    cuts, prev = [], 0.0
+    for k in range(n - 1):
+        target = cum[k] * total
+        ok = [c for c in cands if c[0] > prev + 0.35 and c[0] < total - 0.35 * (n - 1 - k)]
+        if ok:
+            mid = min(ok, key=lambda c: abs(c[0] - target) - 0.8 * min(c[1], 0.8))[0]
+        else: mid = max(prev + 0.35, target)
+        cuts.append(mid); prev = mid
+    edges = [0] + [int(c * RATE) for c in cuts] + [len(a)]
+    return [a[edges[k]:edges[k + 1]] for k in range(n)]
+
+def voices(items, cast, meta):
+    lines = [it for it in items if it["t"] == "line"]
+    scene = {"scary": "The mood is tense and frightening; speak quietly, with real fear.",
+             "tense": "The mood is tense; someone is in danger and every word is careful.",
+             "funny": "The mood is funny but everyone is dead serious, which makes it funnier."}.get(meta.get("mood"), "")
+    eng = set()
+    for ch in chunks(lines):
+        a, e = synth_chunk(ch, cast, scene); eng.add(e)
+        for ln, piece in zip(ch, split(a, [l["text"] for l in ch])):
+            ln["audio"] = piece
+    return eng
 
 def write(path, a):
     with wave.open(path, "wb") as w:
@@ -160,7 +226,7 @@ def build(script, out):
     bottom = keys[1]
     card = badge = None; drone_on = None
     audio, segs, pos = [], [], 0.0
-    engine = set()
+    engine = voices(items, cast, meta)
     nlines = sum(1 for it in items if it["t"] == "line")
     done = 0
     for i, it in enumerate(items):
@@ -171,7 +237,7 @@ def build(script, out):
             if "drone" in it["v"] and drone_on is None: drone_on = pos
             a = sfx(it["v"]); spk = None; line = None
         elif it["t"] == "line":
-            c = cast[it["who"]]; raw, eng = tts(it, c); engine.add(eng)
+            c = cast[it["who"]]; raw = it["audio"]
             if it["who"] != top: bottom = it["who"]
             a = np.concatenate([mic(raw, c["mic"]), sil(0.32)]); spk = (it["who"],); line = it["text"]; done += 1
         else:   # caption
