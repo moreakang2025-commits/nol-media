@@ -1,0 +1,12 @@
+{
+ "tts": "gemini",
+ "tts_fallback_chunks": 0,
+ "img_gemini": 2,
+ "img_pollinations": 0,
+ "img_substituted": 0,
+ "library_made": [
+  "sh010_son_exposed",
+  "sh010_toby_lap"
+ ],
+ "gemini_error": ""
+}
