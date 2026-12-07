@@ -20,12 +20,13 @@ One vertical Short per day, public at **20:30 ET** (best slot in our data). Engl
   viral posts on Reddit (r/TalesFromTheFrontDesk, r/TalesFromRetail, r/TalesFromTechSupport, r/IDontWorkHereLady, r/LetsNotMeet,
   r/Unexpected, r/MaliciousCompliance, r/911dispatchers, r/AskReddit threads such as "dispatchers, what call stuck with you"),
   Threads and X posts with big likes/reposts, and the news coverage behind them.
-- Note the proof in SOURCE (e.g. "YouTube 4.2M views", "Reddit r/... 38k upvotes", "X 120k likes") plus the original link.
+- Note the proof in SOURCE (e.g. "YouTube 4.2M views", "Reddit r/... 38k upvotes", "X 120k likes") plus the original link. SOURCE is internal only: never put sources or outlet names in the title, description or captions (owner 2026-12-07).
 - Keep what made people react: the exact punchline or turning-point phrase people quote in comments (one short phrase, under ~10 words),
   the same beats and the twist. Write everything else as natural, everyday spoken English, the way people in the comments talk.
   Do not copy a post, caption or script word for word, and never use anyone's original audio or video.
-- Labels must stay honest: only say "True story" when reputable news reported it. A viral Reddit/X/Threads story that news did not
-  confirm gets YEAR/caption "Based on a viral Reddit story" (or X/Threads) instead of "True story", and FACT says so.
+- Labels (owner 2026-12-07): say "True story" (last caption, thumbnail stamp, FACT) only when reputable news reported it.
+  For a story that news did not confirm, add NO label at all: leave YEAR empty, end on the story's own last line, and write FACT
+  without "true story". Never claim "true story" for something unconfirmed.
 
 ## Script format (rsrs/scripts/rsNNN_slug.txt)
 ```
@@ -34,7 +35,7 @@ MOOD: funny | scary | tense
 SOURCE: <what/where/when — outlets>
 THUMB: <3–7 words, ALL CAPS or a quoted line>
 HOOK: <1–2 sentences for the description>
-FACT: True story: <place, date>, as reported by <outlets>. <Name changed; voices are re-enacted.> [hotline if relevant]
+FACT: True story: <place, date>. <Name changed; voices are re-enacted.> [hotline if relevant]   (no outlet names; drop "True story" if not news-confirmed)
 TAGS: <8–12 comma tags, include "real story real situation">
 YEAR: <Place, YYYY>   (shown on the thumbnail stamp)
 CAST: KEY | On-screen label | avatar | GeminiVoice | near|phone|room | <one-line voice/acting description>

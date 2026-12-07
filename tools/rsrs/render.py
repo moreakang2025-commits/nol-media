@@ -222,9 +222,10 @@ def thumb(hook, top, bottom, year, out, mood="smile"):
     for i in range(40):
         x = 300 + i * 12; amp = abs(math.sin(i * 0.7)) * 60 + 8
         d.line([x, yy + 560 - amp, x, yy + 560 + amp], fill=CYAN, width=6)
-    sf = font(FB, 58); st = f"TRUE STORY · {year.upper()}"
-    sw = d.textlength(st, font=sf)
-    d.rounded_rectangle([(W - sw) / 2 - 30, H - 260, (W + sw) / 2 + 30, H - 170], radius=16, fill=RED)
-    d.text(((W - sw) / 2, H - 252), st, font=sf, fill=WHITE)
+    if year.strip():   # only news-confirmed stories carry the TRUE STORY stamp
+        sf = font(FB, 58); st = f"TRUE STORY · {year.upper()}"
+        sw = d.textlength(st, font=sf)
+        d.rounded_rectangle([(W - sw) / 2 - 30, H - 260, (W + sw) / 2 + 30, H - 170], radius=16, fill=RED)
+        d.text(((W - sw) / 2, H - 252), st, font=sf, fill=WHITE)
     im.save(out, quality=90)
     return out
