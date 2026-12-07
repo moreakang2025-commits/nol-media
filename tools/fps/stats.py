@@ -76,7 +76,7 @@ def main():
                      "seconds": secs(v["contentDetails"]["duration"]), "views": views, "likes": likes,
                      "comments": int(s.get("commentCount", 0)), "like_rate": round(likes / views, 4) if views else None})
     today = dt.date.today().isoformat(); start = "2026-11-01"
-    an = {"scope_ok": "yt-analytics" in scopes}
+    an = {"scope_ok": "yt-analytics" in scopes, "scopes": scopes}
     if an["scope_ok"]:
         vf = ",".join(ids[:200])
         an["by_video"] = analytics(hdr, start, today, dimensions="video", filters=f"video=={vf}",
