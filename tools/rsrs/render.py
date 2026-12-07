@@ -204,3 +204,27 @@ def frame(title, top, bottom, speaker, line, timer, out, mood="smile", card_kind
     if dim > 0: im = Image.blend(im, Image.new("RGB", (W, H), (0, 0, 0)), dim)
     im.save(out)
     return out
+
+def thumb(hook, top, bottom, year, out, mood="smile"):
+    """Vertical thumbnail: REC frame, big hook text, the two people of the call, 'TRUE STORY' stamp."""
+    im = Image.new("RGB", (W, H), (8, 8, 8)); d = ImageDraw.Draw(im)
+    m, L = 56, 140
+    for (x, y, dx, dy) in [(m, m, 1, 1), (W - m, m, -1, 1), (m, H - m, 1, -1), (W - m, H - m, -1, -1)]:
+        d.line([x, y, x + dx * L, y], fill=WHITE, width=8); d.line([x, y, x, y + dy * L], fill=WHITE, width=8)
+    d.ellipse([m + 44, m + 46, m + 76, m + 78], fill=RED); d.text((m + 90, m + 36), "REC", font=font(FB, 44), fill=WHITE)
+    tag = font(FB, 40); t = "REAL STORY · REAL SITUATION"
+    d.text(((W - d.textlength(t, font=tag)) / 2, 230), t, font=tag, fill=YEL)
+    f = fit_font(d, hook, W - 160, 4, (120, 108, 96, 86, 76))
+    y = text_block(d, 80, 320, hook, f, WHITE, W - 160, align="center", spacing=16, balance=True)
+    a1 = avatar(top[1], 520, mood); a2 = avatar(bottom[1], 520, mood)
+    yy = max(y + 60, 900)
+    im.paste(a1, (40, yy), a1); im.paste(a2, (W - 560, yy + 160), a2)
+    for i in range(40):
+        x = 300 + i * 12; amp = abs(math.sin(i * 0.7)) * 60 + 8
+        d.line([x, yy + 560 - amp, x, yy + 560 + amp], fill=CYAN, width=6)
+    sf = font(FB, 58); st = f"TRUE STORY · {year.upper()}"
+    sw = d.textlength(st, font=sf)
+    d.rounded_rectangle([(W - sw) / 2 - 30, H - 260, (W + sw) / 2 + 30, H - 170], radius=16, fill=RED)
+    d.text(((W - sw) / 2, H - 252), st, font=sf, fill=WHITE)
+    im.save(out, quality=90)
+    return out

@@ -1,6 +1,11 @@
 TITLE: She Called 911 To Order A Pizza
 MOOD: tense
 SOURCE: Real case, Oregon (Ohio), November 2019 — NBC / CNN / Toledo Blade; the 911 audio was released. Caller not named; address invented.
+THUMB: SHE ORDERED A PIZZA FROM 911
+HOOK: "I'd like to order a pizza." The 911 dispatcher almost hung up. Then he understood what she was really saying.
+FACT: True story: Oregon, Ohio, November 2019, as reported by NBC News, CNN and the Toledo Blade. Caller not named; voices are re-enacted. If you or someone you know needs help in the US: National Domestic Violence Hotline 1-800-799-7233.
+TAGS: 911 pizza call, 911 dispatcher, smart 911 call, real 911 call, true story, emotional true story, dispatcher hero, domestic violence awareness, real story real situation
+YEAR: Ohio, 2019
 CAST: CALLER | Caller | caller | Leda | near | a young woman forcing herself to sound casual while she is terrified; someone dangerous is in the room
 CAST: DISPATCH | 911 | dispatch_m | Charon | phone | a calm, experienced male 911 dispatcher with 14 years on the job
 

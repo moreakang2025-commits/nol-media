@@ -28,17 +28,25 @@ jobs:
           path: rsrs/cache
           key: rsrs-cache-${{ github.run_id }}
           restore-keys: rsrs-cache-
-      - name: Build
+      - name: Build and publish
         timeout-minutes: 48
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: |
           mkdir -p rsrs/results
-          grep -v '^\s*$' rsrs/run.txt | while read -r ID _; do
-            python3 -u tools/rsrs/build.py rsrs/scripts/$ID.txt out/$ID || { echo "FAILED $ID" >> rsrs/results/errors.txt; continue; }
+          grep -v '^\s*$' rsrs/run.txt | grep -v '^#' | while read -r ID UP DATE TIME _; do
+            python3 -u tools/rsrs/build.py rsrs/scripts/$ID.txt out/$ID || { echo "FAILED build $ID" >> rsrs/results/errors.txt; continue; }
             cp out/$ID/video.mp4 rsrs/results/$ID.mp4
             cp out/$ID/meta.json rsrs/results/${ID}_meta.json
+            cp out/$ID/thumb.jpg rsrs/results/${ID}_thumb.jpg
             ffmpeg -v error -y -ss 8 -i out/$ID/video.mp4 -frames:v 1 -vf scale=540:-1 rsrs/results/${ID}_frame.jpg || true
+            if [ "$UP" = "true" ] && [ -n "$DATE" ]; then
+              python3 -u tools/rsrs/publish.py out/$ID "$DATE" "${TIME:-20:30}" || echo "FAILED upload $ID" >> rsrs/results/errors.txt
+              cp out/$ID/upload.json rsrs/results/${ID}_upload.json || true
+            fi
           done
       - name: Save voice cache
         if: always()

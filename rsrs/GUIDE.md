@@ -1,0 +1,49 @@
+# Real Story, Real Situation — writing and publishing guide
+
+Channel: Front Porch Stories (@thefrontporchstoriestv), playlist "Real Story, Real Situation".
+One vertical Short per day, public at **20:30 ET** (best slot in our data). English only.
+
+## Owner rules (2026-12-07)
+- Screen shows ONLY the two people of the call, the captions and the waveform. No pictures, cards, badges or screens.
+- No on-screen "AI voices" label. (Uploads still set YouTube's altered/synthetic flag; the description says voices are re-enacted.)
+- Length up to 3 minutes (aim 60–120 s).
+- Stories are REAL: events reported by reputable news (AP, Reuters, NBC, CNN, BBC, local papers) or public 911/police recordings.
+  Three lanes, rotate them: **funny** (absurd real 911/customer-service calls), **scary/creepy** (real incidents that give chills),
+  **moving/tense** (someone in danger signals for help in code; a dispatcher catches it; rescues).
+- Retell in our own words. Never copy another channel's script/narration or use anyone's original audio.
+- Private people: change names (or no names). Do not name victims or minors. Public officials named in the reports may be named.
+- Every fact on screen and in the description must be in at least one reputable source; keep the source list in SOURCE.
+- No gore, no sexual content, no mocking victims. Sensitive topics (abuse, kidnapping) are told with respect; add a hotline line in FACT when it fits (US DV hotline 1-800-799-7233).
+
+## Script format (rsrs/scripts/rsNNN_slug.txt)
+```
+TITLE: <max ~70 chars, hook formula, Title Case>
+MOOD: funny | scary | tense
+SOURCE: <what/where/when — outlets>
+THUMB: <3–7 words, ALL CAPS or a quoted line>
+HOOK: <1–2 sentences for the description>
+FACT: True story: <place, date>, as reported by <outlets>. <Name changed; voices are re-enacted.> [hotline if relevant]
+TAGS: <8–12 comma tags, include "real story real situation">
+YEAR: <Place, YYYY>   (shown on the thumbnail stamp)
+CAST: KEY | On-screen label | avatar | GeminiVoice | near|phone|room | <one-line voice/acting description>
+...
+[SFX buzz|ring|hangup|cardoor|creak|sliding|restaurant|knock|silence|drone]
+KEY (delivery direction): line
+CAPTION: <ending text cards, 2–4 of them; the last one "True story. <Place>, <YYYY>.">
+```
+- The first CAST is the person whose side we hear (top of screen); the other speaker appears at the bottom.
+- Avatars available: ken (older man, glasses), dispatch_f, dispatch_m (headset), officer, tasha (woman, curly hair), caller (young woman, long hair). Add a new one in tools/rsrs/render.py AV if needed.
+- Voices (Gemini prebuilt): women Kore, Zephyr, Leda, Sulafat, Aoede, Laomedeia; men Charon, Enceladus, Alnilam, Algenib, Achird, Orus, Puck.
+- 15–30 dialogue lines. First line must hook in 3 seconds. Short lines sound natural; use "...", interruptions, deadpan.
+- The last line of dialogue is the punch (twist / reveal / relief); then CAPTION cards deliver the real-world outcome.
+
+## Title formulas that work (reference channels)
+"She Called 911 To ___", "He Thought He Lived Alone", "What The Police Found In ___", "The Dispatcher Realized ___",
+"<a shocking quoted line>", "Why ___ Called 911 Three Times".
+
+## Pipeline
+- Build + upload: put lines `rsNNN_slug true YYYY-MM-DD 20:30` in rsrs/run.txt and push → workflow rsrs-build
+  (tools/rsrs/build.py voices/video/thumbnail/metadata → tools/rsrs/publish.py private upload with publishAt, captions, playlist).
+- Results: rsrs/results/<id>.mp4, _thumb.jpg, _meta.json, _upload.json (video_id, status_now.publishAt, playlist); errors in rsrs/results/errors.txt.
+- Record every scheduled date in rsrs/schedule.json and a row in rsrs/LOG.md (id, US date, lane, story, place/year, sources).
+- Gemini 429 "exceeded your current quota" = out of quota/credits → tell the owner to check https://ai.studio/projects.

@@ -1,13 +1,16 @@
 TITLE: She Called 911 Three Times Over McNuggets
 MOOD: funny
 SOURCE: Real case, Fort Pierce, Florida, March 2009 — AP / NBC / Fox reports; police released the 911 audio. Name changed.
+THUMB: "MY McNUGGETS ARE AN EMERGENCY"
+HOOK: She paid for a 10-piece. They ran out. So she called 911. Three times.
+FACT: True story: Fort Pierce, Florida, 2009, as reported by AP, NBC News and Fox News. Name changed; voices are re-enacted.
+TAGS: funny 911 call, 911 calls, McNuggets 911, Florida woman, funny true story, real 911 call, funny phone call, fast food story, real story real situation
+YEAR: Florida, 2009
 CAST: TASHA | Customer | tasha | Zephyr | near | a furious, dead-serious 27-year-old woman who truly believes this is an emergency
 CAST: DISPATCH1 | 911 | dispatch_f | Sulafat | phone | a patient, kind 911 dispatcher who is very confused
 CAST: DISPATCH2 | 911 | dispatch_m | Algenib | phone | a dry, tired male 911 dispatcher who has heard everything
 CAST: OFFICER | Officer | officer | Achird | room | a friendly police officer trying very hard not to laugh
 
-[BADGE CALL #1]
-[CARD receipt]
 [SFX ring]
 DISPATCH1: 911, what's your emergency?
 TASHA (serious, upset): Yes. I'm at McDonald's. I paid for a ten-piece McNuggets.
@@ -18,7 +21,6 @@ TASHA (indignant): My money is hurt. They won't give it back. She's trying to ma
 DISPATCH1 (slow, confused): ...Is there a manager there?
 TASHA (sharp): Just send somebody.
 [SFX hangup]
-[BADGE CALL #2]
 [SFX ring]
 DISPATCH2 (flat): 911.
 TASHA (impatient): Hi, I called a minute ago. About the McNuggets.
@@ -26,14 +28,11 @@ DISPATCH2 (long tired pause, deadpan): ...Yes. We're aware of the McNugget situa
 TASHA: Is somebody coming or not?
 DISPATCH2 (deadpan): We've got an officer coming out there to talk to you.
 [SFX hangup]
-[BADGE CALL #3]
 [SFX ring]
 DISPATCH2 (starting to answer): 911—
 TASHA (immediately): It's me again.
 DISPATCH2 (big sigh, deadpan): ...Still no nuggets?
 TASHA (dead serious): Still no nuggets.
-[BADGE off]
-[CARD off]
 [SFX restaurant]
 OFFICER (gentle, holding back a laugh): Ma'am, I have to tell you. This is not an emergency.
 TASHA (passionate, dead serious): This IS an emergency. My McNuggets are an emergency.

@@ -19,12 +19,13 @@ def parse(path):
     for raw in open(path, encoding="utf-8"):
         s = raw.strip()
         if not s: continue
-        m = re.match(r"^(TITLE|MOOD|SOURCE):\s*(.*)$", s)
+        m = re.match(r"^(TITLE|MOOD|SOURCE|THUMB|HOOK|FACT|TAGS|YEAR):\s*(.*)$", s)
         if m: meta[m.group(1).lower()] = m.group(2); continue
         if s.startswith("CAST:"):
             k, label, av, voice, mic, style = [x.strip() for x in s[5:].split("|")]
             cast[k] = dict(label=label, avatar=av, voice=voice, mic=mic, style=style); continue
-        m = re.match(r"^\[(SFX|CARD|BADGE)\s+(.*)\]$", s)
+        if re.match(r"^\[(CARD|BADGE)\b", s): continue   # owner 12/7: only people, captions and the waveform on screen
+        m = re.match(r"^\[(SFX)\s+(.*)\]$", s)
         if m: items.append({"t": m.group(1).lower(), "v": m.group(2).strip()}); continue
         m = re.match(r"^CAPTION:\s*(.*)$", s)
         if m: items.append({"t": "caption", "v": m.group(1)}); continue
@@ -255,7 +256,14 @@ def build(script, out):
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-i", wav,
                     "-filter_complex", fc, "-map", "[v]", "-map", "1:a", "-c:v", "libx264", "-preset", "veryfast",
                     "-crf", "24", "-c:a", "aac", "-b:a", "128k", "-shortest", "-movflags", "+faststart", mp4], check=True)
-    info = dict(title=meta["title"], mood=meta.get("mood"), source=meta.get("source"), seconds=round(pos, 1),
+    # upload metadata (tools/fps/upload.py reads title/description/tags), captions transcript, thumbnail
+    desc = (meta.get("hook", "") + "\n\n" + meta.get("fact", "") + "\n\nReal Story, Real Situation: real calls and real events, retold. "
+            "Subscribe for a new true story every day.\n\n#shorts #truestory #realstory")
+    tags = [t.strip() for t in meta.get("tags", "").split(",") if t.strip()]
+    lines_txt = "\n".join(it.get("text") or it["v"] for it in items if it["t"] in ("line", "caption"))
+    open(os.path.join(out, "transcript.txt"), "w").write(lines_txt + "\n")
+    R.thumb(meta.get("thumb", meta["title"]), slot(keys[0])[1], slot(keys[1])[1], meta.get("year", ""), os.path.join(out, "thumb.jpg"), mood)
+    info = dict(title=meta["title"], description=desc, tags=tags, mood=meta.get("mood"), source=meta.get("source"), seconds=round(pos, 1),
                 lines=nlines, engine=sorted(engine))
     json.dump(info, open(os.path.join(out, "meta.json"), "w"), indent=1)
     print(json.dumps(info), flush=True)

@@ -1,6 +1,11 @@
 TITLE: Someone Was Living In My House For A Year
 MOOD: scary
 SOURCE: Real case, Kasuya (Fukuoka), Japan, May 2008 — AP / NBC / BBC reports. No real names used.
+THUMB: SHE LIVED IN HIS CLOSET FOR A YEAR
+HOOK: His food kept disappearing, a little at a time, for months. So he put a camera in his kitchen. What the police found in his closet is real.
+FACT: True story: Kasuya, Fukuoka, Japan, May 2008, as reported by AP, NBC News and BBC. Voices are re-enacted.
+TAGS: true story, scary true story, creepy true story, real police call, woman living in closet, Japan closet woman, Fukuoka 2008, scary phone call, creepy stories, true crime shorts, real story real situation
+YEAR: Japan, 2008
 CAST: KEN | Homeowner | ken | Enceladus | near | a tired, quiet 57-year-old man who lives alone; his voice slowly starts to shake
 CAST: DISPATCH | Dispatcher | dispatch_f | Kore | phone | a calm, steady, professional police dispatcher
 CAST: OFFICER | Officer | officer | Alnilam | phone | a low, careful police officer speaking quietly on a phone inside a silent house
@@ -15,14 +20,12 @@ DISPATCH: Are you inside the house, sir?
 KEN: No. I'm at work. I put a camera in my kitchen last week.
 DISPATCH: Why did you put in a camera?
 KEN (embarrassed, tense): Because my food keeps disappearing. A little at a time. For months. I thought I was losing my mind.
-[CARD cam]
 KEN (very quiet, horrified): They just opened my fridge. They're... eating my rice.
 DISPATCH: Can you see their face?
 KEN: No. Long hair. Now they're sitting in my living room. Watching my TV.
 DISPATCH: Officers are on the way. Stay on the line with me.
 [SFX drone]
 KEN (whispering, disturbed): They're cleaning up. They're washing my bowl... and putting it back.
-[CARD off]
 [SFX cardoor]
 OFFICER: Sir, we're at your house. The front door is locked.
 KEN: Then they're still inside.
@@ -32,7 +35,6 @@ OFFICER: We've checked every room, sir.
 KEN (begging, voice cracking): Check again. Please.
 [SFX creak]
 [SFX sliding]
-[CARD closet]
 OFFICER (barely a whisper, shaken): ...Sir.
 KEN (scared): What? What is it?
 OFFICER (slow, quiet): There's a woman in your closet. Up on the top shelf. Curled up.
