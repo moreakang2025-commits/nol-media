@@ -512,3 +512,7 @@ IMG quilt_edith_arrives | {friend} in a long winter coat walking into a crowded 
 IMG quilt_caseworker_1984 | Vintage 1980s photo look: a woman in her forties in a long tan coat holding the hand of a small girl with pigtails who carries a folded patchwork quilt, walking up the porch steps of a small white house in autumn, faded colors
 IMG quilt_hug | {daughter} hugging {friend} in a crowded library community room, both crying, {grandson} with an arm around them, {grandpa} beside them wiping his eyes
 IMG quilt_end | {grandpa} and {friend} in a bright sewing room on a sunny winter morning with the shutters open, he cuts fabric with big scissors, she sews at an old machine, both laughing, stacks of patchwork quilts
+
+# ---- sh010 standalone Short (Christmas dinner, son exposed by his own misdialed voicemail) ----
+IMG sh010_son_exposed | {son} in a red Christmas sweater frozen pale at a Christmas dinner table, a smartphone lying face up beside a roast turkey playing a message, relatives staring at him, a decorated tree behind, no readable text
+IMG sh010_toby_lap | {kidboy} in Christmas pajamas climbing into the lap of {grandma} in an armchair beside a decorated Christmas tree, hugging her neck, she is teary and smiling
