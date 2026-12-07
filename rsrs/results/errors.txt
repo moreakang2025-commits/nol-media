@@ -1,0 +1,3 @@
+FAILED rs001_closet
+FAILED rs002_mcnuggets
+FAILED rs003_pizza
