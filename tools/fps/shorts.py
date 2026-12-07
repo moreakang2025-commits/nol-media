@@ -83,7 +83,12 @@ def make(outdir, n=4):
         for l in L[i0 + 1:]:
             if not solo and l["end"] - L[i0]["t"] > MAX: break
             seg.append(l)
-        a = max(0.0, L[i0]["t"] - 0.1); b = seg[-1]["end"] + 0.5; dur = b - a; total = dur + END
+        a = max(0.0, L[i0]["t"] - 0.1); b = seg[-1]["end"] + 0.5; dur = b - a
+        # solo Shorts must stay under 60 s (data 2026-12-07: every solo ran 62-68 s and flopped,
+        # every s1/s4 under 60 s worked): shorter end card + gentle speed-up (max 1.15x) when needed
+        endlen = 1.5 if solo else END
+        r = min(1.15, dur / (58.5 - endlen)) if solo and dur + endlen > 58.5 else 1.0
+        odur = dur / r; total = odur + endlen
         d = os.path.join(outdir, "shorts", f"s{k}"); os.makedirs(d, exist_ok=True)
         caps = caption_chunks(seg, a)
         title_imgs = [fit_text(t.upper(), "heavy", 96, 980, (255, 255, 255), 7) for t in wrap(title, 18)[:3]]
@@ -91,12 +96,12 @@ def make(outdir, n=4):
         vid = os.path.join(d, "video.mp4")
         p = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                               "-ss", f"{a:.3f}", "-t", f"{dur:.3f}", "-i", os.path.join(outdir, "voice_clean.wav"),
-                              "-filter_complex", f"[1:a]afade=t=out:st={max(0, dur - 0.4):.3f}:d=0.4,apad[a]", "-map", "0:v", "-map", "[a]",
+                              "-filter_complex", (f"[1:a]atempo={r:.4f}," if r > 1.0 else "[1:a]") + f"afade=t=out:st={max(0, odur - 0.4):.3f}:d=0.4,apad[a]", "-map", "0:v", "-map", "[a]",
                               "-t", f"{total:.3f}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p",
                               "-c:a", "aac", "-b:a", "160k", vid], stdin=subprocess.PIPE)
         last_img = None
         for f in range(int(total * FPS)):
-            tau = f / FPS; g = a + tau
+            tau = f / FPS * r if f / FPS < odur else dur + (f / FPS - odur); g = a + tau
             clip = next((c for c in tl["clips"] if c["a"] <= g < c["b"]), tl["clips"][-1])
             last_img = clip["img"] if tau < dur else last_img
             if tau >= dur:
@@ -117,7 +122,7 @@ def make(outdir, n=4):
                 "tags": tl["tags"][:8] + ["shorts"], "duration": round(total, 1)}
         if solo: meta.update({"title": f"{tl['title']} #Shorts"[:100], "description": tl.get("description") or meta["description"]})
         json.dump(meta, open(os.path.join(d, "meta.json"), "w"), indent=1)
-        print(f"[shorts] s{k}: {total:.1f}s '{title}'", flush=True); made.append(d)
+        print(f"[shorts] s{k}: {total:.1f}s (speed {r:.2f}) '{title}'", flush=True); made.append(d)
     return made
 
 if __name__ == "__main__":
