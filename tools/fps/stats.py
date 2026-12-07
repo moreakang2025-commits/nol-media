@@ -35,6 +35,19 @@ def episode_map():
         if d.get("video_id"):
             out[d["video_id"]] = {"ep": m[1], "kind": "solo" if m[1].startswith("sh") else (m[2] or "long"), "theme": themes.get(m[1], "?"),
                                   "publish_at": d.get("publish_at")}
+    # Real Story, Real Situation Shorts (rsrs/): kind "rsrs", theme = lane from rsrs/LOG.md
+    lanes = {}
+    if os.path.exists("rsrs/LOG.md"):
+        for line in open("rsrs/LOG.md"):
+            c = [x.strip() for x in line.split("|")]
+            if len(c) > 4 and re.match(r"rs\d+", c[1]): lanes[c[1]] = c[3]
+    if os.path.isdir("rsrs/results"):
+        for f in sorted(os.listdir("rsrs/results")):
+            m = re.match(r"(rs\d+[a-z0-9_]*)_upload\.json$", f)
+            if not m: continue
+            d = json.load(open(f"rsrs/results/{f}"))
+            if d.get("video_id"):
+                out[d["video_id"]] = {"ep": m[1], "kind": "rsrs", "theme": lanes.get(m[1], "?"), "publish_at": d.get("publish_at")}
     return out
 
 

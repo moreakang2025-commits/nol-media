@@ -1,12 +1,11 @@
 # Real Story, Real Situation — writing and publishing guide
 
 Channel: Front Porch Stories (@thefrontporchstoriestv), playlist "Real Story, Real Situation".
-**Two vertical Shorts per day** (owner 2026-12-08), English only:
-- **12:30 ET** — a PROVEN borrowed story: 통신보안 adaptation (top-viewed first) or a viral YouTube/Reddit/X/Threads story.
-- **20:30 ET** (our best slot) — the strongest story of the day: a real news story (funny / scary / moving), or a proven one if it is stronger.
-Never put two stories of the same lane on the same day. Keep 3 days (6 slots) scheduled ahead. Build at most 4 videos per run (Gemini quota).
-Review every Monday: per-video views@48h on 2-a-day vs the old 1-a-day data; if per-video views fall by more than half for two weeks,
-tell the owner and suggest going back to one a day.
+**Two vertical Shorts per day** (owner 2026-12-08), English only, at 12:30 ET and 20:30 ET.
+No fixed lane per slot: both slots get the most hooking stories available, mixed (proven 통신보안 adaptations, viral posts,
+real news stories). Put the stronger hook at 20:30 unless rsrs/RETRO.md says otherwise. Avoid the same lane twice in a row.
+Keep 3 days (6 slots) scheduled ahead. Build at most 4 videos per run (Gemini quota).
+**rsrs/RETRO.md "Current rules" override this guide** — the weekly retrospective updates them from the data.
 
 ## Owner rules (2026-12-07)
 - Screen shows ONLY the two people of the call, the captions and the waveform. No pictures, cards, badges or screens.
