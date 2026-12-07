@@ -29,12 +29,13 @@ jobs:
           key: rsrs-cache-${{ github.run_id }}
           restore-keys: rsrs-cache-
       - name: Build
+        timeout-minutes: 22
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           mkdir -p rsrs/results
           grep -v '^\s*$' rsrs/run.txt | while read -r ID _; do
-            python3 tools/rsrs/build.py rsrs/scripts/$ID.txt out/$ID || { echo "FAILED $ID" >> rsrs/results/errors.txt; continue; }
+            python3 -u tools/rsrs/build.py rsrs/scripts/$ID.txt out/$ID || { echo "FAILED $ID" >> rsrs/results/errors.txt; continue; }
             cp out/$ID/video.mp4 rsrs/results/$ID.mp4
             cp out/$ID/meta.json rsrs/results/${ID}_meta.json
             ffmpeg -v error -y -ss 8 -i out/$ID/video.mp4 -frames:v 1 -vf scale=540:-1 rsrs/results/${ID}_frame.jpg || true
