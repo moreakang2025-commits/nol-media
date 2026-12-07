@@ -37,10 +37,10 @@ def parse(path):
 # ---------------- voice ----------------
 def tts(line, c):
     os.makedirs(CACHE, exist_ok=True)
-    who = c["style"].split(";")[0].split(",")[0].strip()
-    how = line["dir"] or "naturally, like a real phone call"
-    prompts = [f"Say {how}, as {who}: {line['text']}", f"Say {how}: {line['text']}", f"Say: {line['text']}"]
-    h = hashlib.sha1((c["voice"] + "|v3|" + prompts[0]).encode()).hexdigest()[:16]
+    how = line["dir"] or "naturally, like someone on a real phone call"
+    q = line["text"].replace('"', "'")
+    prompts = [f'Say {how}:\n"{q}"', f'Say {how}:\n"{q}"', f'Say:\n"{q}"']
+    h = hashlib.sha1((c["voice"] + "|v4|" + prompts[0]).encode()).hexdigest()[:16]
     path = os.path.join(CACHE, h + ".wav")
     if os.path.exists(path): return read(path), "cache"
     key = os.environ.get("GEMINI_API_KEY")
@@ -48,21 +48,24 @@ def tts(line, c):
         return np.zeros(int(RATE * (0.6 + len(line["text"].split()) / 2.6)), np.float32), "offline"
     import requests, tts as MT
     model = MT._pick_model(key); last = None; words = len(line["text"].split())
-    for attempt in range(6):
-        prompt = prompts[min(attempt // 2, 2)]
+    for attempt in range(9):
+        prompt = prompts[min(attempt // 3, 2)]
         body = {"contents": [{"parts": [{"text": prompt}]}],
                 "generationConfig": {"responseModalities": ["AUDIO"],
                                      "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": c["voice"]}}}}}
         try:
             r = requests.post(f"{API}/models/{model}:generateContent?key={key}", json=body, timeout=180)
             if r.status_code == 402 or "prepayment" in r.text.lower(): raise SystemExit(f"GEMINI BILLING: {r.text[:300]}")
-            if r.status_code == 429 or r.status_code >= 500: raise RuntimeError(f"HTTP {r.status_code} {r.text[:150]}")
+            if r.status_code == 429:
+                print("[voice] rate limit, waiting 45s", flush=True); time.sleep(45); continue
+            if r.status_code >= 500: raise RuntimeError(f"HTTP {r.status_code} {r.text[:150]}")
             r.raise_for_status()
             part = r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]
             a = np.frombuffer(MT._trim(MT._decode(base64.b64decode(part["data"]), part.get("mimeType", ""))), np.int16).astype(np.float32)
             d = len(a) / RATE
-            if d > 1.5 + words * 0.75:   # it read the instructions too -> retry with a plainer prompt
+            if d > 2.2 + words * 0.85:   # it read the instructions too -> retry with a plainer prompt
                 last = f"too long {d:.1f}s for {words} words"; print("[voice]", last, "| prompt:", prompt[:60], flush=True); continue
+            time.sleep(6)   # stay under the TTS per-minute limit
             write(path, a); print(f"[voice] OK {line['who']} {d:.1f}s ({words}w) {line['text'][:40]}", flush=True)
             return a, model
         except SystemExit: raise

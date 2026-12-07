@@ -1,1 +1,3 @@
 rs003_pizza
+rs002_mcnuggets
+rs001_closet
