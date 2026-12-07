@@ -14,76 +14,149 @@ def font(p, s):
 
 CYAN = (79, 209, 232); YEL = (250, 199, 117); WHITE = (245, 245, 245); RED = (226, 75, 74); GRAY = (120, 120, 120)
 
+# ---------- characters: white pen doodle on black, no background (owner 2026-12-07) ----------
+# Each cast member gets a character with clear features: uniform for police, small body for kids, bun/glasses for grandma...
 AV = dict(
-    ken=dict(skin=(238, 200, 168), hair=(150, 150, 150), shirt=(86, 110, 140), hairstyle="short", glasses=True),
-    dispatch_f=dict(skin=(214, 166, 128), hair=(60, 40, 30), shirt=(40, 60, 90), hairstyle="bun", headset=True),
-    dispatch_m=dict(skin=(238, 200, 168), hair=(120, 80, 50), shirt=(40, 60, 90), hairstyle="short", headset=True),
-    officer=dict(skin=(205, 150, 110), hair=(30, 30, 30), shirt=(28, 40, 70), hairstyle="short", cap=True),
-    tasha=dict(skin=(150, 100, 70), hair=(25, 20, 20), shirt=(220, 80, 90), hairstyle="curly"),
-    caller=dict(skin=(236, 196, 160), hair=(95, 60, 35), shirt=(120, 120, 130), hairstyle="long"),
+    ken=dict(hair="receding", glasses=True, age="old"),                   # older homeowner
+    grandpa=dict(hair="bald", glasses=True, mustache=True, age="old", cardigan=True),
+    grandma=dict(hair="bun", glasses=True, age="old", cardigan=True, pearls=True),
+    man=dict(hair="short"), woman=dict(hair="long"),
+    boss=dict(hair="parted", tie=True), clerk=dict(hair="ponytail", visor=True, nametag=True),
+    dispatch_f=dict(hair="bun", headset=True), dispatch_m=dict(hair="short", headset=True),
+    officer=dict(hair="short", police=True), officer_f=dict(hair="bun", police=True),
+    tasha=dict(hair="curly"), caller=dict(hair="long", hoodie=True),
+    girl=dict(hair="pigtails", child=True, bow=True), boy=dict(hair="spiky", child=True),
+    teen=dict(hair="messy", hoodie=True), nurse=dict(hair="bun", nurse=True),
 )
+INK = (245, 245, 240)
+
+def _wob(pts, amt, rnd):
+    return [(x + rnd.uniform(-amt, amt), y + rnd.uniform(-amt, amt)) for x, y in pts]
+
+def _ell(cx, cy, rx, ry, a0=0, a1=360, n=36):
+    return [(cx + rx * math.cos(math.radians(a0 + (a1 - a0) * i / n)), cy + ry * math.sin(math.radians(a0 + (a1 - a0) * i / n))) for i in range(n + 1)]
 
 def avatar(kind, size, mood="smile"):
-    S = 4 * size; k = AV[kind]
-    im = Image.new("RGBA", (S, S), (0, 0, 0, 0)); d = ImageDraw.Draw(im); cx = S // 2
-    hx0, hy0, hx1, hy1 = cx - 0.19 * S, 0.24 * S, cx + 0.19 * S, 0.66 * S
-    hs = k["hairstyle"]
+    k = AV.get(kind, AV["man"]); S = size * 3
+    im = Image.new("RGBA", (S, S), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    rnd = random.Random(sum(map(ord, kind))); w = max(4, int(S * 0.016))
+    def pen(pts, width=w, close=False):
+        p = _wob(pts, S * 0.003, rnd)
+        if close: p = p + [p[0]]
+        d.line(p, fill=INK, width=width, joint="curve")
+        for x, y in (p[0], p[-1]): d.ellipse([x - width / 2, y - width / 2, x + width / 2, y + width / 2], fill=INK)
+    def dot(x, y, r): d.ellipse([x - r, y - r, x + r, y + r], fill=INK)
+    cx = S / 2; child = k.get("child"); old = k.get("age") == "old"
+    hr, hy = (0.21 * S, 0.47 * S) if child else (0.17 * S, 0.40 * S)
+    vr = hr * 1.08
+    top, bot = hy - vr, hy + vr
+    # body
+    sh = 0.26 * S if child else 0.34 * S; neck = bot + 0.03 * S
+    pen([(cx - sh, S * 0.99), (cx - sh * 0.93, neck + 0.12 * S), (cx - sh * 0.55, neck + 0.02 * S), (cx - 0.06 * S, neck)])
+    pen([(cx + sh, S * 0.99), (cx + sh * 0.93, neck + 0.12 * S), (cx + sh * 0.55, neck + 0.02 * S), (cx + 0.06 * S, neck)])
+    pen([(cx - 0.05 * S, bot - 0.01 * S), (cx - 0.055 * S, neck)]); pen([(cx + 0.05 * S, bot - 0.01 * S), (cx + 0.055 * S, neck)])
+    if k.get("police"):
+        pen([(cx - 0.06 * S, neck), (cx - 0.02 * S, neck + 0.09 * S), (cx, neck + 0.03 * S), (cx + 0.02 * S, neck + 0.09 * S), (cx + 0.06 * S, neck)])
+        pen([(cx, neck + 0.03 * S), (cx, S * 0.99)], width=max(3, w // 2))
+        bx, by = cx + 0.15 * S, neck + 0.15 * S          # star badge on the chest
+        star = [(bx + (0.045 if i % 2 == 0 else 0.019) * S * math.cos(math.radians(-90 + 36 * i)),
+                 by + (0.045 if i % 2 == 0 else 0.019) * S * math.sin(math.radians(-90 + 36 * i))) for i in range(10)]
+        pen(star, close=True)
+        pen([(cx - sh * 0.93, neck + 0.12 * S), (cx - sh * 0.55, neck + 0.09 * S)])   # shoulder strap
+        pen([(cx + sh * 0.93, neck + 0.12 * S), (cx + sh * 0.55, neck + 0.09 * S)])
+    if k.get("tie"):
+        pen([(cx - 0.05 * S, neck), (cx, neck + 0.05 * S), (cx + 0.05 * S, neck)])
+        pen([(cx, neck + 0.05 * S), (cx - 0.035 * S, neck + 0.22 * S), (cx, neck + 0.27 * S), (cx + 0.035 * S, neck + 0.22 * S), (cx, neck + 0.05 * S)])
+    if k.get("hoodie"):
+        pen([(cx - 0.20 * S, neck + 0.02 * S), (cx - 0.08 * S, neck + 0.07 * S), (cx + 0.08 * S, neck + 0.07 * S), (cx + 0.20 * S, neck + 0.02 * S)])
+        pen([(cx - 0.05 * S, neck + 0.07 * S), (cx - 0.055 * S, neck + 0.2 * S)]); pen([(cx + 0.05 * S, neck + 0.07 * S), (cx + 0.055 * S, neck + 0.2 * S)])
+    if k.get("cardigan"):
+        pen([(cx - 0.05 * S, neck), (cx - 0.02 * S, S * 0.99)]); pen([(cx + 0.05 * S, neck), (cx + 0.02 * S, S * 0.99)])
+        for i in range(3): dot(cx + 0.045 * S, neck + (0.10 + 0.08 * i) * S, w * 0.9)
+    if k.get("pearls"):
+        for i in range(9): a = math.radians(20 + 140 * i / 8); dot(cx + 0.09 * S * math.cos(a), neck - 0.01 * S + 0.05 * S * math.sin(a), w * 0.8)
+    if k.get("nametag"): pen([(cx + 0.11 * S, neck + 0.12 * S), (cx + 0.22 * S, neck + 0.12 * S), (cx + 0.22 * S, neck + 0.17 * S), (cx + 0.11 * S, neck + 0.17 * S)], close=True)
+    if k.get("nurse"):
+        pen([(cx - 0.06 * S, neck), (cx, neck + 0.08 * S), (cx + 0.06 * S, neck)])
+        bx, by = cx - 0.16 * S, neck + 0.16 * S
+        pen([(bx - 0.03 * S, by), (bx + 0.03 * S, by)]); pen([(bx, by - 0.03 * S), (bx, by + 0.03 * S)])
+    # hair behind / around the head
+    hs = k["hair"]
     if hs == "long":
-        d.rounded_rectangle([hx0 - 0.05 * S, hy0 + 0.02 * S, hx1 + 0.05 * S, 0.80 * S], radius=int(0.12 * S), fill=k["hair"])
-    d.rounded_rectangle([cx - 0.40 * S, 0.70 * S, cx + 0.40 * S, 1.2 * S], radius=int(0.18 * S), fill=k["shirt"])
-    if kind == "caller":
-        d.line([cx - 0.10 * S, 0.74 * S, cx - 0.10 * S, 0.92 * S], fill=(230, 230, 230), width=int(0.012 * S))
-        d.line([cx + 0.10 * S, 0.74 * S, cx + 0.10 * S, 0.92 * S], fill=(230, 230, 230), width=int(0.012 * S))
-    d.rectangle([cx - 0.07 * S, 0.58 * S, cx + 0.07 * S, 0.74 * S], fill=k["skin"])
-    d.polygon([(cx - 0.09 * S, 0.70 * S), (cx, 0.80 * S), (cx + 0.09 * S, 0.70 * S)], fill=tuple(max(0, c - 25) for c in k["skin"]))
-    if kind == "officer":
-        d.polygon([(cx - 0.05 * S, 0.80 * S), (cx + 0.05 * S, 0.80 * S), (cx + 0.025 * S, 0.95 * S), (cx - 0.025 * S, 0.95 * S)], fill=(15, 20, 35))
-        d.ellipse([cx + 0.18 * S, 0.84 * S, cx + 0.26 * S, 0.92 * S], fill=(230, 190, 80))
-    if hs == "curly":
-        for i in range(26):
-            a = i / 26 * 2 * math.pi; r = 0.23 * S
-            x, y = cx + math.cos(a) * r, 0.43 * S + math.sin(a) * r * 0.95
-            if y < 0.60 * S: d.ellipse([x - 0.075 * S, y - 0.075 * S, x + 0.075 * S, y + 0.075 * S], fill=k["hair"])
-    if hs == "bun": d.ellipse([cx - 0.08 * S, 0.12 * S, cx + 0.08 * S, 0.28 * S], fill=k["hair"])
-    d.ellipse([hx0 - 0.035 * S, 0.42 * S, hx0 + 0.04 * S, 0.50 * S], fill=k["skin"])
-    d.ellipse([hx1 - 0.04 * S, 0.42 * S, hx1 + 0.035 * S, 0.50 * S], fill=k["skin"])
-    d.ellipse([hx0, hy0, hx1, hy1], fill=k["skin"])
-    if hs in ("short", "bun", "long"):
-        d.chord([hx0 - 0.01 * S, hy0 - 0.03 * S, hx1 + 0.01 * S, hy0 + 0.28 * S], 180, 360, fill=k["hair"])
-        if hs in ("bun", "long"):
-            d.rectangle([hx0 - 0.01 * S, hy0 + 0.11 * S, hx0 + 0.03 * S, hy0 + 0.22 * S], fill=k["hair"])
-            d.rectangle([hx1 - 0.03 * S, hy0 + 0.11 * S, hx1 + 0.01 * S, hy0 + 0.22 * S], fill=k["hair"])
-    if hs == "curly": d.chord([hx0, hy0 - 0.02 * S, hx1, hy0 + 0.20 * S], 180, 360, fill=k["hair"])
-    if k.get("cap"):
-        d.chord([hx0 - 0.03 * S, hy0 - 0.08 * S, hx1 + 0.03 * S, hy0 + 0.22 * S], 180, 360, fill=(20, 28, 55))
-        d.rectangle([hx0 - 0.03 * S, hy0 + 0.06 * S, hx1 + 0.03 * S, hy0 + 0.10 * S], fill=(20, 28, 55))
-        d.ellipse([hx0 - 0.02 * S, hy0 + 0.08 * S, hx1 + 0.10 * S, hy0 + 0.13 * S], fill=(10, 14, 30))
-        d.ellipse([cx - 0.035 * S, hy0 - 0.03 * S, cx + 0.035 * S, hy0 + 0.04 * S], fill=(230, 190, 80))
-    ey = 0.46 * S
-    for sx in (-1, 1):
-        ex = cx + sx * 0.075 * S
-        d.ellipse([ex - 0.018 * S, ey - 0.022 * S, ex + 0.018 * S, ey + 0.022 * S], fill=(35, 30, 30))
-        tilt = 0
-        d.line([ex - 0.035 * S, ey - 0.055 * S - sx * tilt * -1, ex + 0.03 * S, ey - 0.06 * S + sx * tilt * -1],
-               fill=tuple(max(0, c - 40) for c in k["hair"]), width=int(0.012 * S))
-    if k.get("glasses"):
+        pen([(cx - hr * 0.95, hy - vr * 0.2), (cx - hr * 1.15, hy + vr * 0.9), (cx - hr * 1.3, bot + 0.10 * S)])
+        pen([(cx + hr * 0.95, hy - vr * 0.2), (cx + hr * 1.15, hy + vr * 0.9), (cx + hr * 1.3, bot + 0.10 * S)])
+    if hs == "pigtails":
         for sx in (-1, 1):
-            ex = cx + sx * 0.075 * S
-            d.rounded_rectangle([ex - 0.055 * S, ey - 0.04 * S, ex + 0.055 * S, ey + 0.04 * S], radius=int(0.02 * S), outline=(40, 40, 40), width=int(0.01 * S))
-        d.line([cx - 0.02 * S, ey, cx + 0.02 * S, ey], fill=(40, 40, 40), width=int(0.01 * S))
-    if mood == "smile":
-        d.arc([cx - 0.06 * S, 0.50 * S, cx + 0.06 * S, 0.59 * S], 20, 160, fill=(120, 60, 60), width=int(0.012 * S))
-    else:
-        d.line([cx - 0.045 * S, 0.565 * S, cx + 0.045 * S, 0.565 * S], fill=(120, 60, 60), width=int(0.012 * S))
-    d.ellipse([cx - 0.13 * S, 0.52 * S, cx - 0.08 * S, 0.55 * S], fill=(235, 150, 140, 90))
-    d.ellipse([cx + 0.08 * S, 0.52 * S, cx + 0.13 * S, 0.55 * S], fill=(235, 150, 140, 90))
+            pen(_ell(cx + sx * hr * 1.25, hy - vr * 0.05, hr * 0.28, vr * 0.38), close=True)
+        if k.get("bow"):
+            bx, by = cx + hr * 0.55, top + vr * 0.15
+            pen([(bx, by), (bx - 0.05 * S, by - 0.035 * S), (bx - 0.05 * S, by + 0.035 * S), (bx, by), (bx + 0.05 * S, by - 0.035 * S), (bx + 0.05 * S, by + 0.035 * S), (bx, by)])
+    if hs == "ponytail": pen([(cx + hr * 0.9, hy - vr * 0.5), (cx + hr * 1.35, hy - vr * 0.1), (cx + hr * 1.3, hy + vr * 0.5)])
+    # head
+    pen(_ell(cx, hy, hr, vr), close=True)
+    # hair on top
+    if hs in ("short", "parted", "ponytail", "long", "bun", "pigtails"):
+        pen(_ell(cx, hy, hr * 1.02, vr * 1.04, 190, 350, 20))
+        if hs == "parted": pen([(cx - hr * 0.35, top + 0.01 * S), (cx - hr * 0.6, hy - vr * 0.45), (cx + hr * 0.9, hy - vr * 0.55)])
+        elif hs in ("long", "ponytail", "pigtails", "bun"): pen([(cx - hr * 0.85, hy - vr * 0.35), (cx, top + vr * 0.25), (cx + hr * 0.85, hy - vr * 0.35)])
+        else: pen([(cx - hr * 0.9, hy - vr * 0.38), (cx - hr * 0.3, hy - vr * 0.6), (cx + hr * 0.2, hy - vr * 0.52), (cx + hr * 0.9, hy - vr * 0.4)])
+    if hs == "bun": pen(_ell(cx, top - vr * 0.12, hr * 0.33, vr * 0.22), close=True)
+    if hs == "curly":
+        for i in range(11):
+            a = 180 + 180 * i / 10
+            pen(_ell(cx + hr * 1.02 * math.cos(math.radians(a)), hy + vr * 1.02 * math.sin(math.radians(a)), hr * 0.17, vr * 0.15), close=True)
+    if hs == "spiky":
+        pts = []
+        for i in range(9):
+            a = math.radians(195 + 150 * i / 8); r = 1.0 if i % 2 == 0 else 1.28
+            pts.append((cx + hr * r * math.cos(a), hy + vr * r * math.sin(a)))
+        pen(pts)
+    if hs == "messy":
+        for i in range(6):
+            a = math.radians(200 + 140 * i / 5)
+            x0, y0 = cx + hr * math.cos(a), hy + vr * math.sin(a)
+            pen([(x0, y0), (x0 + 0.04 * S * math.cos(a + 0.6), y0 + 0.05 * S * math.sin(a + 0.6) - 0.02 * S)])
+    if hs == "receding":
+        pen(_ell(cx, hy, hr * 1.02, vr * 1.03, 160, 215, 8)); pen(_ell(cx, hy, hr * 1.02, vr * 1.03, 325, 380, 8))
+        pen([(cx - hr * 0.3, top + vr * 0.12), (cx + hr * 0.3, top + vr * 0.12)], width=max(3, w // 2))
+    if hs == "bald":
+        for sx in (-1, 1):
+            for j in range(3): pen([(cx + sx * hr * 0.98, hy - vr * (0.25 - 0.18 * j)), (cx + sx * hr * 1.13, hy - vr * (0.3 - 0.18 * j))])
+        pen(_ell(cx - hr * 0.35, top + vr * 0.35, hr * 0.12, vr * 0.08, 200, 340, 8))   # shine
+    if k.get("police") or k.get("visor"):
+        cy0 = hy - vr * 0.55
+        if k.get("police"):
+            pen([(cx - hr * 1.05, cy0), (cx - hr * 0.95, cy0 - vr * 0.55), (cx, cy0 - vr * 0.75), (cx + hr * 0.95, cy0 - vr * 0.55), (cx + hr * 1.05, cy0)])
+            pen([(cx - hr * 1.05, cy0), (cx + hr * 1.05, cy0)])
+            pen([(cx - hr * 0.9, cy0), (cx - hr * 0.2, cy0 + vr * 0.22), (cx + hr * 0.6, cy0 + vr * 0.2), (cx + hr * 1.05, cy0)])
+            bx, by = cx, cy0 - vr * 0.38
+            pen([(bx, by - 0.028 * S), (bx + 0.022 * S, by), (bx, by + 0.028 * S), (bx - 0.022 * S, by)], close=True)
+        else:
+            pen([(cx - hr * 1.02, cy0), (cx + hr * 1.02, cy0)]); pen([(cx - hr * 0.3, cy0), (cx + hr * 0.4, cy0 + vr * 0.25), (cx + hr * 1.3, cy0 + vr * 0.12)])
+    # face
+    ey = hy - vr * 0.02; ex = hr * 0.40; er = w * (1.5 if child else 1.15)
+    for sx in (-1, 1):
+        dot(cx + sx * ex, ey, er)
+        if mood == "scared": pen([(cx + sx * ex * 0.6, ey - vr * 0.26), (cx + sx * ex * 1.35, ey - vr * 0.20)])
+        elif mood != "smile": pen([(cx + sx * ex * 0.6, ey - vr * 0.24), (cx + sx * ex * 1.35, ey - vr * 0.24)])
+    if k.get("glasses"):
+        for sx in (-1, 1): pen(_ell(cx + sx * ex, ey, hr * 0.24, vr * 0.20), close=True)
+        pen([(cx - ex + hr * 0.24, ey), (cx + ex - hr * 0.24, ey)])
+    my = hy + vr * 0.42
+    if k.get("mustache"):
+        pen([(cx - hr * 0.35, my - vr * 0.06), (cx - hr * 0.1, my - vr * 0.16), (cx, my - vr * 0.1), (cx + hr * 0.1, my - vr * 0.16), (cx + hr * 0.35, my - vr * 0.06)])
+    if mood == "smile": pen(_ell(cx, my - vr * 0.12, hr * 0.22, vr * 0.14, 20, 160, 12))
+    elif mood == "scared": pen(_ell(cx, my, hr * 0.08, vr * 0.08), close=True)
+    else: pen([(cx - hr * 0.16, my), (cx + hr * 0.16, my)])
+    if old:
+        for sx in (-1, 1): pen([(cx + sx * hr * 0.62, ey + vr * 0.32), (cx + sx * hr * 0.7, ey + vr * 0.48)], width=max(3, w // 2))
+        pen([(cx - hr * 0.3, top + vr * 0.42), (cx + hr * 0.3, top + vr * 0.42)], width=max(3, w // 2))
     if k.get("headset"):
-        d.arc([hx0 - 0.03 * S, hy0 - 0.03 * S, hx1 + 0.03 * S, hy1], 180, 360, fill=(30, 30, 30), width=int(0.02 * S))
-        d.rounded_rectangle([hx0 - 0.05 * S, 0.40 * S, hx0 + 0.01 * S, 0.52 * S], radius=int(0.02 * S), fill=(30, 30, 30))
-        d.line([hx0 - 0.02 * S, 0.50 * S, cx - 0.06 * S, 0.57 * S], fill=(30, 30, 30), width=int(0.012 * S))
-        d.ellipse([cx - 0.08 * S, 0.555 * S, cx - 0.05 * S, 0.585 * S], fill=(30, 30, 30))
-    if kind == "caller":   # phone held to the ear
-        d.rounded_rectangle([hx1 + 0.015 * S, 0.37 * S, hx1 + 0.085 * S, 0.57 * S], radius=int(0.02 * S), fill=(25, 25, 25))
+        pen(_ell(cx, hy, hr * 1.12, vr * 1.12, 185, 355, 20))
+        pen(_ell(cx - hr * 1.12, hy, hr * 0.1, vr * 0.16), close=True)
+        pen([(cx - hr * 1.05, hy + vr * 0.12), (cx - hr * 0.55, my + vr * 0.06)]); dot(cx - hr * 0.5, my + vr * 0.06, w * 1.3)
+    if kind == "caller":   # phone at her ear
+        pen([(cx + hr * 1.0, hy - vr * 0.35), (cx + hr * 1.25, hy - vr * 0.35), (cx + hr * 1.25, hy + vr * 0.45), (cx + hr * 1.0, hy + vr * 0.45)], close=True)
     return im.resize((size, size), Image.LANCZOS)
 
 def wrap(d, text, f, maxw):

@@ -45,7 +45,7 @@ KEY (delivery direction): line
 CAPTION: <ending text cards, 2–4 of them; the last one "True story. <Place>, <YYYY>.">
 ```
 - The first CAST is the person whose side we hear (top of screen); the other speaker appears at the bottom.
-- Avatars available: ken (older man, glasses), dispatch_f, dispatch_m (headset), officer, tasha (woman, curly hair), caller (young woman, long hair). Add a new one in tools/rsrs/render.py AV if needed.
+- Characters (owner 2026-12-07: white pen doodles on black, no background, each with clear features): officer, officer_f (cap, star badge, uniform), grandpa (bald, glasses, mustache, cardigan), grandma (bun, glasses, pearls), girl (pigtails, bow), boy (spiky hair), teen (messy hair, hoodie), caller (long hair, phone), woman, man, tasha (curly hair), boss (tie), clerk (visor, name tag), nurse, dispatch_f, dispatch_m (headset), ken (older man, glasses). Pick the one that matches the real person; add a new one in tools/rsrs/render.py AV (features as flags) when a story needs it.
 - Voices (Gemini prebuilt): women Kore, Zephyr, Leda, Sulafat, Aoede, Laomedeia; men Charon, Enceladus, Alnilam, Algenib, Achird, Orus, Puck.
 - 15–30 dialogue lines. First line must hook in 3 seconds. Short lines sound natural; use "...", interruptions, deadpan.
 - The last line of dialogue is the punch (twist / reveal / relief); then CAPTION cards deliver the real-world outcome.
