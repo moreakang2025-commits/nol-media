@@ -1,4 +1,0 @@
-FAILED rs003_pizza
-FAILED rs002_mcnuggets
-FAILED rs001_closet
-FAILED #

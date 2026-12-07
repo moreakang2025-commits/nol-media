@@ -90,15 +90,12 @@ def synth_chunk(ch, cast, scene):
     if os.path.exists(path): return read(path), "cache"
     if not os.environ.get("GEMINI_API_KEY"):
         return np.concatenate([np.concatenate([np.ones(int(RATE * (0.4 + len(l["text"].split()) / 2.6))) * 1000, np.zeros(int(0.5 * RATE))]) for l in ch]), "offline"
-    best = None
-    for take in range(3):
-        a = _gemini(prompt, sc, h); d = len(a) / RATE; wpm = words / max(d, 0.1) * 60
-        print(f"[voice] chunk {h} take {take+1}: {d:.1f}s {words}w {wpm:.0f} wpm", flush=True)
-        if best is None or abs(wpm - 140) < abs(best[1] - 140): best = (a, wpm)
-        if 85 <= wpm <= 210: break
-        time.sleep(10)
-    write(path, best[0]); time.sleep(8)
-    return best[0], "gemini"
+    sys.path.insert(0, os.path.join(HERE, "..", "fps"))
+    import voice as V   # proven FPS caller: tries every TTS model the key has, handles 429 and runaway takes
+    a, err = V._call(os.environ["GEMINI_API_KEY"], prompt, sc, words, h)
+    if a is None: raise RuntimeError(f"TTS failed: {err}")
+    write(path, a); time.sleep(5)
+    return a, "gemini"
 
 def split(a, texts):
     """Cut one chunk into lines at the silences closest to where each line should end (by word count)."""
