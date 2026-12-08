@@ -156,6 +156,8 @@ def _call(key, prompt, sc, words, h, wpm_lo=95, wpm_hi=205):
                 print(f"[voice] {h} {model} take {attempt+1}: {d:.1f}s {wpm:.0f} wpm {'ok' if ok else 'REJECT'}", flush=True)
                 if best is None or abs(wpm - 150) < abs(best[1] - 150): best = (a, wpm)
                 if ok: break
+                if wpm < wpm_lo * 0.5 and attempt >= 1:   # far too slow twice: this model is reading the instructions aloud
+                    print(f"[voice] {h} {model} reads the prompt aloud, next model", flush=True); _bad_models.add(model); best = None; break
                 time.sleep(4)
             except Exception as e:
                 last = str(e); print(f"[voice] {h} attempt {attempt+1}: {e}", flush=True); time.sleep(min(60, 10 * (attempt + 1)))

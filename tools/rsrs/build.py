@@ -70,11 +70,7 @@ def synth_chunk(ch, cast, scene):
     if len(spk) == 1:
         c = cast[spk[0]]
         d = "; ".join(x["dir"] for x in ch if x.get("dir"))
-        prev = ch[0].get("prev")
-        prompt = (f"This is one line from a real recorded phone call. Read it aloud as {c['style']}. {scene} "
-                  + (f"Delivery: {d}. " if d else "")
-                  + (f'(The other person just said: "{prev}") ' if prev else "")
-                  + "Natural, human, everyday American English. Say only these words, nothing else:\n\n"
+        prompt = (f"Read this aloud as {c['style']}" + (f", {d}" if d else "") + f". {scene} Say only these words, nothing else:\n\n"
                   + "\n".join(l["text"] for l in ch))
         sc = {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": c["voice"]}}}
     else:
@@ -129,8 +125,6 @@ def voices(items, cast, meta):
              "tense": "The mood is tense; someone is in danger and every word is careful.",
              "funny": "The mood is funny but everyone is dead serious, which makes it funnier."}.get(meta.get("mood"), "")
     eng = set()
-    for i, ln in enumerate(lines):
-        if i and lines[i - 1]["who"] != ln["who"]: ln["prev"] = lines[i - 1]["text"]
     for ch in chunks(lines):
         a, e = synth_chunk(ch, cast, scene); eng.add(e)
         for ln, piece in zip(ch, split(a, [l["text"] for l in ch])):
