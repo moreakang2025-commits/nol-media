@@ -60,21 +60,21 @@ def _gemini(prompt, sc, label):
     raise RuntimeError(f"TTS failed: {last}")
 
 def chunks(lines):
-    """One exchange per request: a line, plus the next line if another speaker says it.
-    Two lines give exactly one speaker change to find, so captions land on the right words."""
-    out, i = [], 0
-    while i < len(lines):
-        if i + 1 < len(lines) and lines[i + 1]["who"] != lines[i]["who"]:
-            out.append([lines[i], lines[i + 1]]); i += 2
-        else:
-            out.append([lines[i]]); i += 1
-    return out
+    """One line per request (2026-12-08): newer Gemini TTS models reject our multi-speaker prompt format
+    ("must specify speech_metadata.speaker"), and a single line gives exact caption timing and lets the
+    line's own delivery direction steer the acting."""
+    return [[l] for l in lines]
 
 def synth_chunk(ch, cast, scene):
     spk = list(dict.fromkeys(l["who"] for l in ch)); words = sum(len(l["text"].split()) for l in ch)
     if len(spk) == 1:
         c = cast[spk[0]]
-        prompt = (f"Read this aloud as {c['style']}. {scene} Say only these words, nothing else:\n\n"
+        d = "; ".join(x["dir"] for x in ch if x.get("dir"))
+        prev = ch[0].get("prev")
+        prompt = (f"This is one line from a real recorded phone call. Read it aloud as {c['style']}. {scene} "
+                  + (f"Delivery: {d}. " if d else "")
+                  + (f'(The other person just said: "{prev}") ' if prev else "")
+                  + "Natural, human, everyday American English. Say only these words, nothing else:\n\n"
                   + "\n".join(l["text"] for l in ch))
         sc = {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": c["voice"]}}}
     else:
@@ -93,7 +93,7 @@ def synth_chunk(ch, cast, scene):
         return np.concatenate([np.concatenate([np.ones(int(RATE * (0.4 + len(l["text"].split()) / 2.6))) * 1000, np.zeros(int(0.5 * RATE))]) for l in ch]), "offline"
     sys.path.insert(0, os.path.join(HERE, "..", "fps"))
     import voice as V   # proven FPS caller: tries every TTS model the key has, handles 429 and runaway takes
-    a, err = V._call(os.environ["GEMINI_API_KEY"], prompt, sc, words, h)
+    a, err = V._call(os.environ["GEMINI_API_KEY"], prompt, sc, words, h, wpm_lo=50 if words >= 4 else 25, wpm_hi=230)
     if a is None: raise RuntimeError(f"TTS failed: {err}")
     write(path, a); time.sleep(5)
     return a, "gemini"
@@ -129,6 +129,8 @@ def voices(items, cast, meta):
              "tense": "The mood is tense; someone is in danger and every word is careful.",
              "funny": "The mood is funny but everyone is dead serious, which makes it funnier."}.get(meta.get("mood"), "")
     eng = set()
+    for i, ln in enumerate(lines):
+        if i and lines[i - 1]["who"] != ln["who"]: ln["prev"] = lines[i - 1]["text"]
     for ch in chunks(lines):
         a, e = synth_chunk(ch, cast, scene); eng.add(e)
         for ln, piece in zip(ch, split(a, [l["text"] for l in ch])):

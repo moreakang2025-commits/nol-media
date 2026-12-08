@@ -131,8 +131,8 @@ def _models(key):
         if m not in seen and m not in _bad_models: seen.append(m)
     return seen
 
-def _call(key, prompt, sc, words, h):
-    """Returns (audio float32 array or None, last error text)."""
+def _call(key, prompt, sc, words, h, wpm_lo=95, wpm_hi=205):
+    """Returns (audio float32 array or None, last error text). wpm_lo/wpm_hi: accepted speaking rate."""
     import requests
     body = {"contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": sc}}
@@ -152,7 +152,7 @@ def _call(key, prompt, sc, words, h):
                 part = r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]
                 pcm = MT._trim(MT._decode(base64.b64decode(part["data"]), part.get("mimeType", "")))
                 a = np.frombuffer(pcm, np.int16).astype(np.float32); d = len(a) / RATE
-                wpm = words / max(d, 1) * 60; ok = 95 <= wpm <= 205   # catches truncated or runaway takes
+                wpm = words / max(d, 1) * 60; ok = wpm_lo <= wpm <= wpm_hi   # catches truncated or runaway takes
                 print(f"[voice] {h} {model} take {attempt+1}: {d:.1f}s {wpm:.0f} wpm {'ok' if ok else 'REJECT'}", flush=True)
                 if best is None or abs(wpm - 150) < abs(best[1] - 150): best = (a, wpm)
                 if ok: break
