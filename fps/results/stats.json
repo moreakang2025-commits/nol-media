@@ -1,10 +1,10 @@
 {
- "collected": "2026-12-07T19:10:45Z",
+ "collected": "2026-12-08T18:16:41Z",
  "channel": {
-  "viewCount": "961",
+  "viewCount": "970",
   "subscriberCount": "8",
   "hiddenSubscriberCount": false,
-  "videoCount": "88"
+  "videoCount": "90"
  },
  "videos": [
   {
@@ -1202,10 +1202,10 @@
    "published": "2026-12-06T17:30:17Z",
    "privacy": "public",
    "seconds": 52,
-   "views": 1,
+   "views": 0,
    "likes": 0,
    "comments": 0,
-   "like_rate": 0.0
+   "like_rate": null
   },
   {
    "id": "jHM1NMWkZW4",
@@ -1259,8 +1259,8 @@
    "theme": "D",
    "publish_at": "2026-12-08T15:00:00Z",
    "title": "My Daughter Called Our Neighbor A Crazy Old Witch. She Never Asked Who Sewed Her Childhood Quilt.",
-   "published": "2026-12-07T08:36:08Z",
-   "privacy": "private",
+   "published": "2026-12-08T15:00:25Z",
+   "privacy": "public",
    "seconds": 864,
    "views": 0,
    "likes": 0,
@@ -1322,7 +1322,7 @@
    "published": "2026-12-02T23:30:19Z",
    "privacy": "public",
    "seconds": 62,
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "comments": 0,
    "like_rate": 0.0
@@ -1394,13 +1394,13 @@
    "theme": "C",
    "publish_at": "2026-12-07T23:30:00Z",
    "title": "My Daughter Called The Homeless Kid A Leech. My Doorbell Camera Disagreed. #Shorts",
-   "published": "2026-12-06T08:17:45Z",
-   "privacy": "private",
+   "published": "2026-12-07T23:30:10Z",
+   "privacy": "public",
    "seconds": 65,
-   "views": 0,
+   "views": 6,
    "likes": 0,
    "comments": 0,
-   "like_rate": null
+   "like_rate": 0.0
   },
   {
    "id": "uo7DMfKfDIE",
@@ -1473,6 +1473,17 @@
      "estimatedMinutesWatched": 22,
      "averageViewDuration": 44,
      "averageViewPercentage": 84.47,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "aosI9MbQQdY",
+     "views": 55,
+     "estimatedMinutesWatched": 9,
+     "averageViewDuration": 17,
+     "averageViewPercentage": 40.14,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -1644,6 +1655,17 @@
      "subscribersGained": 0
     },
     {
+     "video": "shdQxrYtv1Q",
+     "views": 8,
+     "estimatedMinutesWatched": 2,
+     "averageViewDuration": 30,
+     "averageViewPercentage": 45.24,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
      "video": "I50lBhaI_YU",
      "views": 7,
      "estimatedMinutesWatched": 1,
@@ -1682,17 +1704,6 @@
      "estimatedMinutesWatched": 2,
      "averageViewDuration": 26,
      "averageViewPercentage": 49.66,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "subscribersGained": 0
-    },
-    {
-     "video": "shdQxrYtv1Q",
-     "views": 7,
-     "estimatedMinutesWatched": 2,
-     "averageViewDuration": 30,
-     "averageViewPercentage": 45.24,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -1908,11 +1919,33 @@
      "subscribersGained": 0
     },
     {
+     "video": "gm3ZIqJmvuc",
+     "views": 2,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 0,
+     "averageViewPercentage": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
      "video": "go2NNEe_eHQ",
      "views": 2,
      "estimatedMinutesWatched": 0,
      "averageViewDuration": 31,
      "averageViewPercentage": 68.7,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "jhLx4SXHyNI",
+     "views": 2,
+     "estimatedMinutesWatched": 1,
+     "averageViewDuration": 66,
+     "averageViewPercentage": 98.13,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -2041,17 +2074,6 @@
     },
     {
      "video": "g1tm4quo7HU",
-     "views": 1,
-     "estimatedMinutesWatched": 0,
-     "averageViewDuration": 0,
-     "averageViewPercentage": 0,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "subscribersGained": 0
-    },
-    {
-     "video": "gm3ZIqJmvuc",
      "views": 1,
      "estimatedMinutesWatched": 0,
      "averageViewDuration": 0,
@@ -2262,7 +2284,7 @@
     },
     {
      "day": "2026-12-03",
-     "views": 9,
+     "views": 8,
      "estimatedMinutesWatched": 1,
      "subscribersGained": 0
     },
@@ -2270,6 +2292,12 @@
      "day": "2026-12-04",
      "views": 3,
      "estimatedMinutesWatched": 0,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-05",
+     "views": 60,
+     "estimatedMinutesWatched": 10,
      "subscribersGained": 0
     }
    ]
@@ -2283,12 +2311,12 @@
     },
     {
      "insightTrafficSourceType": "SUBSCRIBER",
-     "views": 18,
+     "views": 19,
      "estimatedMinutesWatched": 31
     },
     {
      "insightTrafficSourceType": "YT_SEARCH",
-     "views": 91,
+     "views": 93,
      "estimatedMinutesWatched": 9
     },
     {
@@ -2298,13 +2326,13 @@
     },
     {
      "insightTrafficSourceType": "YT_OTHER_PAGE",
-     "views": 19,
+     "views": 20,
      "estimatedMinutesWatched": 2
     },
     {
      "insightTrafficSourceType": "SHORTS",
-     "views": 1156,
-     "estimatedMinutesWatched": 178
+     "views": 1212,
+     "estimatedMinutesWatched": 189
     }
    ]
   },
@@ -2326,7 +2354,7 @@
    "rows": [
     {
      "country": "US",
-     "views": 647
+     "views": 689
     },
     {
      "country": "KR",
@@ -2338,22 +2366,22 @@
    "rows": [
     {
      "deviceType": "DESKTOP",
-     "views": 128,
+     "views": 131,
      "estimatedMinutesWatched": 186
     },
     {
      "deviceType": "TV",
-     "views": 63,
-     "estimatedMinutesWatched": 192
+     "views": 68,
+     "estimatedMinutesWatched": 195
     },
     {
      "deviceType": "MOBILE",
-     "views": 1047,
-     "estimatedMinutesWatched": 463
+     "views": 1094,
+     "estimatedMinutesWatched": 470
     },
     {
      "deviceType": "TABLET",
-     "views": 183,
+     "views": 188,
      "estimatedMinutesWatched": 160
     }
    ]

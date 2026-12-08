@@ -1,46 +1,46 @@
-# Front Porch Stories — insights (2026-12-07 19:10 UTC)
-Channel: 8 subscribers, 961 total views. Public FPS videos analysed: 88.
+# Front Porch Stories — insights (2026-12-08 18:16 UTC)
+Channel: 8 subscribers, 970 total views. Public FPS videos analysed: 90.
 Analytics API (watch time, retention, audience, traffic): ON
 
 ### Long-form vs Shorts
 | group | n | views | views/day | views@48h avg | likes | like rate |
 |---|---|---|---|---|---|---|
-| Shorts | 71 | 808 | 1.2 | 10.7 | 9 | 1.1% |
-| long-form | 17 | 157 | 0.4 | 6.3 | 8 | 5.1% |
+| Shorts | 72 | 814 | 1.0 | 10.5 | 9 | 1.1% |
+| long-form | 18 | 157 | 0.4 | 6.3 | 8 | 5.1% |
 
 ### Short role (which part of the story)
 | group | n | views | views/day | views@48h avg | likes | like rate |
 |---|---|---|---|---|---|---|
-| s1 insult | 17 | 452 | 3.4 | 24.4 | 7 | 1.5% |
-| standalone Short | 8 | 34 | 1.8 | 3.4 | 1 | 2.9% |
-| s4 payoff | 17 | 205 | 0.6 | 13.1 | 1 | 0.5% |
+| s1 insult | 17 | 452 | 2.6 | 24.4 | 7 | 1.5% |
+| standalone Short | 9 | 41 | 1.8 | 3.8 | 1 | 2.4% |
+| s4 payoff | 17 | 204 | 0.5 | 12.3 | 1 | 0.5% |
 | s2 plan | 15 | 83 | 0.3 | 4.1 | 0 | 0.0% |
 | s3 hidden card | 14 | 34 | 0.1 | 2.0 | 0 | 0.0% |
 
 ### Shorts publish time (ET)
 | group | n | views | views/day | views@48h avg | likes | like rate |
 |---|---|---|---|---|---|---|
-| 20:30 ET | 17 | 312 | 2.8 | 18.4 | 2 | 0.6% |
-| 18:30 ET | 23 | 288 | 1.3 | 11.0 | 3 | 1.0% |
-| 12:30 ET | 16 | 172 | 0.6 | 10.1 | 4 | 2.3% |
+| 20:30 ET | 17 | 312 | 2.0 | 18.4 | 2 | 0.6% |
+| 18:30 ET | 24 | 295 | 1.3 | 10.8 | 3 | 1.0% |
+| 12:30 ET | 16 | 171 | 0.5 | 9.5 | 4 | 2.3% |
 | 15:30 ET | 15 | 36 | 0.1 | 2.1 | 0 | 0.0% |
 
 ### Theme lane (long-form)
 | group | n | views | views/day | views@48h avg | likes | like rate |
 |---|---|---|---|---|---|---|
 | A | 5 | 118 | 0.9 | 15.2 | 8 | 6.8% |
-| D | 2 | 10 | 0.2 | 5.0 | 0 | 0.0% |
 | B | 3 | 12 | 0.2 | 2.3 | 0 | 0.0% |
 | F | 2 | 8 | 0.2 | 4.0 | 0 | 0.0% |
+| D | 3 | 10 | 0.1 | 5.0 | 0 | 0.0% |
 | C | 3 | 6 | 0.1 | 1.0 | 0 | 0.0% |
 | E | 2 | 3 | 0.1 | 1.5 | 0 | 0.0% |
 
 ### Theme lane (Shorts)
 | group | n | views | views/day | views@48h avg | likes | like rate |
 |---|---|---|---|---|---|---|
-| C | 13 | 273 | 3.6 | 22.8 | 2 | 0.7% |
-| B | 11 | 127 | 1.2 | 11.1 | 5 | 3.9% |
-| A | 23 | 359 | 1.1 | 14.3 | 2 | 0.6% |
+| C | 14 | 278 | 2.9 | 21.0 | 2 | 0.7% |
+| B | 11 | 127 | 1.0 | 11.1 | 5 | 3.9% |
+| A | 23 | 360 | 0.9 | 13.9 | 2 | 0.6% |
 | F | 8 | 25 | 0.2 | 1.2 | 0 | 0.0% |
 | E | 8 | 19 | 0.1 | 1.9 | 0 | 0.0% |
 | D | 8 | 5 | 0.0 | 0.5 | 0 | 0.0% |
@@ -48,22 +48,22 @@ Analytics API (watch time, retention, audience, traffic): ON
 ### Weekday (all)
 | group | n | views | views/day | views@48h avg | likes | like rate |
 |---|---|---|---|---|---|---|
-| Sat | 13 | 76 | 2.7 | 5.8 | 0 | 0.0% |
-| Fri | 11 | 287 | 1.5 | 25.5 | 6 | 2.1% |
-| Tue | 17 | 280 | 1.1 | 13.5 | 4 | 1.4% |
-| Sun | 12 | 22 | 0.8 | 1.5 | 1 | 4.5% |
+| Sat | 13 | 76 | 1.7 | 5.8 | 0 | 0.0% |
+| Fri | 11 | 287 | 1.4 | 25.5 | 6 | 2.1% |
+| Tue | 18 | 280 | 0.9 | 13.5 | 4 | 1.4% |
+| Mon | 12 | 41 | 0.9 | 2.5 | 0 | 0.0% |
 | Thu | 11 | 178 | 0.7 | 13.4 | 3 | 1.7% |
-| Wed | 13 | 87 | 0.4 | 5.4 | 3 | 3.4% |
-| Mon | 11 | 35 | 0.3 | 2.5 | 0 | 0.0% |
+| Wed | 13 | 88 | 0.4 | 5.4 | 3 | 3.4% |
+| Sun | 12 | 21 | 0.3 | 1.8 | 1 | 4.8% |
 
 ### Top 5 videos by views/day
 | ep | kind | slot | views | views/day | likes | title |
 |---|---|---|---|---|---|---|
-| ep17 | s1 | 20:30 ET | 55 | 31.7 | 0 | My Son Said The Homeless Kid Is Casing My House #Shorts |
-| ep11 | s1 | 18:30 ET | 182 | 10.8 | 2 | My Niece Said Fire The Homeless Kid Or Else #Shorts |
-| sh008 | solo | 18:30 ET | 6 | 7.3 | 1 | My Daughter-in-Law Said I Signed My House Over To Her. Then I Opened M |
-| ep16 | s1 | 20:30 ET | 34 | 5.9 | 1 | My Daughter-in-Law Said Put My Dog Down #Shorts |
-| ep03 | s4 | 20:30 ET | 96 | 3.9 | 0 | I Took The Microphone At Our 50th Anniversary #Shorts |
+| ep17 | s1 | 20:30 ET | 55 | 20.4 | 0 | My Son Said The Homeless Kid Is Casing My House #Shorts |
+| ep11 | s1 | 18:30 ET | 182 | 10.2 | 2 | My Niece Said Fire The Homeless Kid Or Else #Shorts |
+| sh009 | solo | 18:30 ET | 6 | 7.7 | 0 | My Daughter Called The Homeless Kid A Leech. My Doorbell Camera Disagr |
+| ep16 | s1 | 20:30 ET | 34 | 5.1 | 1 | My Daughter-in-Law Said Put My Dog Down #Shorts |
+| ep03 | s4 | 20:30 ET | 96 | 3.7 | 0 | I Took The Microphone At Our 50th Anniversary #Shorts |
 
 ### Watch time (Analytics API)
 | video | views | avg view % | avg seconds | subs gained |
@@ -73,6 +73,7 @@ Analytics API (watch time, retention, audience, traffic): ON
 | Nl_H0bIr_6s | 70 | 57% | 23 | 0 |
 | ehxvRBDuiFo | 67 | 51% | 22 | 1 |
 | 9bkFRs8NkQE | 58 | 84% | 44 | 0 |
+| aosI9MbQQdY | 55 | 40% | 17 | 0 |
 | BO7-0L6HjKY | 52 | 37% | 312 | 1 |
 | VX6om1hMY_0 | 42 | 36% | 13 | 1 |
 | hAG4V8CPWJ8 | 34 | 42% | 793 | 1 |
@@ -82,7 +83,6 @@ Analytics API (watch time, retention, audience, traffic): ON
 | sYWJLDtK5LU | 15 | 69% | 22 | 0 |
 | -53BsQ49wso | 13 | 81% | 43 | 0 |
 | 7gq0cSzzJzs | 13 | 67% | 30 | 0 |
-| bou_7uOxTG4 | 12 | 77% | 44 | 0 |
 
 ### traffic
 ```
@@ -94,12 +94,12 @@ Analytics API (watch time, retention, audience, traffic): ON
 },
 {
 "insightTrafficSourceType": "SUBSCRIBER",
-"views": 18,
+"views": 19,
 "estimatedMinutesWatched": 31
 },
 {
 "insightTrafficSourceType": "YT_SEARCH",
-"views": 91,
+"views": 93,
 "estimatedMinutesWatched": 9
 },
 {
@@ -109,13 +109,13 @@ Analytics API (watch time, retention, audience, traffic): ON
 },
 {
 "insightTrafficSourceType": "YT_OTHER_PAGE",
-"views": 19,
+"views": 20,
 "estimatedMinutesWatched": 2
 },
 {
 "insightTrafficSourceType": "SHORTS",
-"views": 1156,
-"estimatedMinutesWatched": 178
+"views": 1212,
+"estimatedMinutesWatched": 189
 }
 ]
 ```
@@ -141,22 +141,22 @@ Analytics API (watch time, retention, audience, traffic): ON
 [
 {
 "deviceType": "DESKTOP",
-"views": 128,
+"views": 131,
 "estimatedMinutesWatched": 186
 },
 {
 "deviceType": "TV",
-"views": 63,
-"estimatedMinutesWatched": 192
+"views": 68,
+"estimatedMinutesWatched": 195
 },
 {
 "deviceType": "MOBILE",
-"views": 1047,
-"estimatedMinutesWatched": 463
+"views": 1094,
+"estimatedMinutesWatched": 470
 },
 {
 "deviceType": "TABLET",
-"views": 183,
+"views": 188,
 "estimatedMinutesWatched": 160
 }
 ]
@@ -167,7 +167,7 @@ Analytics API (watch time, retention, audience, traffic): ON
 [
 {
 "country": "US",
-"views": 647
+"views": 689
 },
 {
 "country": "KR",
