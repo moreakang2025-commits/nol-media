@@ -101,11 +101,44 @@ def caps(vid, step=1.2):
     print(f"[ref] {vid}: {len(shots)} frames -> {k} sheets in {d}")
 
 
+def subs(vid):
+    """The short's caption tracks (auto-generated or uploaded) as text, from the public watch page. Saves rsrs/ref/<id>/subs.txt."""
+    d = os.path.join(OUT, vid); os.makedirs(d, exist_ok=True)
+    s = requests.Session(); s.headers.update({"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
+                                              "Accept-Language": "ko-KR,ko;q=0.9,en;q=0.8"})
+    s.cookies.set("CONSENT", "YES+1", domain=".youtube.com")
+    html = s.get(f"https://www.youtube.com/watch?v={vid}", timeout=30).text
+    i = html.find('"captionTracks":'); m = None
+    if i >= 0: m = [json.JSONDecoder().raw_decode(html[i + len('"captionTracks":'):])[0]]
+    out = []
+    if not m:
+        out.append("NO captionTracks on the watch page")
+        st = re.search(r'"playabilityStatus":\{"status":"(\w+)"', html); out.append(f"playability: {st.group(1) if st else '?'}")
+    else:
+        tracks = m[0]
+        for t in tracks:
+            name = t.get("name", {}).get("simpleText") or "".join(r.get("text", "") for r in t.get("name", {}).get("runs", []))
+            url = t["baseUrl"]
+            out.append(f"## {t.get('languageCode')} {t.get('kind', '')} {name}")
+            for fmt in ("json3", "srv1"):
+                r = s.get(url + f"&fmt={fmt}", timeout=30)
+                if r.ok and r.text.strip():
+                    if fmt == "json3":
+                        for ev in r.json().get("events", []):
+                            line = "".join(x.get("utf8", "") for x in ev.get("segs", []) or []).strip()
+                            if line: out.append(f"{ev.get('tStartMs', 0) / 1000:6.1f}  {line}")
+                    else: out.append(re.sub(r"<[^>]+>", "\n", r.text))
+                    break
+                out.append(f"  {fmt}: HTTP {r.status_code} {len(r.text)} bytes")
+    open(os.path.join(d, "subs.txt"), "w").write("\n".join(out) + "\n"); print(f"[ref] {vid} subs:", out[:3])
+
+
 def run(cmd):
     a = cmd.split()
     if not a or a[0].startswith("#"): return
     if a[0] == "list": list_top(a[1], *(a[2:3]))
     elif a[0] == "caps": caps(a[1])
+    elif a[0] == "subs": subs(a[1])
     else: print("[ref] unknown:", cmd)
 
 

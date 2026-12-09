@@ -1,6 +1,6 @@
-caps MKS-_3Mwiss
-caps Hjy-84QF1s8
-caps ZCCPXVGvkCE
-caps bWATlUOQoqc
-caps VGHfVhNcZUg
-caps loRkpOJDbIA
+subs MKS-_3Mwiss
+subs bWATlUOQoqc
+subs VGHfVhNcZUg
+subs Hjy-84QF1s8
+subs ZCCPXVGvkCE
+subs loRkpOJDbIA
