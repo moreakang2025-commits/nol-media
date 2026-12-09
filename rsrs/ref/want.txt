@@ -1,12 +1,1 @@
-comments MKS-_3Mwiss
-comments Hjy-84QF1s8
-comments ZCCPXVGvkCE
-comments bWATlUOQoqc
-comments VGHfVhNcZUg
-comments loRkpOJDbIA
-comments 5evcpGAXYYE
-comments -D2fiUqWRRE
-comments uOMb1DJdVC0
-comments QZgcTb9F93U
-comments ePsk16mSkms
-comments oHAVuXzt4Co
+# commands: list @handle N | comments VIDEO_ID | caps VIDEO_ID | subs VIDEO_ID

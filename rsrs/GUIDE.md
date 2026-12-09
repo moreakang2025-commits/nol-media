@@ -80,3 +80,17 @@ Note the original URL and view count in SOURCE.
 - Record every scheduled slot ("YYYY-MM-DD HH:MM") in rsrs/schedule.json and a row in rsrs/LOG.md (id, US date, lane, story, place/year, sources).
 - Gemini 429 "exceeded your current quota" = out of quota/credits → tell the owner to check https://ai.studio/projects.
 - 2026-12-09: build failures were not billing. (1) ffmpeg fps filter on the stills grew memory with video length until the runner was killed ("shutdown signal") -> two-pass ffmpeg; (2) ffmpeg swallowed the rest of run.txt so only the first line ever ran -> </dev/null; (3) a per-day 429 of one TTS model was treated as billing -> now switches to the next model (2.5-pro-preview-tts) and waits on per-minute 429s.
+
+## Reference channels — top-viewed shorts (owner 2026-12-09: "참고채널의 조회수 높은 영상 차용도 진행하자")
+- Use the adaptation lane actively: about one slot per day goes to a top-viewed 통신보안 short (biggest views first, skip ones
+  that only work in Korean: dialect jokes, Korean army, Korean politicians). rsrs/ref/통신보안유튜브_top.json = the ranking.
+- Workflow rsrs-ref (push rsrs/ref/want.txt): `list @handle N` (top shorts by views via the Data API),
+  `comments VIDEO_ID` (description + top comments: viewers quote the exact lines and the punchline), `caps`/`subs` (blocked
+  on GitHub runners: the player shows error 153 and caption tracks come back empty — read the burned-in captions in the
+  built-in browser when a session is linked to the owner's computer).
+- Without the captions, write from the premise + the lines quoted in the top comments (same beats, same twist, same punchline
+  idea), Americanized. Note the views and the most-liked comment in SOURCE. No "True story" label.
+- Used: PUtOMpkXF0c (rs004), MKS-_3Mwiss (rs009), bWATlUOQoqc (rs010). Next candidates (comments already in rsrs/ref/):
+  ZCCPXVGvkCE rude caller vs call-center agent 27.6M, VGHfVhNcZUg grandpa scratched a car and called the owner 20.7M,
+  loRkpOJDbIA quick-thinking cop 15.1M, uOMb1DJdVC0 legendary scam call 14.9M, QZgcTb9F93U scammer picked the wrong person 12.1M,
+  ePsk16mSkms son saves his dad 13.8M, oHAVuXzt4Co firefighter catches it 12.3M, 5evcpGAXYYE husband's one line 24.2M.

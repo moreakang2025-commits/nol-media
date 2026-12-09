@@ -1,0 +1,32 @@
+TITLE: A Scammer Called The Wrong Lady... She's A Cop
+MOOD: funny
+SOURCE: Adapted from 통신보안 short "경찰에게 걸려온 보이스피싱" (22.2M views, youtube.com/shorts/bWATlUOQoqc; top comments quote "올해 몇년생이세요?" and the ending "그렇게 살지 마요"). Owner reports permission from 통신보안 (2026-12-07). Premise and beats kept (a phone scammer calls a woman who turns out to be a police officer; he asks what year she was born "this year"; she ends with "Don't live like that"), lines Americanized. Owner 2026-12-09: borrow top-viewed reference shorts.
+THUMB: HE PICKED THE WRONG LADY
+HOOK: The scammer had his script ready. He just didn't check who he was calling.
+FACT: Voices are re-enacted.
+TAGS: scam call, scammer gets owned, phone scam, police officer, funny phone call, scam caller, funny call recording, instant karma, call recording, real story real situation
+YEAR:
+CAST: SCAMMER | Caller | man | Puck | phone | a phone scammer reading a script, fake-official, overconfident, gets flustered
+CAST: LINDA | Linda | officer_f | Sulafat | near | a middle-aged police officer at home, calm, dry, amused, totally unbothered
+
+[SFX ring]
+LINDA (flat): Hello?
+SCAMMER (fake-official, fast): Hello, is this Linda Carter?
+LINDA (slow): ...Speaking.
+SCAMMER (serious): Ma'am, this is the fraud department at your bank. Your card was just used in Miami. Two thousand four hundred dollars.
+LINDA (calm): Oh no. That's terrible.
+SCAMMER: Don't worry, ma'am, I'm gonna help you. I just need to verify a few things.
+LINDA (playing along, sweet): Okay, sweetie.
+SCAMMER (reading a script): First... what year were you born, this year?
+LINDA (pause): ...This year?
+SCAMMER (confident): Yes, ma'am. This year.
+LINDA (dry, holding a laugh): Honey, I was born in 1971. Every year.
+SCAMMER (flustered): Right... right. Okay. And now I just need your card number to cancel it.
+LINDA (calm): Sure. Before that... do you know who you called?
+SCAMMER (confused): ...Linda Carter?
+LINDA (deadpan): Officer Linda Carter. Fourteen years with the police department.
+SCAMMER (long pause): ...
+SCAMMER (panicking): Oh. Uh... I think... I have the wrong number.
+LINDA (calm): No, you had the right number. You just picked the wrong lady.
+SCAMMER (stammering): Okay... sorry, ma'am. Have a good day.
+LINDA (warm, motherly): Hey. Don't live like that, okay? Get a real job.
