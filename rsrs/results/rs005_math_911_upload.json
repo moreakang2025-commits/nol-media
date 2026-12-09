@@ -11,7 +11,7 @@
   "uploadStatus": "uploaded",
   "containsSyntheticMedia": null
  },
- "playlist": "failed 409: {\n  \"error\": {\n    \"code\": 409,\n    \"message\": \"The operation was aborted.\",\n    \"errors\": [\n      {\n        \"domain\": \"youtube.CoreErrorDomain\",\n        \"reason\": \"SERVICE_UNAVAILABLE\"\n      }\n    ],\n    \"status\": \"ABORTED\"\n  }\n}\n",
+ "playlist": "PLSVKRmfBErLk",
  "us_date": "2026-12-09",
  "et_time": "12:30"
 }
