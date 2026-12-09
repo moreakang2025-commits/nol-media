@@ -1,0 +1,36 @@
+name: rsrs-ref
+# Reference channels (owner 2026-12-09): list a channel's top-viewed shorts and read a short's burned-in captions.
+# rsrs/ref/want.txt: "list @handle [N]" or "caps VIDEO_ID" per line. Results are committed to rsrs/ref/.
+on:
+  workflow_dispatch:
+  push:
+    paths: ["rsrs/ref/want.txt"]
+permissions:
+  contents: write
+concurrency:
+  group: rsrs-ref
+  cancel-in-progress: false
+jobs:
+  ref:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - name: Packages
+        run: |
+          pip install -q requests pillow playwright
+          python -m playwright install --with-deps chromium >/dev/null
+      - name: Reference
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python3 -u tools/rsrs/ref.py </dev/null
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "rsrs-bot"; git config user.email "rsrs-bot@users.noreply.github.com"
+          git add rsrs/ref || true; git commit -m "rsrs: reference results" || true
+          for i in 1 2 3; do git pull --rebase -X theirs -q && git push && break; sleep 5; done || true
