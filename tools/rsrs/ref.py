@@ -133,12 +133,28 @@ def subs(vid):
     open(os.path.join(d, "subs.txt"), "w").write("\n".join(out) + "\n"); print(f"[ref] {vid} subs:", out[:3])
 
 
+def comments(vid, n=40):
+    """Description + top comments (by relevance) via the Data API: viewers quote the lines and the punchline.
+    Saves rsrs/ref/<id>/comments.txt."""
+    hdr = _hdr(); d = os.path.join(OUT, vid); os.makedirs(d, exist_ok=True)
+    v = requests.get(f"{G}/videos", params={"part": "snippet,statistics", "id": vid}, headers=hdr, timeout=30).json()["items"][0]
+    out = [f"TITLE: {v['snippet']['title']}", f"VIEWS: {v['statistics'].get('viewCount')}", "DESCRIPTION:", v["snippet"].get("description", ""), "", "TOP COMMENTS:"]
+    r = requests.get(f"{G}/commentThreads", params={"part": "snippet", "videoId": vid, "order": "relevance", "maxResults": int(n), "textFormat": "plainText"},
+                     headers=hdr, timeout=30).json()
+    for it in r.get("items", []):
+        c = it["snippet"]["topLevelComment"]["snippet"]
+        out.append(f"[{c.get('likeCount', 0)}] " + c["textDisplay"].replace("\n", " / ")[:400])
+    if "error" in r: out.append(str(r["error"])[:300])
+    open(os.path.join(d, "comments.txt"), "w").write("\n".join(out) + "\n"); print(f"[ref] {vid}: {len(out) - 6} comments")
+
+
 def run(cmd):
     a = cmd.split()
     if not a or a[0].startswith("#"): return
     if a[0] == "list": list_top(a[1], *(a[2:3]))
     elif a[0] == "caps": caps(a[1])
     elif a[0] == "subs": subs(a[1])
+    elif a[0] == "comments": comments(a[1], *(a[2:3]))
     else: print("[ref] unknown:", cmd)
 
 
