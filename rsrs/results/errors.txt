@@ -5,3 +5,7 @@ FAILED build rs005_math_911
 FAILED build rs003_pizza
 FAILED build rs006_preschool_dad
 FAILED build rs001_closet
+FAILED build rs005_math_911
+FAILED build rs003_pizza
+FAILED build rs006_preschool_dad
+FAILED build rs001_closet
