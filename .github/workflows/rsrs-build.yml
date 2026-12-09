@@ -33,12 +33,14 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           TTS_MAX_TAKES: "3"   # 2026-12-09: fewer retakes per line to spare the daily TTS quota
+          TTS_SKIP_MODELS: gemini-3.8-flash-tts,gemini-3.8-flash-lite-tts   # they read the style prompt aloud
           MONGKI_TTS_MODEL: gemini-3.1-flash-tts-preview   # 2026-12-08: gemini-3.8-flash-tts reads the style prompt aloud
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: |
           mkdir -p rsrs/results
+          ( while sleep 20; do echo "[alive] $(date -u +%T) $(free -m | awk '/Mem/{print $3"MB used"}') $(df -h . | awk 'NR==2{print $4" free"}')"; done ) & HB=$!;   # heartbeat: shows memory/disk if the runner dies
           grep -v '^\s*$' rsrs/run.txt | grep -v '^#' | while read -r ID UP DATE TIME _; do
             python3 -u tools/rsrs/build.py rsrs/scripts/$ID.txt out/$ID || { echo "FAILED build $ID" >> rsrs/results/errors.txt; continue; }
             cp out/$ID/video.mp4 rsrs/results/$ID.mp4
@@ -50,6 +52,7 @@ jobs:
               cp out/$ID/upload.json rsrs/results/${ID}_upload.json || true
             fi
           done
+          kill $HB || true
       - name: Save voice cache
         if: always()
         uses: actions/cache/save@v4

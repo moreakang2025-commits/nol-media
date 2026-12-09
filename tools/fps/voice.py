@@ -140,9 +140,9 @@ def _models(key):
         out += sorted([m["name"].split("/")[-1] for m in r.json().get("models", []) if "tts" in m["name"]
                        and "generateContent" in m.get("supportedGenerationMethods", [])], reverse=True)
     except Exception: pass
-    seen = []
+    seen = []; skip = {x.strip() for x in os.environ.get("TTS_SKIP_MODELS", "").split(",") if x.strip()}
     for m in out:
-        if m not in seen and m not in _bad_models: seen.append(m)
+        if m not in seen and m not in _bad_models and m not in skip: seen.append(m)
     return seen
 
 def _call(key, prompt, sc, words, h, wpm_lo=95, wpm_hi=205):
@@ -155,7 +155,9 @@ def _call(key, prompt, sc, words, h, wpm_lo=95, wpm_hi=205):
         best = None; takes = errs = 0
         for attempt in range(MAX_TAKES + 12):
             try:
-                r = requests.post(f"{API}/models/{model}:generateContent?key={key}", json=body, timeout=300)
+                t0 = time.time(); print(f"[voice] {h} {model} request", flush=True)
+                r = requests.post(f"{API}/models/{model}:generateContent?key={key}", json=body, timeout=150)
+                print(f"[voice] {h} {model} HTTP {r.status_code} in {time.time() - t0:.0f}s", flush=True)
                 if r.status_code == 429:
                     # 2026-12-09: a 429 "exceeded your current quota" is usually a per-minute or per-day limit of ONE model,
                     # not billing. Old code marked Gemini dead on the first 429 and every later line/video failed at once.
