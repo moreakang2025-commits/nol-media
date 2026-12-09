@@ -1,0 +1,410 @@
+{
+ "handle": "@통신보안유튜브",
+ "channel": "통신보안",
+ "subscribers": "248000",
+ "uploads": 653,
+ "shorts": 653,
+ "checked": "2026-12-09",
+ "top": [
+  {
+   "id": "MKS-_3Mwiss",
+   "title": "영화같은 택시기사의 신고전화",
+   "views": 28496505,
+   "likes": 505830,
+   "comments": 5713,
+   "seconds": 48,
+   "published": "2025-03-16",
+   "url": "https://www.youtube.com/shorts/MKS-_3Mwiss"
+  },
+  {
+   "id": "Hjy-84QF1s8",
+   "title": "천만 명을 웃긴 통화",
+   "views": 28294938,
+   "likes": 142633,
+   "comments": 2314,
+   "seconds": 37,
+   "published": "2025-06-11",
+   "url": "https://www.youtube.com/shorts/Hjy-84QF1s8"
+  },
+  {
+   "id": "ZCCPXVGvkCE",
+   "title": "역대급 참교육 당하는 진상",
+   "views": 27556680,
+   "likes": 300108,
+   "comments": 8859,
+   "seconds": 58,
+   "published": "2025-04-01",
+   "url": "https://www.youtube.com/shorts/ZCCPXVGvkCE"
+  },
+  {
+   "id": "5evcpGAXYYE",
+   "title": "1000만 명을 웃긴 남편의 한마디",
+   "views": 24174262,
+   "likes": 163809,
+   "comments": 3037,
+   "seconds": 14,
+   "published": "2025-12-25",
+   "url": "https://www.youtube.com/shorts/5evcpGAXYYE"
+  },
+  {
+   "id": "bWATlUOQoqc",
+   "title": "경찰에게 걸려온 보이스피싱",
+   "views": 22150175,
+   "likes": 140210,
+   "comments": 2012,
+   "seconds": 43,
+   "published": "2025-12-08",
+   "url": "https://www.youtube.com/shorts/bWATlUOQoqc"
+  },
+  {
+   "id": "-D2fiUqWRRE",
+   "title": "천만 명을 웃게 만든 두 남자의 대화",
+   "views": 21177735,
+   "likes": 124100,
+   "comments": 7434,
+   "seconds": 53,
+   "published": "2025-04-05",
+   "url": "https://www.youtube.com/shorts/-D2fiUqWRRE"
+  },
+  {
+   "id": "VGHfVhNcZUg",
+   "title": "차를 긁고 전화한 할아버지",
+   "views": 20728612,
+   "likes": 215372,
+   "comments": 7284,
+   "seconds": 56,
+   "published": "2025-05-22",
+   "url": "https://www.youtube.com/shorts/VGHfVhNcZUg"
+  },
+  {
+   "id": "5IrB0Fd2Ygg",
+   "title": "웃겨서 말도 제대로 못하는 사장님",
+   "views": 17589724,
+   "likes": 157662,
+   "comments": 4157,
+   "seconds": 29,
+   "published": "2026-01-20",
+   "url": "https://www.youtube.com/shorts/5IrB0Fd2Ygg"
+  },
+  {
+   "id": "2PMzf8qW38I",
+   "title": "배꼽잡는 통화모음",
+   "views": 17130728,
+   "likes": 80696,
+   "comments": 1748,
+   "seconds": 42,
+   "published": "2025-04-09",
+   "url": "https://www.youtube.com/shorts/2PMzf8qW38I"
+  },
+  {
+   "id": "ugnvQQdAcqQ",
+   "title": "서울사람은 오해한다는 말투",
+   "views": 15938407,
+   "likes": 106674,
+   "comments": 8422,
+   "seconds": 49,
+   "published": "2025-12-31",
+   "url": "https://www.youtube.com/shorts/ugnvQQdAcqQ"
+  },
+  {
+   "id": "loRkpOJDbIA",
+   "title": "센스있는 경찰관의 미친 판단속도",
+   "views": 15112624,
+   "likes": 219059,
+   "comments": 2478,
+   "seconds": 36,
+   "published": "2025-03-21",
+   "url": "https://www.youtube.com/shorts/loRkpOJDbIA"
+  },
+  {
+   "id": "uOMb1DJdVC0",
+   "title": "1000만 명을 웃긴 전설의 보이스피싱",
+   "views": 14936793,
+   "likes": 93882,
+   "comments": 4625,
+   "seconds": 58,
+   "published": "2025-05-10",
+   "url": "https://www.youtube.com/shorts/uOMb1DJdVC0"
+  },
+  {
+   "id": "JDMeF9Ro7jo",
+   "title": "시트콤 같은 보이스피싱 통화",
+   "views": 14674611,
+   "likes": 64368,
+   "comments": 3752,
+   "seconds": 63,
+   "published": "2026-01-01",
+   "url": "https://www.youtube.com/shorts/JDMeF9Ro7jo"
+  },
+  {
+   "id": "qNY2Pw1JJlI",
+   "title": "경상도 친구들한테 사고났다고 거짓말",
+   "views": 14627061,
+   "likes": 159833,
+   "comments": 3396,
+   "seconds": 55,
+   "published": "2026-03-09",
+   "url": "https://www.youtube.com/shorts/qNY2Pw1JJlI"
+  },
+  {
+   "id": "Ww8yRael-0c",
+   "title": "대한민국 군대의 현실",
+   "views": 14523991,
+   "likes": 173684,
+   "comments": 14535,
+   "seconds": 59,
+   "published": "2025-04-16",
+   "url": "https://www.youtube.com/shorts/Ww8yRael-0c"
+  },
+  {
+   "id": "PMMygPWG25M",
+   "title": "경상도 택시기사를 만나면 생기는 일",
+   "views": 13889834,
+   "likes": 97550,
+   "comments": 4029,
+   "seconds": 22,
+   "published": "2026-01-07",
+   "url": "https://www.youtube.com/shorts/PMMygPWG25M"
+  },
+  {
+   "id": "ePsk16mSkms",
+   "title": "아빠를 위기에서 구한 아들",
+   "views": 13787773,
+   "likes": 258746,
+   "comments": 6249,
+   "seconds": 41,
+   "published": "2025-03-27",
+   "url": "https://www.youtube.com/shorts/ePsk16mSkms"
+  },
+  {
+   "id": "oHAVuXzt4Co",
+   "title": "소방대원, 이걸 눈치 챈다고?",
+   "views": 12267806,
+   "likes": 173511,
+   "comments": 2628,
+   "seconds": 42,
+   "published": "2025-02-26",
+   "url": "https://www.youtube.com/shorts/oHAVuXzt4Co"
+  },
+  {
+   "id": "QZgcTb9F93U",
+   "title": "상대를 잘못 고른 보이스피싱",
+   "views": 12101087,
+   "likes": 76556,
+   "comments": 1168,
+   "seconds": 58,
+   "published": "2025-04-17",
+   "url": "https://www.youtube.com/shorts/QZgcTb9F93U"
+  },
+  {
+   "id": "4dVUzG9FZ24",
+   "title": "카페에 전화했다가 빵터진 이유",
+   "views": 11106161,
+   "likes": 74166,
+   "comments": 2414,
+   "seconds": 34,
+   "published": "2026-03-11",
+   "url": "https://www.youtube.com/shorts/4dVUzG9FZ24"
+  },
+  {
+   "id": "EpkxgmoRUTY",
+   "title": "100만명을 분노하게 만든 구의원의 갑질",
+   "views": 10157168,
+   "likes": 121807,
+   "comments": 19499,
+   "seconds": 42,
+   "published": "2025-03-24",
+   "url": "https://www.youtube.com/shorts/EpkxgmoRUTY"
+  },
+  {
+   "id": "QvPyaB1XV-E",
+   "title": "보이스피싱에게 대통령이 누군지 물어보기",
+   "views": 10137514,
+   "likes": 73532,
+   "comments": 5106,
+   "seconds": 50,
+   "published": "2025-05-20",
+   "url": "https://www.youtube.com/shorts/QvPyaB1XV-E"
+  },
+  {
+   "id": "cIXmaKkRPQI",
+   "title": "이상한 주소에 웃음이 터진 상담원",
+   "views": 9996559,
+   "likes": 61375,
+   "comments": 2561,
+   "seconds": 53,
+   "published": "2025-05-20",
+   "url": "https://www.youtube.com/shorts/cIXmaKkRPQI"
+  },
+  {
+   "id": "NGc0UjEf3wo",
+   "title": "여자랑 술먹자고 했을때 웃긴 친구의 반응",
+   "views": 9805924,
+   "likes": 43127,
+   "comments": 3741,
+   "seconds": 49,
+   "published": "2026-06-25",
+   "url": "https://www.youtube.com/shorts/NGc0UjEf3wo"
+  },
+  {
+   "id": "yWMr-mYl96o",
+   "title": "딸과 손녀의 차이",
+   "views": 9602501,
+   "likes": 66925,
+   "comments": 1057,
+   "seconds": 15,
+   "published": "2026-01-12",
+   "url": "https://www.youtube.com/shorts/yWMr-mYl96o"
+  },
+  {
+   "id": "zZFE94R5ryY",
+   "title": "100만 명을 웃긴 친구의 대답",
+   "views": 9525612,
+   "likes": 59779,
+   "comments": 1772,
+   "seconds": 19,
+   "published": "2026-05-12",
+   "url": "https://www.youtube.com/shorts/zZFE94R5ryY"
+  },
+  {
+   "id": "9dGoek_bkKQ",
+   "title": "1000만 명을 웃게 만든 전설의 남매 통화",
+   "views": 9340026,
+   "likes": 136485,
+   "comments": 9092,
+   "seconds": 56,
+   "published": "2025-03-09",
+   "url": "https://www.youtube.com/shorts/9dGoek_bkKQ"
+  },
+  {
+   "id": "ezsDkxRKSPE",
+   "title": "\"아들이 납치됐다\" , 마지막 역대급 반전",
+   "views": 8842845,
+   "likes": 183823,
+   "comments": 2468,
+   "seconds": 52,
+   "published": "2025-03-04",
+   "url": "https://www.youtube.com/shorts/ezsDkxRKSPE"
+  },
+  {
+   "id": "29D5s95xwnc",
+   "title": "숨 막히는 신고상황",
+   "views": 8731543,
+   "likes": 153935,
+   "comments": 1703,
+   "seconds": 44,
+   "published": "2025-03-22",
+   "url": "https://www.youtube.com/shorts/29D5s95xwnc"
+  },
+  {
+   "id": "6TSJplQLCvQ",
+   "title": "엄마를 바꾸고 싶은 딸",
+   "views": 8593112,
+   "likes": 53503,
+   "comments": 1191,
+   "seconds": 49,
+   "published": "2025-05-18",
+   "url": "https://www.youtube.com/shorts/6TSJplQLCvQ"
+  },
+  {
+   "id": "TpHc5e953-Q",
+   "title": "보이스피싱을 약올리는 신박한 방법",
+   "views": 8577230,
+   "likes": 35303,
+   "comments": 864,
+   "seconds": 48,
+   "published": "2025-07-01",
+   "url": "https://www.youtube.com/shorts/TpHc5e953-Q"
+  },
+  {
+   "id": "ZqoQP1vYp78",
+   "title": "전화할 때 조심해야 하는 이유",
+   "views": 8493342,
+   "likes": 72805,
+   "comments": 2090,
+   "seconds": 55,
+   "published": "2025-04-24",
+   "url": "https://www.youtube.com/shorts/ZqoQP1vYp78"
+  },
+  {
+   "id": "nPMdqHAz-sE",
+   "title": "경상도 친구들에게 수술한다고 했을때 반응",
+   "views": 8421697,
+   "likes": 88955,
+   "comments": 3709,
+   "seconds": 54,
+   "published": "2026-03-17",
+   "url": "https://www.youtube.com/shorts/nPMdqHAz-sE"
+  },
+  {
+   "id": "2u4N4Bp-PsM",
+   "title": "태도에 상처받은 보이스피싱",
+   "views": 8213704,
+   "likes": 33705,
+   "comments": 1178,
+   "seconds": 59,
+   "published": "2025-05-19",
+   "url": "https://www.youtube.com/shorts/2u4N4Bp-PsM"
+  },
+  {
+   "id": "VruYfeKSZhM",
+   "title": "귀여운 딸의 고자질",
+   "views": 8190147,
+   "likes": 171447,
+   "comments": 1720,
+   "seconds": 59,
+   "published": "2025-03-15",
+   "url": "https://www.youtube.com/shorts/VruYfeKSZhM"
+  },
+  {
+   "id": "yuqhTS6nkiA",
+   "title": "딸바보가 되는 이유",
+   "views": 8044395,
+   "likes": 160235,
+   "comments": 3121,
+   "seconds": 58,
+   "published": "2025-03-06",
+   "url": "https://www.youtube.com/shorts/yuqhTS6nkiA"
+  },
+  {
+   "id": "QanjpAXVVR0",
+   "title": "보이스피싱이 사랑에 빠지면 생기는 일",
+   "views": 7889235,
+   "likes": 56165,
+   "comments": 660,
+   "seconds": 59,
+   "published": "2025-04-15",
+   "url": "https://www.youtube.com/shorts/QanjpAXVVR0"
+  },
+  {
+   "id": "nNJcpQGpIXM",
+   "title": "아빠 내 친구 패딩은 몽클레어래",
+   "views": 7816642,
+   "likes": 74367,
+   "comments": 2989,
+   "seconds": 53,
+   "published": "2025-11-14",
+   "url": "https://www.youtube.com/shorts/nNJcpQGpIXM"
+  },
+  {
+   "id": "6UU_8iSqSe8",
+   "title": "악성 민원에 폭발해버린 공무원",
+   "views": 7663441,
+   "likes": 74525,
+   "comments": 4897,
+   "seconds": 61,
+   "published": "2025-03-26",
+   "url": "https://www.youtube.com/shorts/6UU_8iSqSe8"
+  },
+  {
+   "id": "9L0oZkvVSvs",
+   "title": "엄마가 없어졌어요, 112에 걸려온 전화",
+   "views": 7643000,
+   "likes": 159933,
+   "comments": 3000,
+   "seconds": 35,
+   "published": "2025-02-28",
+   "url": "https://www.youtube.com/shorts/9L0oZkvVSvs"
+  }
+ ]
+}
