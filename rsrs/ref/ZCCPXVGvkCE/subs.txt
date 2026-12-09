@@ -1,0 +1,2 @@
+NO captionTracks on the watch page
+playability: LOGIN_REQUIRED
