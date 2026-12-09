@@ -1,4 +1,1 @@
-# build 2026-12-09T02:32Z (max 2 videos per run)
-rs005_math_911 playlist
-rs003_pizza true 2026-12-09 20:30
-rs006_preschool_dad true 2026-12-10 12:30
+# done 2026-12-09T02:41Z: rs005, rs003, rs006 uploaded. Next run: rs001_closet (12-10 20:30), rs007_help_me_car (12-11 12:30)

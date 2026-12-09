@@ -79,3 +79,4 @@ Note the original URL and view count in SOURCE.
 - Results: rsrs/results/<id>.mp4, _thumb.jpg, _meta.json, _upload.json (video_id, status_now.publishAt, playlist); errors in rsrs/results/errors.txt.
 - Record every scheduled slot ("YYYY-MM-DD HH:MM") in rsrs/schedule.json and a row in rsrs/LOG.md (id, US date, lane, story, place/year, sources).
 - Gemini 429 "exceeded your current quota" = out of quota/credits → tell the owner to check https://ai.studio/projects.
+- 2026-12-09: build failures were not billing. (1) ffmpeg fps filter on the stills grew memory with video length until the runner was killed ("shutdown signal") -> two-pass ffmpeg; (2) ffmpeg swallowed the rest of run.txt so only the first line ever ran -> </dev/null; (3) a per-day 429 of one TTS model was treated as billing -> now switches to the next model (2.5-pro-preview-tts) and waits on per-minute 429s.
