@@ -1,4 +1,1 @@
-rs001_closet true 2026-12-10 20:30
-rs007_help_me_car true 2026-12-11 12:30
-rs002_mcnuggets true 2026-12-11 20:30
-rs008_passenger_lands true 2026-12-12 12:30
+# done 2026-12-09T08:43Z: rs001, rs007, rs002, rs008 uploaded. Next run: rs004_boss_9pm (12-12 20:30), rs009 + rs010 (12-13)
