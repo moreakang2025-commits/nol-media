@@ -2,7 +2,7 @@
 usage: publish.py out/<id> <US date YYYY-MM-DD> [ET time HH:MM, default 20:30]
 Uses tools/fps/upload.py (title/description/tags from meta.json, thumb.jpg, transcript.txt captions,
 containsSyntheticMedia=True), then puts the video in the playlist 'Real Story, Real Situation' (created if missing)."""
-import datetime as dt, json, os, sys
+import time, datetime as dt, json, os, sys
 from zoneinfo import ZoneInfo
 import requests
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -36,21 +36,39 @@ def playlist_id(hdr):
                             "status": {"privacyStatus": "public"}})
     r.raise_for_status(); return r.json()["id"]
 
+def add_to_playlist(vid, tries=4):
+    """YouTube sometimes answers 409 ABORTED / 5xx right after an upload: retry."""
+    last = ""
+    for i in range(tries):
+        try:
+            hdr = {"Authorization": f"Bearer {token()}"}; pl = playlist_id(hdr)
+            r = requests.post(f"{API}/playlistItems?part=snippet", headers=hdr, timeout=30,
+                              json={"snippet": {"playlistId": pl, "resourceId": {"kind": "youtube#video", "videoId": vid}}})
+            if r.ok: return pl
+            last = f"failed {r.status_code}: {r.text[:300]}"
+            if r.status_code not in (409, 429) and r.status_code < 500: break
+        except Exception as e:
+            last = f"failed: {e}"
+        time.sleep(15 * (i + 1))
+    return last
+
+def playlist_only(upload_json):
+    """Add an already uploaded video to the playlist (run.txt line '<id> playlist')."""
+    res = json.load(open(upload_json))
+    if res.get("video_id") and not str(res.get("playlist", "")).startswith("PL"):
+        res["playlist"] = add_to_playlist(res["video_id"])
+        json.dump(res, open(upload_json, "w"), indent=1)
+    print("[playlist]", res.get("video_id"), res.get("playlist"))
+
 def main(outdir, date, hhmm="20:30"):
     at = publish_at(date, hhmm)
     FU.main(outdir, at)
     res = json.load(open(os.path.join(outdir, "upload.json")))
     vid = res.get("video_id")
-    if vid:
-        try:
-            hdr = {"Authorization": f"Bearer {token()}"}; pl = playlist_id(hdr)
-            r = requests.post(f"{API}/playlistItems?part=snippet", headers=hdr, timeout=30,
-                              json={"snippet": {"playlistId": pl, "resourceId": {"kind": "youtube#video", "videoId": vid}}})
-            res["playlist"] = pl if r.ok else f"failed {r.status_code}: {r.text[:300]}"
-        except Exception as e:
-            res["playlist"] = f"failed: {e}"
+    if vid: res["playlist"] = add_to_playlist(vid)
     res["us_date"] = date; res["et_time"] = hhmm
     json.dump(res, open(os.path.join(outdir, "upload.json"), "w"), indent=1); print("[publish]", res)
 
 if __name__ == "__main__":
-    main(*sys.argv[1:4])
+    if sys.argv[1] == "--playlist": playlist_only(sys.argv[2])
+    else: main(*sys.argv[1:4])

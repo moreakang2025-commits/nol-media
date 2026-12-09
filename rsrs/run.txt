@@ -1,3 +1,4 @@
-# build 2026-12-09T02:14Z (max 2 per run)
-rs005_math_911 true 2026-12-09 12:30
+# build 2026-12-09T02:32Z (max 2 videos per run)
+rs005_math_911 playlist
 rs003_pizza true 2026-12-09 20:30
+rs006_preschool_dad true 2026-12-10 12:30
