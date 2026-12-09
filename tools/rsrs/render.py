@@ -250,7 +250,7 @@ def frame(title, top, bottom, speaker, line, timer, out, mood="smile", card_kind
     if caption:
         f = fit_font(d, caption, W - 200, 5, (66, 58, 50))
         lines = wrap(d, caption, f, W - 200); hh = len(lines) * (f.size + 14)
-        text_block(d, 100, 1010 - hh / 2, caption, f, WHITE, W - 200, align="center", spacing=14)
+        text_block(d, 100, min(780 - hh / 2, 975 - hh), caption, f, WHITE, W - 200, align="center", spacing=14)   # stay above the waveform (y 1005-1155)
     else:
         pos = {"top": (110, 560), "bottom": (W - 110 - 380, 1180)}
         for slot, (key, name) in (("top", top), ("bottom", bottom)):

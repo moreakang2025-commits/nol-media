@@ -1,0 +1,41 @@
+TITLE: "My Pilot Passed Out... I Have No Idea How To Fly"
+MOOD: tense
+SOURCE: Real case, Cessna 208 from the Bahamas to Palm Beach International, Florida, May 10 2022 — NPR, CBS Miami, NBC, Global News, AOPA; LiveATC audio went viral worldwide (tens of millions of views across clips). Passenger with no flying experience landed after the pilot had a medical emergency; Palm Beach approach controller (a flight instructor) pulled up a picture of that cockpit and talked him down. Names not used here.
+THUMB: "I HAVE NO IDEA HOW TO FLY"
+HOOK: A small plane over the ocean. The pilot suddenly can't respond. The only one left at the controls is a passenger who has never flown.
+FACT: True story: Florida, May 2022. Names withheld; voices are re-enacted.
+TAGS: passenger lands plane, air traffic control, pilot emergency, real atc audio, tense true story, hero passenger, florida, aviation, true story, real story real situation
+YEAR: Florida, 2022
+CAST: PASSENGER | Passenger | man | Charon | near | a passenger in a small plane, no flying experience, trying hard to stay calm, breathing fast
+CAST: TOWER | Air Traffic Control | dispatch_m | Orus | phone | a calm, steady air traffic controller, slow and clear like a teacher
+
+[SFX drone]
+PASSENGER (tense, fast): I've got a serious situation here.
+PASSENGER (shaky): My pilot has gone incoherent. I have no idea how to fly the airplane.
+TOWER (calm): Roger. What's your position?
+PASSENGER (panicking a little): I have no idea. I can see the coast of Florida in front of me.
+TOWER (steady): Okay. Keep the wings level for me. Just hold it steady.
+PASSENGER (strained): Okay... okay. Wings level.
+TOWER: Try to follow the coast. North or south, doesn't matter.
+PASSENGER (breathing hard): I don't know how to... I don't even know where anything is in here.
+TOWER (slow, reassuring): That's alright. I'm gonna talk you through every single thing.
+[SFX silence]
+TOWER (calm): Okay. I've got a picture of your exact cockpit in front of me now.
+PASSENGER (surprised): You do?
+TOWER: I do. See the big lever in the middle? That's your power. Pull it back. Just a little.
+PASSENGER (focused): Pulling it back... a little.
+TOWER: Good. Nose slightly down. Nice and slow. You're gonna start coming down.
+PASSENGER (nervous): The ground's getting closer.
+TOWER (steady): That's the idea. You see the runway? Right in front of you.
+PASSENGER (quiet): ...Yeah. I see it.
+TOWER (slow): Line it up. Don't fight it. Just keep it straight.
+PASSENGER (strained): Straight... straight...
+TOWER (calm, firm): Power all the way back. Hold the nose up. Let it settle.
+[SFX silence]
+PASSENGER (exhaling, shaking): ...We're down. We're on the ground.
+TOWER (warm): Great job. Great job.
+PASSENGER (emotional, laughing in disbelief): ...I just want to go home to my pregnant wife.
+CAPTION: He had never flown a plane in his life.
+CAPTION: The controller was a flight instructor. He used a photo of that exact cockpit to guide him down.
+CAPTION: Later, the two of them met on the tarmac and hugged.
+CAPTION: True story. Florida, 2022.
