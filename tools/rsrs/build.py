@@ -247,11 +247,18 @@ def build(script, out):
         for img, d in segs: f.write(f"file '{os.path.abspath(img)}'\nduration {d:.3f}\n")
         f.write(f"file '{os.path.abspath(segs[-1][0])}'\n")
     mp4 = os.path.join(out, "video.mp4")
+    # 2026-12-09: the old single pass ("[0:v]fps=30" on the concat of stills, then overlay) used memory in proportion to
+    # the video length (1.6 GB per 72 s here, >15 GB on the GitHub runner, which then killed the job with
+    # "runner has received a shutdown signal"). Two passes keep it flat: stills -> 30 fps CFR video, then the waveform.
+    bg = os.path.join(out, "bg.mp4")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-fps_mode", "cfr", "-r", "30",
+                    "-pix_fmt", "yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", bg], check=True)
     fc = ("[1:a]showwaves=s=720x150:mode=cline:colors=white:rate=30:scale=sqrt,format=rgba,colorkey=black:0.05[w];"
-          "[0:v]fps=30,format=yuv420p[b];[b][w]overlay=180:1005:format=auto,format=yuv420p[v]")
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-i", wav,
+          "[0:v][w]overlay=180:1005:format=auto,format=yuv420p[v]")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", bg, "-i", wav,
                     "-filter_complex", fc, "-map", "[v]", "-map", "1:a", "-c:v", "libx264", "-preset", "veryfast",
                     "-crf", "24", "-c:a", "aac", "-b:a", "128k", "-shortest", "-movflags", "+faststart", mp4], check=True)
+    os.remove(bg)
     # upload metadata (tools/fps/upload.py reads title/description/tags), captions transcript, thumbnail
     desc = (meta.get("hook", "") + "\n\n" + meta.get("fact", "") + "\n\nReal Story, Real Situation: real calls and real events, retold. "
             "Subscribe for a new true story every day.\n\n#shorts #truestory #realstory")
