@@ -32,6 +32,7 @@ jobs:
         timeout-minutes: 48
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TTS_MAX_TAKES: "3"   # 2026-12-09: fewer retakes per line to spare the daily TTS quota
           MONGKI_TTS_MODEL: gemini-3.1-flash-tts-preview   # 2026-12-08: gemini-3.8-flash-tts reads the style prompt aloud
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}

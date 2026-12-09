@@ -116,6 +116,20 @@ def _gemini_chunk(chunk, cast, style_intro, path):
     _write(path, a); shutil.copy(path, cached)
     return len(a) / RATE
 
+def _quota_info(text):
+    """quotaId and retryDelay (s) from a Gemini 429 body."""
+    import json as _j
+    qid, delay = "", 60.0
+    try:
+        for d in _j.loads(text).get("error", {}).get("details", []):
+            for v in d.get("violations", []) or []:
+                qid = qid or v.get("quotaId", "") or v.get("quotaMetric", "")
+            if d.get("retryDelay"): delay = float(str(d["retryDelay"]).rstrip("s") or 60)
+    except Exception: pass
+    if not qid and "per day" in text.lower(): qid = "PerDay"
+    return {"id": qid or "unknown", "delay": delay}
+
+MAX_TAKES = int(os.environ.get("TTS_MAX_TAKES", "5"))   # takes per line before keeping the best one
 _bad_models = set()
 def _models(key):
     """Preferred TTS model first, then every other TTS model the key can use."""
@@ -136,14 +150,23 @@ def _call(key, prompt, sc, words, h, wpm_lo=95, wpm_hi=205):
     import requests
     body = {"contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": sc}}
-    last = None
+    last = None; rate_hits = [0]
     for model in _models(key):
-        best = None
-        for attempt in range(5):
+        best = None; takes = errs = 0
+        for attempt in range(MAX_TAKES + 12):
             try:
                 r = requests.post(f"{API}/models/{model}:generateContent?key={key}", json=body, timeout=300)
+                if r.status_code == 429:
+                    # 2026-12-09: a 429 "exceeded your current quota" is usually a per-minute or per-day limit of ONE model,
+                    # not billing. Old code marked Gemini dead on the first 429 and every later line/video failed at once.
+                    q = _quota_info(r.text); print(f"[voice] {h} {model} 429 {q}", flush=True)
+                    if "perday" in q["id"].lower():
+                        last = f"{model} daily quota ({q['id']})"; _bad_models.add(model); break   # try the next TTS model
+                    rate_hits[0] += 1
+                    if rate_hits[0] > 12: return None, f"{model} 429 rate limit persists: {q}"
+                    time.sleep(max(q["delay"], 30) + 5); continue
                 if FB.is_billing_error(r.status_code, r.text):
-                    FB.mark_dead(f"{model} HTTP {r.status_code}: {r.text[:200]}"); return None, f"billing {r.status_code}"
+                    FB.mark_dead(f"{model} HTTP {r.status_code}: {r.text[:600]}"); return None, f"billing {r.status_code}"
                 if r.status_code == 400:
                     last = f"{model} 400: {r.text[:400]}"; print(f"[voice] {h} {last}", flush=True); _bad_models.add(model); break
                 if r.status_code == 429 or r.status_code >= 500:
@@ -153,13 +176,17 @@ def _call(key, prompt, sc, words, h, wpm_lo=95, wpm_hi=205):
                 pcm = MT._trim(MT._decode(base64.b64decode(part["data"]), part.get("mimeType", "")))
                 a = np.frombuffer(pcm, np.int16).astype(np.float32); d = len(a) / RATE
                 wpm = words / max(d, 1) * 60; ok = wpm_lo <= wpm <= wpm_hi   # catches truncated or runaway takes
-                print(f"[voice] {h} {model} take {attempt+1}: {d:.1f}s {wpm:.0f} wpm {'ok' if ok else 'REJECT'}", flush=True)
+                takes += 1
+                print(f"[voice] {h} {model} take {takes}: {d:.1f}s {wpm:.0f} wpm {'ok' if ok else 'REJECT'}", flush=True)
                 if best is None or abs(wpm - 150) < abs(best[1] - 150): best = (a, wpm)
                 if ok: break
-                if wpm < wpm_lo * 0.5 and attempt >= 1:   # far too slow twice: this model is reading the instructions aloud
+                if takes >= MAX_TAKES: break
+                if wpm < wpm_lo * 0.5 and takes >= 2:   # far too slow twice: this model is reading the instructions aloud
                     print(f"[voice] {h} {model} reads the prompt aloud, next model", flush=True); _bad_models.add(model); best = None; break
                 time.sleep(4)
             except Exception as e:
-                last = str(e); print(f"[voice] {h} attempt {attempt+1}: {e}", flush=True); time.sleep(min(60, 10 * (attempt + 1)))
+                errs += 1; last = str(e); print(f"[voice] {h} attempt {attempt+1}: {e}", flush=True)
+                if errs >= 5: break
+                time.sleep(min(60, 10 * errs))
         if best is not None: return best[0], None
     return None, last
