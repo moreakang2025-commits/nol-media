@@ -1,1 +1,4 @@
-# done 2026-12-09T02:41Z: rs005, rs003, rs006 uploaded. Next run: rs001_closet (12-10 20:30), rs007_help_me_car (12-11 12:30)
+rs001_closet true 2026-12-10 20:30
+rs007_help_me_car true 2026-12-11 12:30
+rs002_mcnuggets true 2026-12-11 20:30
+rs008_passenger_lands true 2026-12-12 12:30
