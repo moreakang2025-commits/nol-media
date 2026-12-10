@@ -1,2 +1,12 @@
 # commands: list @handle N | comments VIDEO_ID | caps VIDEO_ID | subs VIDEO_ID
-list @일단스피커폰26tv 40
+comments UZCJ1zvcwOg
+comments DJrER3zN-JY
+comments E5w2wTDOVVQ
+comments -i8gPcCl6YY
+comments bNsb8bFdz2Q
+comments FYohe-ceoNc
+comments cePh_jYhPkI
+comments CTEiEVBQUIo
+comments YKxmCrzG62s
+comments RnFkoKC5F6U
+comments ZPdbbrMfBwY
