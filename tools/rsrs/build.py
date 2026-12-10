@@ -260,8 +260,10 @@ def build(script, out):
                     "-crf", "24", "-c:a", "aac", "-b:a", "128k", "-shortest", "-movflags", "+faststart", mp4], check=True)
     os.remove(bg)
     # upload metadata (tools/fps/upload.py reads title/description/tags), captions transcript, thumbnail
-    desc = (meta.get("hook", "") + "\n\n" + meta.get("fact", "") + "\n\nReal Story, Real Situation: real calls and real events, retold. "
-            "Subscribe for a new true story every day.\n\n#shorts #truestory #realstory")
+    # YEAR is set only for news-confirmed stories (GUIDE labels): never claim "true story" in the description of the others.
+    tail = ("Real Story, Real Situation: real calls and real events, retold. Subscribe for a new true story every day."
+            "\n\n#shorts #truestory #realstory") if meta.get("year") else "Subscribe for a new call every day.\n\n#shorts #phonecall #storytime"
+    desc = meta.get("hook", "") + "\n\n" + meta.get("fact", "") + "\n\n" + tail
     tags = [t.strip() for t in meta.get("tags", "").split(",") if t.strip()]
     lines_txt = "\n".join(it.get("text") or it["v"] for it in items if it["t"] in ("line", "caption"))
     open(os.path.join(out, "transcript.txt"), "w").write(lines_txt + "\n")

@@ -25,7 +25,7 @@ SCAMMER (flustered): Right... right. Okay. And now I just need your card number 
 LINDA (calm): Sure. Before that... do you know who you called?
 SCAMMER (confused): ...Linda Carter?
 LINDA (deadpan): Officer Linda Carter. Fourteen years with the police department.
-SCAMMER (long pause): ...
+[SFX silence]
 SCAMMER (panicking): Oh. Uh... I think... I have the wrong number.
 LINDA (calm): No, you had the right number. You just picked the wrong lady.
 SCAMMER (stammering): Okay... sorry, ma'am. Have a good day.

@@ -1,1 +1,3 @@
-# done 2026-12-09T08:43Z: rs001, rs007, rs002, rs008 uploaded. Next run: rs004_boss_9pm (12-12 20:30), rs009 + rs010 (12-13)
+rs004_boss_9pm true 2026-12-12 20:30
+rs009_taxi_code_call true 2026-12-13 12:30
+rs010_scammer_called_cop true 2026-12-13 20:30
