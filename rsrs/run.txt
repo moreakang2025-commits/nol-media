@@ -1,3 +1,1 @@
-rs004_boss_9pm true 2026-12-12 20:30
-rs009_taxi_code_call true 2026-12-13 12:30
-rs010_scammer_called_cop true 2026-12-13 20:30
+# done 2026-12-10T08:41Z: rs004, rs009, rs010 uploaded; all slots through 12-13 20:30 are scheduled. Next run: write + build 12-14 (12:30, 20:30); last two slots are K-call adaptations, so use another lane at 12-14 12:30
