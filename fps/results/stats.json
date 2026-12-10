@@ -1,10 +1,10 @@
 {
- "collected": "2026-12-09T20:50:57Z",
+ "collected": "2026-12-10T22:34:44Z",
  "channel": {
-  "viewCount": "974",
+  "viewCount": "989",
   "subscriberCount": "8",
   "hiddenSubscriberCount": false,
-  "videoCount": "93"
+  "videoCount": "95"
  },
  "videos": [
   {
@@ -1454,9 +1454,24 @@
    "theme": "tense/moving",
    "publish_at": "2026-12-10T01:30:00Z",
    "title": "She Called 911 To Order A Pizza",
-   "published": "2026-12-09T02:36:23Z",
-   "privacy": "private",
+   "published": "2026-12-10T01:30:28Z",
+   "privacy": "public",
    "seconds": 90,
+   "views": 12,
+   "likes": 0,
+   "comments": 0,
+   "like_rate": 0.0
+  },
+  {
+   "id": "V2ES9e6vHZ0",
+   "ep": "rs004_boss_9pm",
+   "kind": "rsrs",
+   "theme": "funny (K-call adaptation)",
+   "publish_at": "2026-12-13T01:30:00Z",
+   "title": "She Called Her Boss In A Panic... At 9 PM",
+   "published": "2026-12-10T08:33:18Z",
+   "privacy": "private",
+   "seconds": 67,
    "views": 0,
    "likes": 0,
    "comments": 0,
@@ -1472,10 +1487,10 @@
    "published": "2026-12-09T17:30:32Z",
    "privacy": "public",
    "seconds": 124,
-   "views": 0,
+   "views": 5,
    "likes": 0,
    "comments": 0,
-   "like_rate": null
+   "like_rate": 0.0
   },
   {
    "id": "gpaUTcyfB38",
@@ -1484,13 +1499,13 @@
    "theme": "funny (news)",
    "publish_at": "2026-12-10T17:30:00Z",
    "title": "This Kid Called 911... Then Pretended To Be His Own Dad",
-   "published": "2026-12-09T02:39:30Z",
-   "privacy": "private",
+   "published": "2026-12-10T17:30:03Z",
+   "privacy": "public",
    "seconds": 72,
-   "views": 0,
+   "views": 4,
    "likes": 0,
    "comments": 0,
-   "like_rate": null
+   "like_rate": 0.0
   },
   {
    "id": "kcdZRw2H1nU",
@@ -1517,6 +1532,36 @@
    "published": "2026-12-09T08:42:20Z",
    "privacy": "private",
    "seconds": 148,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "like_rate": null
+  },
+  {
+   "id": "8JLzSVE2GOA",
+   "ep": "rs009_taxi_code_call",
+   "kind": "rsrs",
+   "theme": "tense (K-call adaptation)",
+   "publish_at": "2026-12-13T17:30:00Z",
+   "title": "The Cab Driver Called His \"Wife\"... It Was 911",
+   "published": "2026-12-10T08:37:37Z",
+   "privacy": "private",
+   "seconds": 113,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "like_rate": null
+  },
+  {
+   "id": "ohyIMW5YMgE",
+   "ep": "rs010_scammer_called_cop",
+   "kind": "rsrs",
+   "theme": "funny (K-call adaptation)",
+   "publish_at": "2026-12-14T01:30:00Z",
+   "title": "A Scammer Called The Wrong Lady... She's A Cop",
+   "published": "2026-12-10T08:41:24Z",
+   "privacy": "private",
+   "seconds": 92,
    "views": 0,
    "likes": 0,
    "comments": 0,
@@ -1585,7 +1630,7 @@
     },
     {
      "video": "aosI9MbQQdY",
-     "views": 57,
+     "views": 55,
      "estimatedMinutesWatched": 9,
      "averageViewDuration": 17,
      "averageViewPercentage": 40.14,
@@ -1754,6 +1799,17 @@
      "estimatedMinutesWatched": 15,
      "averageViewDuration": 182,
      "averageViewPercentage": 21.24,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "f6_cqBW2AGY",
+     "views": 8,
+     "estimatedMinutesWatched": 1,
+     "averageViewDuration": 14,
+     "averageViewPercentage": 23.6,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -2040,17 +2096,6 @@
      "estimatedMinutesWatched": 0,
      "averageViewDuration": 12,
      "averageViewPercentage": 23.12,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "subscribersGained": 0
-    },
-    {
-     "video": "f6_cqBW2AGY",
-     "views": 2,
-     "estimatedMinutesWatched": 0,
-     "averageViewDuration": 21,
-     "averageViewPercentage": 34.55,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -2460,6 +2505,12 @@
      "views": 9,
      "estimatedMinutesWatched": 3,
      "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-08",
+     "views": 6,
+     "estimatedMinutesWatched": 0,
+     "subscribersGained": 0
     }
    ]
   },
@@ -2477,7 +2528,7 @@
     },
     {
      "insightTrafficSourceType": "YT_SEARCH",
-     "views": 99,
+     "views": 104,
      "estimatedMinutesWatched": 11
     },
     {
@@ -2487,7 +2538,7 @@
     },
     {
      "insightTrafficSourceType": "YT_OTHER_PAGE",
-     "views": 20,
+     "views": 21,
      "estimatedMinutesWatched": 2
     },
     {
@@ -2542,8 +2593,8 @@
     },
     {
      "deviceType": "MOBILE",
-     "views": 1110,
-     "estimatedMinutesWatched": 476
+     "views": 1116,
+     "estimatedMinutesWatched": 477
     },
     {
      "deviceType": "TABLET",
