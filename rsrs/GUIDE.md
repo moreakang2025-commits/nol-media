@@ -94,3 +94,27 @@ Note the original URL and view count in SOURCE.
   ZCCPXVGvkCE rude caller vs call-center agent 27.6M, VGHfVhNcZUg grandpa scratched a car and called the owner 20.7M,
   loRkpOJDbIA quick-thinking cop 15.1M, uOMb1DJdVC0 legendary scam call 14.9M, QZgcTb9F93U scammer picked the wrong person 12.1M,
   ePsk16mSkms son saves his dad 13.8M, oHAVuXzt4Co firefighter catches it 12.3M, 5evcpGAXYYE husband's one line 24.2M.
+
+## 일단 스피커폰 (@일단스피커폰26tv) — idea source (owner added 2026-12-10; read from the Data API 2026-12-10)
+- What it does: 10–60 s call/voice-clip shorts about small everyday moments: ordering food, kids with parents, couples, friends,
+  call-center mix-ups. Small channel: 158 subscribers, 103 shorts. One breakout (389k); every other short is at 25k or less,
+  so for pure reach 통신보안 (top shorts 15–28M) is much stronger proof. Full ranking: rsrs/ref/일단스피커폰26tv_top.json.
+- **Premise only.** No permission reported. Many of its descriptions also credit other creators ("음성 출처: ..."), so the clips are
+  often not this channel's own; permission from it alone would not cover them. Write all dialogue fresh; never use its audio.
+  Log as lane "일단스피커폰 idea" with the views. No "True story" label.
+- Top 10 shorts (views on 2026-12-10). Premises come from titles, descriptions and comments; the videos were not watched:
+  1. 389k UZCJ1zvcwOg — customer calls a raw-fish place to change an order, keeps mangling the word for "fin"; the owner cracks up too
+  2. 25k DJrER3zN-JY — dad sent for strawberry jam; daughter adds a cake, "because mom is sick"
+  3. 21k E5w2wTDOVVQ — boy mishears a song lyric as a person's name (Korean-only pun)
+  4. 20k -i8gPcCl6YY — niece is baffled that her aunt calls grandma "mom"
+  5. 19k bNsb8bFdz2Q — orders ten gimbap rolls, hesitates at the 30-minute wait, owner adds one more line
+  6. 16k FYohe-ceoNc — scared of surgery, tells two friends; they joke about the funeral food
+  7. 14k cePh_jYhPkI — husband says he'll do anything; wife makes an offer
+  8. 13k CTEiEVBQUIo — son asks dad when he last kissed mom; dad: "I'm saving her" (comment: "saving her for life")
+  9. 12k YKxmCrzG62s — Busan friend tries a Seoul accent (Korean-only)
+  10. 12k RnFkoKC5F6U — "a rich heir slaps you and pays 30 million won": husband wants to bring his wife along too
+- Patterns that look useful (small sample, only #1 is a real hit): an embarrassed, polite caller who keeps getting one word wrong while
+  the other side loses it laughing; a title that states the situation and holds back the line ("~하고 들은 사장님의 답" ->
+  "She Ordered Ten Pizzas. Then The Owner Said This"); warm humor where nobody is the villain; one joke, under 40 s.
+- Best candidates to Americanize: #1 (a word an American would really trip over on a food order), #6 (best friends "comforting"
+  someone before surgery), #10 (the slap-for-money math), ZPdbbrMfBwY (grandma mishears the call-center greeting as a fire, 10k).
