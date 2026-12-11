@@ -1,2 +1,1 @@
-rs011_gnocchi true 2026-12-14 12:30
-rs012_ice_cream_911 true 2026-12-14 20:30
+# done 2026-12-11T08:5xZ: rs011, rs012 uploaded; all slots through 12-14 20:30 are scheduled. Next run: write + build 12-15 (12:30, 20:30); 12-14 20:30 was news, so use another lane at 12-15 12:30
