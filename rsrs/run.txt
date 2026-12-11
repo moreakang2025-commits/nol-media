@@ -1,1 +1,2 @@
-# done 2026-12-10T08:41Z: rs004, rs009, rs010 uploaded; all slots through 12-13 20:30 are scheduled. Next run: write + build 12-14 (12:30, 20:30); last two slots are K-call adaptations, so use another lane at 12-14 12:30
+rs011_gnocchi true 2026-12-14 12:30
+rs012_ice_cream_911 true 2026-12-14 20:30

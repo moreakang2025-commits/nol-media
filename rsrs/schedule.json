@@ -9,5 +9,7 @@
  "2026-12-12 12:30": "rs008_passenger_lands",
  "2026-12-12 20:30": "rs004_boss_9pm",
  "2026-12-13 12:30": "rs009_taxi_code_call",
- "2026-12-13 20:30": "rs010_scammer_called_cop"
+ "2026-12-13 20:30": "rs010_scammer_called_cop",
+ "2026-12-14 12:30": "rs011_gnocchi",
+ "2026-12-14 20:30": "rs012_ice_cream_911"
 }
