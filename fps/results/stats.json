@@ -1,10 +1,10 @@
 {
- "collected": "2026-12-10T22:34:44Z",
+ "collected": "2026-12-11T23:23:48Z",
  "channel": {
-  "viewCount": "989",
+  "viewCount": "1003",
   "subscriberCount": "8",
   "hiddenSubscriberCount": false,
-  "videoCount": "95"
+  "videoCount": "97"
  },
  "videos": [
   {
@@ -1424,13 +1424,13 @@
    "theme": "scary",
    "publish_at": "2026-12-11T01:30:00Z",
    "title": "Someone Was Living In My House For A Year",
-   "published": "2026-12-09T08:29:23Z",
-   "privacy": "private",
+   "published": "2026-12-11T01:30:27Z",
+   "privacy": "public",
    "seconds": 151,
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0,
-   "like_rate": null
+   "like_rate": 0.0
   },
   {
    "id": "FabgDbwdcgI",
@@ -1457,7 +1457,7 @@
    "published": "2026-12-10T01:30:28Z",
    "privacy": "public",
    "seconds": 90,
-   "views": 12,
+   "views": 15,
    "likes": 0,
    "comments": 0,
    "like_rate": 0.0
@@ -1487,7 +1487,7 @@
    "published": "2026-12-09T17:30:32Z",
    "privacy": "public",
    "seconds": 124,
-   "views": 5,
+   "views": 6,
    "likes": 0,
    "comments": 0,
    "like_rate": 0.0
@@ -1502,7 +1502,7 @@
    "published": "2026-12-10T17:30:03Z",
    "privacy": "public",
    "seconds": 72,
-   "views": 4,
+   "views": 13,
    "likes": 0,
    "comments": 0,
    "like_rate": 0.0
@@ -1514,8 +1514,8 @@
    "theme": "tense/moving (news)",
    "publish_at": "2026-12-11T17:30:00Z",
    "title": "He Saw A Girl Mouth \"Help Me\" From The Car Ahead",
-   "published": "2026-12-09T08:33:30Z",
-   "privacy": "private",
+   "published": "2026-12-11T17:30:31Z",
+   "privacy": "public",
    "seconds": 125,
    "views": 0,
    "likes": 0,
@@ -1562,6 +1562,36 @@
    "published": "2026-12-10T08:41:24Z",
    "privacy": "private",
    "seconds": 92,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "like_rate": null
+  },
+  {
+   "id": "4CgWjXr2RDc",
+   "ep": "rs011_gnocchi",
+   "kind": "rsrs",
+   "theme": "\uc77c\ub2e8\uc2a4\ud53c\ucee4\ud3f0 idea (funny)",
+   "publish_at": "2026-12-14T17:30:00Z",
+   "title": "She Called To Change Her Order... But Couldn't Say It",
+   "published": "2026-12-11T08:33:21Z",
+   "privacy": "private",
+   "seconds": 115,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "like_rate": null
+  },
+  {
+   "id": "0Q-C4pmxq0g",
+   "ep": "rs012_ice_cream_911",
+   "kind": "rsrs",
+   "theme": "funny (news)",
+   "publish_at": "2026-12-15T01:30:00Z",
+   "title": "4-Year-Old Calls 911: \"Come And Get My Mommy\"",
+   "published": "2026-12-11T08:40:41Z",
+   "privacy": "private",
+   "seconds": 106,
    "views": 0,
    "likes": 0,
    "comments": 0,
@@ -1761,6 +1791,17 @@
      "subscribersGained": 1
     },
     {
+     "video": "OHRUO510BUU",
+     "views": 10,
+     "estimatedMinutesWatched": 4,
+     "averageViewDuration": 52,
+     "averageViewPercentage": 57.98,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
      "video": "R7R6CTVdKN8",
      "views": 10,
      "estimatedMinutesWatched": 51,
@@ -1942,6 +1983,17 @@
      "estimatedMinutesWatched": 1,
      "averageViewDuration": 19,
      "averageViewPercentage": 43.22,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "4DJCG3h71EQ",
+     "views": 4,
+     "estimatedMinutesWatched": 2,
+     "averageViewDuration": 49,
+     "averageViewPercentage": 39.8,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -2511,6 +2563,12 @@
      "views": 6,
      "estimatedMinutesWatched": 0,
      "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-09",
+     "views": 14,
+     "estimatedMinutesWatched": 6,
+     "subscribersGained": 0
     }
    ]
   },
@@ -2528,7 +2586,7 @@
     },
     {
      "insightTrafficSourceType": "YT_SEARCH",
-     "views": 104,
+     "views": 105,
      "estimatedMinutesWatched": 11
     },
     {
@@ -2548,8 +2606,8 @@
     },
     {
      "insightTrafficSourceType": "SHORTS",
-     "views": 1225,
-     "estimatedMinutesWatched": 196
+     "views": 1238,
+     "estimatedMinutesWatched": 203
     }
    ]
   },
@@ -2583,23 +2641,23 @@
    "rows": [
     {
      "deviceType": "DESKTOP",
-     "views": 132,
-     "estimatedMinutesWatched": 186
+     "views": 134,
+     "estimatedMinutesWatched": 187
     },
     {
      "deviceType": "TV",
-     "views": 68,
+     "views": 71,
      "estimatedMinutesWatched": 195
     },
     {
      "deviceType": "MOBILE",
-     "views": 1116,
-     "estimatedMinutesWatched": 477
+     "views": 1122,
+     "estimatedMinutesWatched": 481
     },
     {
      "deviceType": "TABLET",
-     "views": 191,
-     "estimatedMinutesWatched": 162
+     "views": 194,
+     "estimatedMinutesWatched": 164
     }
    ]
   },
