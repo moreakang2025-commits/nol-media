@@ -1,10 +1,10 @@
 {
- "collected": "2026-12-11T23:23:48Z",
+ "collected": "2026-12-12T22:04:57Z",
  "channel": {
-  "viewCount": "1003",
+  "viewCount": "1033",
   "subscriberCount": "8",
   "hiddenSubscriberCount": false,
-  "videoCount": "97"
+  "videoCount": "99"
  },
  "videos": [
   {
@@ -752,7 +752,7 @@
    "published": "2026-11-19T15:00:08Z",
    "privacy": "public",
    "seconds": 901,
-   "views": 3,
+   "views": 4,
    "likes": 0,
    "comments": 0,
    "like_rate": 0.0
@@ -1187,7 +1187,7 @@
    "published": "2026-12-06T01:30:22Z",
    "privacy": "public",
    "seconds": 44,
-   "views": 55,
+   "views": 56,
    "likes": 0,
    "comments": 0,
    "like_rate": 0.0
@@ -1397,7 +1397,7 @@
    "published": "2026-12-07T23:30:10Z",
    "privacy": "public",
    "seconds": 65,
-   "views": 5,
+   "views": 6,
    "likes": 0,
    "comments": 0,
    "like_rate": 0.0
@@ -1412,10 +1412,10 @@
    "published": "2026-12-08T23:30:38Z",
    "privacy": "public",
    "seconds": 67,
-   "views": 0,
+   "views": 3,
    "likes": 0,
    "comments": 0,
-   "like_rate": null
+   "like_rate": 0.0
   },
   {
    "id": "yLiTp3HN_1Y",
@@ -1427,7 +1427,7 @@
    "published": "2026-12-11T01:30:27Z",
    "privacy": "public",
    "seconds": 151,
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "comments": 0,
    "like_rate": 0.0
@@ -1439,13 +1439,13 @@
    "theme": "funny",
    "publish_at": "2026-12-12T01:30:00Z",
    "title": "She Called 911 Three Times Over McNuggets",
-   "published": "2026-12-09T08:37:48Z",
-   "privacy": "private",
+   "published": "2026-12-12T01:30:37Z",
+   "privacy": "public",
    "seconds": 132,
-   "views": 0,
+   "views": 13,
    "likes": 0,
    "comments": 0,
-   "like_rate": null
+   "like_rate": 0.0
   },
   {
    "id": "OHRUO510BUU",
@@ -1502,7 +1502,7 @@
    "published": "2026-12-10T17:30:03Z",
    "privacy": "public",
    "seconds": 72,
-   "views": 13,
+   "views": 20,
    "likes": 0,
    "comments": 0,
    "like_rate": 0.0
@@ -1517,10 +1517,10 @@
    "published": "2026-12-11T17:30:31Z",
    "privacy": "public",
    "seconds": 125,
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0,
-   "like_rate": null
+   "like_rate": 0.0
   },
   {
    "id": "5VlTJS-VQNI",
@@ -1529,8 +1529,8 @@
    "theme": "tense/moving (news)",
    "publish_at": "2026-12-12T17:30:00Z",
    "title": "\"My Pilot Passed Out... I Have No Idea How To Fly\"",
-   "published": "2026-12-09T08:42:20Z",
-   "privacy": "private",
+   "published": "2026-12-12T17:30:09Z",
+   "privacy": "public",
    "seconds": 148,
    "views": 0,
    "likes": 0,
@@ -1592,6 +1592,36 @@
    "published": "2026-12-11T08:40:41Z",
    "privacy": "private",
    "seconds": 106,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "like_rate": null
+  },
+  {
+   "id": "F4mcyTN3KXs",
+   "ep": "rs013_call_center_roast",
+   "kind": "rsrs",
+   "theme": "funny (K-call adaptation)",
+   "publish_at": "2026-12-15T17:30:00Z",
+   "title": "He Screamed At The Call Center Lady... So She Screamed Back",
+   "published": "2026-12-12T08:35:15Z",
+   "privacy": "private",
+   "seconds": 141,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "like_rate": null
+  },
+  {
+   "id": "0cpMr-mtnEk",
+   "ep": "rs014_pizza_regular",
+   "kind": "rsrs",
+   "theme": "tense/moving (news)",
+   "publish_at": "2026-12-16T01:30:00Z",
+   "title": "He Ordered Pizza Every Day For Years. Then He Stopped.",
+   "published": "2026-12-12T08:39:45Z",
+   "privacy": "private",
+   "seconds": 144,
    "views": 0,
    "likes": 0,
    "comments": 0,
@@ -1769,6 +1799,17 @@
      "subscribersGained": 0
     },
     {
+     "video": "OHRUO510BUU",
+     "views": 13,
+     "estimatedMinutesWatched": 6,
+     "averageViewDuration": 58,
+     "averageViewPercentage": 65.37,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
      "video": "bou_7uOxTG4",
      "views": 12,
      "estimatedMinutesWatched": 4,
@@ -1791,17 +1832,6 @@
      "subscribersGained": 1
     },
     {
-     "video": "OHRUO510BUU",
-     "views": 10,
-     "estimatedMinutesWatched": 4,
-     "averageViewDuration": 52,
-     "averageViewPercentage": 57.98,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "subscribersGained": 0
-    },
-    {
      "video": "R7R6CTVdKN8",
      "views": 10,
      "estimatedMinutesWatched": 51,
@@ -1818,6 +1848,17 @@
      "estimatedMinutesWatched": 3,
      "averageViewDuration": 36,
      "averageViewPercentage": 54.35,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "gpaUTcyfB38",
+     "views": 9,
+     "estimatedMinutesWatched": 1,
+     "averageViewDuration": 11,
+     "averageViewPercentage": 15.310000000000002,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -1912,6 +1953,17 @@
      "subscribersGained": 0
     },
     {
+     "video": "4DJCG3h71EQ",
+     "views": 6,
+     "estimatedMinutesWatched": 2,
+     "averageViewDuration": 42,
+     "averageViewPercentage": 33.88,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
      "video": "UZ_7AIMTmhE",
      "views": 6,
      "estimatedMinutesWatched": 3,
@@ -1983,17 +2035,6 @@
      "estimatedMinutesWatched": 1,
      "averageViewDuration": 19,
      "averageViewPercentage": 43.22,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "subscribersGained": 0
-    },
-    {
-     "video": "4DJCG3h71EQ",
-     "views": 4,
-     "estimatedMinutesWatched": 2,
-     "averageViewDuration": 49,
-     "averageViewPercentage": 39.8,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -2569,6 +2610,12 @@
      "views": 14,
      "estimatedMinutesWatched": 6,
      "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-10",
+     "views": 14,
+     "estimatedMinutesWatched": 3,
+     "subscribersGained": 0
     }
    ]
   },
@@ -2586,8 +2633,8 @@
     },
     {
      "insightTrafficSourceType": "YT_SEARCH",
-     "views": 105,
-     "estimatedMinutesWatched": 11
+     "views": 111,
+     "estimatedMinutesWatched": 12
     },
     {
      "insightTrafficSourceType": "RELATED_VIDEO",
@@ -2606,8 +2653,8 @@
     },
     {
      "insightTrafficSourceType": "SHORTS",
-     "views": 1238,
-     "estimatedMinutesWatched": 203
+     "views": 1246,
+     "estimatedMinutesWatched": 206
     }
    ]
   },
@@ -2641,7 +2688,7 @@
    "rows": [
     {
      "deviceType": "DESKTOP",
-     "views": 134,
+     "views": 136,
      "estimatedMinutesWatched": 187
     },
     {
@@ -2651,12 +2698,12 @@
     },
     {
      "deviceType": "MOBILE",
-     "views": 1122,
-     "estimatedMinutesWatched": 481
+     "views": 1133,
+     "estimatedMinutesWatched": 484
     },
     {
      "deviceType": "TABLET",
-     "views": 194,
+     "views": 195,
      "estimatedMinutesWatched": 164
     }
    ]
