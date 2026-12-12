@@ -1,2 +1,1 @@
-rs013_call_center_roast true 2026-12-15 12:30
-rs014_pizza_regular true 2026-12-15 20:30
+# done 2026-12-12T08:4xZ: rs013, rs014 uploaded; all slots through 12-15 20:30 scheduled. Next run: write + build 12-16 (12:30, 20:30); 12-15 20:30 was news, so use another lane at 12-16 12:30
