@@ -1,10 +1,10 @@
 {
- "collected": "2026-12-12T22:04:57Z",
+ "collected": "2026-12-13T21:28:07Z",
  "channel": {
-  "viewCount": "1033",
+  "viewCount": "1053",
   "subscriberCount": "8",
   "hiddenSubscriberCount": false,
-  "videoCount": "99"
+  "videoCount": "101"
  },
  "videos": [
   {
@@ -137,7 +137,7 @@
    "published": "2026-11-12T01:30:22Z",
    "privacy": "public",
    "seconds": 54,
-   "views": 13,
+   "views": 14,
    "likes": 0,
    "comments": 0,
    "like_rate": 0.0
@@ -347,10 +347,10 @@
    "published": "2026-11-14T23:30:23Z",
    "privacy": "public",
    "seconds": 53,
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0,
-   "like_rate": null
+   "like_rate": 0.0
   },
   {
    "id": "OzMvBN7aUy8",
@@ -1292,7 +1292,7 @@
    "published": "2026-11-30T23:30:38Z",
    "privacy": "public",
    "seconds": 68,
-   "views": 10,
+   "views": 11,
    "likes": 0,
    "comments": 0,
    "like_rate": 0.0
@@ -1367,7 +1367,7 @@
    "published": "2026-12-05T23:30:35Z",
    "privacy": "public",
    "seconds": 68,
-   "views": 4,
+   "views": 5,
    "likes": 0,
    "comments": 0,
    "like_rate": 0.0
@@ -1442,7 +1442,7 @@
    "published": "2026-12-12T01:30:37Z",
    "privacy": "public",
    "seconds": 132,
-   "views": 13,
+   "views": 14,
    "likes": 0,
    "comments": 0,
    "like_rate": 0.0
@@ -1469,13 +1469,13 @@
    "theme": "funny (K-call adaptation)",
    "publish_at": "2026-12-13T01:30:00Z",
    "title": "She Called Her Boss In A Panic... At 9 PM",
-   "published": "2026-12-10T08:33:18Z",
-   "privacy": "private",
+   "published": "2026-12-13T01:30:26Z",
+   "privacy": "public",
    "seconds": 67,
-   "views": 0,
+   "views": 10,
    "likes": 0,
    "comments": 0,
-   "like_rate": null
+   "like_rate": 0.0
   },
   {
    "id": "4DJCG3h71EQ",
@@ -1517,7 +1517,7 @@
    "published": "2026-12-11T17:30:31Z",
    "privacy": "public",
    "seconds": 125,
-   "views": 1,
+   "views": 4,
    "likes": 0,
    "comments": 0,
    "like_rate": 0.0
@@ -1532,10 +1532,10 @@
    "published": "2026-12-12T17:30:09Z",
    "privacy": "public",
    "seconds": 148,
-   "views": 0,
+   "views": 2,
    "likes": 0,
    "comments": 0,
-   "like_rate": null
+   "like_rate": 0.0
   },
   {
    "id": "8JLzSVE2GOA",
@@ -1544,8 +1544,8 @@
    "theme": "tense (K-call adaptation)",
    "publish_at": "2026-12-13T17:30:00Z",
    "title": "The Cab Driver Called His \"Wife\"... It Was 911",
-   "published": "2026-12-10T08:37:37Z",
-   "privacy": "private",
+   "published": "2026-12-13T17:30:02Z",
+   "privacy": "public",
    "seconds": 113,
    "views": 0,
    "likes": 0,
@@ -1626,6 +1626,36 @@
    "likes": 0,
    "comments": 0,
    "like_rate": null
+  },
+  {
+   "id": "G0nvYL69B9c",
+   "ep": "rs015_tell_the_baby",
+   "kind": "rsrs",
+   "theme": "funny (K-call adaptation, premise only)",
+   "publish_at": "2026-12-16T17:30:00Z",
+   "title": "My Pregnant Wife Had A Craving... I Said One Thing",
+   "published": "2026-12-13T08:39:38Z",
+   "privacy": "private",
+   "seconds": 107,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "like_rate": null
+  },
+  {
+   "id": "MlksNk8-EG4",
+   "ep": "rs016_grandma_paper_towels",
+   "kind": "rsrs",
+   "theme": "funny (news)",
+   "publish_at": "2026-12-17T01:30:00Z",
+   "title": "Scammer Called Grandma For $8,000... She Used To Be A 911 Dispatcher",
+   "published": "2026-12-13T08:43:06Z",
+   "privacy": "private",
+   "seconds": 108,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "like_rate": null
   }
  ],
  "analytics": {
@@ -1690,7 +1720,7 @@
     },
     {
      "video": "aosI9MbQQdY",
-     "views": 55,
+     "views": 56,
      "estimatedMinutesWatched": 9,
      "averageViewDuration": 17,
      "averageViewPercentage": 40.14,
@@ -1755,6 +1785,17 @@
      "subscribersGained": 0
     },
     {
+     "video": "gpaUTcyfB38",
+     "views": 20,
+     "estimatedMinutesWatched": 4,
+     "averageViewDuration": 21,
+     "averageViewPercentage": 29.7,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
      "video": "AOtjuB-GV3k",
      "views": 17,
      "estimatedMinutesWatched": 3,
@@ -1777,6 +1818,17 @@
      "subscribersGained": 0
     },
     {
+     "video": "OHRUO510BUU",
+     "views": 15,
+     "estimatedMinutesWatched": 8,
+     "averageViewDuration": 61,
+     "averageViewPercentage": 67.95,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
      "video": "-53BsQ49wso",
      "views": 13,
      "estimatedMinutesWatched": 3,
@@ -1793,17 +1845,6 @@
      "estimatedMinutesWatched": 3,
      "averageViewDuration": 30,
      "averageViewPercentage": 66.75,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "subscribersGained": 0
-    },
-    {
-     "video": "OHRUO510BUU",
-     "views": 13,
-     "estimatedMinutesWatched": 6,
-     "averageViewDuration": 58,
-     "averageViewPercentage": 65.37,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -1854,11 +1895,11 @@
      "subscribersGained": 0
     },
     {
-     "video": "gpaUTcyfB38",
+     "video": "FabgDbwdcgI",
      "views": 9,
-     "estimatedMinutesWatched": 1,
-     "averageViewDuration": 11,
-     "averageViewPercentage": 15.310000000000002,
+     "estimatedMinutesWatched": 3,
+     "averageViewDuration": 34,
+     "averageViewPercentage": 26.369999999999997,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -2052,6 +2093,17 @@
      "subscribersGained": 0
     },
     {
+     "video": "FcHQYRh1zYU",
+     "views": 4,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 10,
+     "averageViewPercentage": 1.14,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
      "video": "PagU-opshZI",
      "views": 4,
      "estimatedMinutesWatched": 3,
@@ -2107,17 +2159,6 @@
      "subscribersGained": 0
     },
     {
-     "video": "FcHQYRh1zYU",
-     "views": 3,
-     "estimatedMinutesWatched": 0,
-     "averageViewDuration": 10,
-     "averageViewPercentage": 1.14,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "subscribersGained": 0
-    },
-    {
      "video": "LQTPn2MQ1iY",
      "views": 3,
      "estimatedMinutesWatched": 0,
@@ -2134,6 +2175,17 @@
      "estimatedMinutesWatched": 0,
      "averageViewDuration": 21,
      "averageViewPercentage": 32.6,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "uo7DMfKfDIE",
+     "views": 3,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 0,
+     "averageViewPercentage": 0,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -2233,6 +2285,17 @@
      "estimatedMinutesWatched": 0,
      "averageViewDuration": 0,
      "averageViewPercentage": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "yLiTp3HN_1Y",
+     "views": 2,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 4,
+     "averageViewPercentage": 3.05,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -2616,6 +2679,12 @@
      "views": 14,
      "estimatedMinutesWatched": 3,
      "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-11",
+     "views": 29,
+     "estimatedMinutesWatched": 9,
+     "subscribersGained": 0
     }
    ]
   },
@@ -2633,8 +2702,8 @@
     },
     {
      "insightTrafficSourceType": "YT_SEARCH",
-     "views": 111,
-     "estimatedMinutesWatched": 12
+     "views": 125,
+     "estimatedMinutesWatched": 15
     },
     {
      "insightTrafficSourceType": "RELATED_VIDEO",
@@ -2653,8 +2722,8 @@
     },
     {
      "insightTrafficSourceType": "SHORTS",
-     "views": 1246,
-     "estimatedMinutesWatched": 206
+     "views": 1261,
+     "estimatedMinutesWatched": 212
     }
    ]
   },
@@ -2688,23 +2757,23 @@
    "rows": [
     {
      "deviceType": "DESKTOP",
-     "views": 136,
-     "estimatedMinutesWatched": 187
+     "views": 139,
+     "estimatedMinutesWatched": 189
     },
     {
      "deviceType": "TV",
-     "views": 71,
-     "estimatedMinutesWatched": 195
+     "views": 73,
+     "estimatedMinutesWatched": 198
     },
     {
      "deviceType": "MOBILE",
-     "views": 1133,
-     "estimatedMinutesWatched": 484
+     "views": 1154,
+     "estimatedMinutesWatched": 488
     },
     {
      "deviceType": "TABLET",
-     "views": 195,
-     "estimatedMinutesWatched": 164
+     "views": 198,
+     "estimatedMinutesWatched": 165
     }
    ]
   },
