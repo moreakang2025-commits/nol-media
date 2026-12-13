@@ -90,7 +90,7 @@ Note the original URL and view count in SOURCE.
   built-in browser when a session is linked to the owner's computer).
 - Without the captions, write from the premise + the lines quoted in the top comments (same beats, same twist, same punchline
   idea), Americanized. Note the views and the most-liked comment in SOURCE. No "True story" label.
-- Used: PUtOMpkXF0c (rs004), MKS-_3Mwiss (rs009), bWATlUOQoqc (rs010), ZCCPXVGvkCE (rs013). Next candidates (comments already in rsrs/ref/):
+- Used: PUtOMpkXF0c (rs004), MKS-_3Mwiss (rs009), bWATlUOQoqc (rs010), ZCCPXVGvkCE (rs013), 5evcpGAXYYE (rs015). Next candidates (comments already in rsrs/ref/):
   VGHfVhNcZUg grandpa scratched a car and called the owner 20.7M,
   loRkpOJDbIA quick-thinking cop 15.1M, uOMb1DJdVC0 legendary scam call 14.9M, QZgcTb9F93U scammer picked the wrong person 12.1M,
   ePsk16mSkms son saves his dad 13.8M, oHAVuXzt4Co firefighter catches it 12.3M, 5evcpGAXYYE husband's one line 24.2M.
