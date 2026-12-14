@@ -1,2 +1,1 @@
-rs017_dad_receipt true 2026-12-17 12:30
-rs018_emergency_doughnuts true 2026-12-17 20:30
+# done 2026-12-14T08:5xZ: rs017, rs018 uploaded; all slots through 12-17 20:30 scheduled. Next run: write + build 12-18 (12:30, 20:30); 12-17 20:30 was funny news, so use another lane at 12-18 12:30
