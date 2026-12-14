@@ -7,7 +7,7 @@ from collections import defaultdict
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
 
-ROLE = {"long": "long-form", "s1": "s1 insult", "s2": "s2 plan", "s3": "s3 hidden card", "s4": "s4 payoff", "solo": "standalone Short"}
+ROLE = {"long": "long-form", "s1": "s1 insult", "s2": "s2 plan", "s3": "s3 hidden card", "s4": "s4 payoff", "solo": "standalone Short", "rsrs": "Real Story call Short"}
 ET = ZoneInfo("America/New_York")
 
 
@@ -54,7 +54,7 @@ def main():
           "Analytics API (watch time, retention, audience, traffic): " + ("ON" if cur["analytics"].get("scope_ok") else "OFF — owner must re-authorize with yt-analytics.readonly")]
     if len(rows) < 30: md.append(f"**Small sample ({len(rows)} videos): treat every pattern as a hint, not a rule.**")
     md += table(lambda r: "Shorts" if shorts(r) else "long-form", "Long-form vs Shorts")
-    md += table(lambda r: ROLE[r["kind"]], "Short role (which part of the story)", shorts)
+    md += table(lambda r: ROLE.get(r["kind"], r["kind"]), "Short role (which part of the story)", shorts)
     md += table(lambda r: r["slot"], "Shorts publish time (ET)", shorts)
     md += table(lambda r: r["theme"], "Theme lane (long-form)", lambda r: not shorts(r))
     md += table(lambda r: r["theme"], "Theme lane (Shorts)", shorts)

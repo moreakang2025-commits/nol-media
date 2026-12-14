@@ -108,6 +108,33 @@ def pauses(a, min_ms=90):
         else: i += 1
     return out
 
+def squeeze(a, keep=0.40):
+    """Retro 2026-12-14: lines ran ~60 wpm (rs004: 58 words in 66 s); first-week Shorts lost viewers early.
+    Shorten every silence inside a line to at most `keep` seconds (a dramatic pause still reads as a pause)."""
+    out, last = [], 0
+    for s0, e0 in pauses(a, min_ms=int(keep * 1000) + 60):
+        if e0 - s0 <= keep: continue
+        a0 = int((s0 + keep / 2) * RATE); a1 = int((e0 - keep / 2) * RATE)
+        out.append(a[last:a0]); last = a1
+    out.append(a[last:])
+    return np.concatenate(out)
+
+GAP = 0.18      # silence after each line (was 0.32 until the 2026-12-14 retro)
+
+def lint(meta, items):
+    """Offline checks from rsrs/RETRO.md current rules; printed and stored in meta.json, never blocking."""
+    w = []; lines = [it for it in items if it["t"] == "line"]
+    head = lines[:3]
+    if any(re.search(r"to (him|her)self|mutter|thinking", l["dir"]) for l in head[:2]):
+        w.append("opening: self-talk before the call; start ON the call (first 2 s must be the call itself)")
+    lead = 0
+    for it in items:
+        if it["t"] == "line": break
+        lead += 1
+    if lead > 1: w.append(f"opening: {lead} sound effects before the first spoken line (max 1)")
+    if len(meta.get("title", "")) > 60: w.append(f"title {len(meta['title'])} chars (max 60)")
+    return w
+
 def split(a, texts):
     if len(texts) == 1: return [a]
     total = len(a) / RATE; w0, w1 = len(texts[0].split()), len(texts[1].split())
@@ -214,6 +241,7 @@ def build(script, out):
     bottom = keys[1]
     card = badge = None; drone_on = None
     audio, segs, pos = [], [], 0.0
+    warn = lint(meta, items)
     engine = voices(items, cast, meta)
     nlines = sum(1 for it in items if it["t"] == "line")
     done = 0
@@ -227,9 +255,9 @@ def build(script, out):
         elif it["t"] == "line":
             c = cast[it["who"]]; raw = it["audio"]
             if it["who"] != top: bottom = it["who"]
-            a = np.concatenate([mic(raw, c["mic"]), sil(0.32)]); spk = (it["who"],); line = it["text"]; done += 1
+            a = np.concatenate([mic(squeeze(raw), c["mic"]), sil(GAP)]); spk = (it["who"],); line = it["text"]; done += 1
         else:   # caption
-            a = sil(2.2 + 0.22 * len(it["v"].split())); spk = None; line = None
+            a = sil(1.6 + 0.2 * len(it["v"].split())); spk = None; line = None
         dur = len(a) / RATE
         img = os.path.join(fr, f"{len(segs):03d}.png")
         if it["t"] == "caption":
@@ -270,6 +298,11 @@ def build(script, out):
     R.thumb(meta.get("thumb", meta["title"]), slot(keys[0])[1], slot(keys[1])[1], meta.get("year", ""), os.path.join(out, "thumb.jpg"), mood)
     info = dict(title=meta["title"], description=desc, tags=tags, mood=meta.get("mood"), source=meta.get("source"), seconds=round(pos, 1),
                 lines=nlines, engine=sorted(engine))
+    words = sum(len(it["text"].split()) for it in items if it["t"] == "line")
+    info["wpm"] = round(words / max(pos, 1) * 60)
+    if pos > 90: warn.append(f"length {pos:.0f} s > 90 s target (rsrs/RETRO.md); cut lines")
+    info["lint"] = warn
+    for x in warn: print("[lint] " + x, flush=True)
     json.dump(info, open(os.path.join(out, "meta.json"), "w"), indent=1)
     print(json.dumps(info), flush=True)
     return info
