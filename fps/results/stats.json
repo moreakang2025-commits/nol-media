@@ -1,10 +1,10 @@
 {
- "collected": "2026-12-13T21:28:07Z",
+ "collected": "2026-12-14T07:43:17Z",
  "channel": {
-  "viewCount": "1053",
+  "viewCount": "1058",
   "subscriberCount": "8",
   "hiddenSubscriberCount": false,
-  "videoCount": "101"
+  "videoCount": "102"
  },
  "videos": [
   {
@@ -1532,7 +1532,7 @@
    "published": "2026-12-12T17:30:09Z",
    "privacy": "public",
    "seconds": 148,
-   "views": 2,
+   "views": 3,
    "likes": 0,
    "comments": 0,
    "like_rate": 0.0
@@ -1559,13 +1559,13 @@
    "theme": "funny (K-call adaptation)",
    "publish_at": "2026-12-14T01:30:00Z",
    "title": "A Scammer Called The Wrong Lady... She's A Cop",
-   "published": "2026-12-10T08:41:24Z",
-   "privacy": "private",
+   "published": "2026-12-14T01:30:30Z",
+   "privacy": "public",
    "seconds": 92,
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0,
-   "like_rate": null
+   "like_rate": 0.0
   },
   {
    "id": "4CgWjXr2RDc",
