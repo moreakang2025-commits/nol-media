@@ -1,10 +1,10 @@
 {
- "collected": "2026-12-14T07:43:17Z",
+ "collected": "2026-12-15T01:32:14Z",
  "channel": {
-  "viewCount": "1058",
+  "viewCount": "1060",
   "subscriberCount": "8",
   "hiddenSubscriberCount": false,
-  "videoCount": "102"
+  "videoCount": "104"
  },
  "videos": [
   {
@@ -1307,7 +1307,7 @@
    "published": "2026-12-01T23:30:14Z",
    "privacy": "public",
    "seconds": 63,
-   "views": 4,
+   "views": 5,
    "likes": 0,
    "comments": 0,
    "like_rate": 0.0
@@ -1562,7 +1562,7 @@
    "published": "2026-12-14T01:30:30Z",
    "privacy": "public",
    "seconds": 92,
-   "views": 1,
+   "views": 7,
    "likes": 0,
    "comments": 0,
    "like_rate": 0.0
@@ -1574,13 +1574,13 @@
    "theme": "\uc77c\ub2e8\uc2a4\ud53c\ucee4\ud3f0 idea (funny)",
    "publish_at": "2026-12-14T17:30:00Z",
    "title": "She Called To Change Her Order... But Couldn't Say It",
-   "published": "2026-12-11T08:33:21Z",
-   "privacy": "private",
+   "published": "2026-12-14T17:30:15Z",
+   "privacy": "public",
    "seconds": 115,
-   "views": 0,
+   "views": 2,
    "likes": 0,
    "comments": 0,
-   "like_rate": null
+   "like_rate": 0.0
   },
   {
    "id": "0Q-C4pmxq0g",
@@ -1589,8 +1589,8 @@
    "theme": "funny (news)",
    "publish_at": "2026-12-15T01:30:00Z",
    "title": "4-Year-Old Calls 911: \"Come And Get My Mommy\"",
-   "published": "2026-12-11T08:40:41Z",
-   "privacy": "private",
+   "published": "2026-12-15T01:30:33Z",
+   "privacy": "public",
    "seconds": 106,
    "views": 0,
    "likes": 0,
@@ -1652,6 +1652,36 @@
    "published": "2026-12-13T08:43:06Z",
    "privacy": "private",
    "seconds": 108,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "like_rate": null
+  },
+  {
+   "id": "m7u4SSbVAOg",
+   "ep": "rs017_dad_receipt",
+   "kind": "rsrs",
+   "theme": "funny (K-call adaptation, premise + quoted comments)",
+   "publish_at": "2026-12-17T17:30:00Z",
+   "title": "My Son Whispered: \"Dad... Mom Found The Receipt\"",
+   "published": "2026-12-14T08:34:43Z",
+   "privacy": "private",
+   "seconds": 59,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "like_rate": null
+  },
+  {
+   "id": "T6deN5ZoyP0",
+   "ep": "rs018_emergency_doughnuts",
+   "kind": "rsrs",
+   "theme": "funny (news)",
+   "publish_at": "2026-12-18T01:30:00Z",
+   "title": "Toddler Called 911 For \"Emergency Doughnuts\"",
+   "published": "2026-12-14T08:38:04Z",
+   "privacy": "private",
+   "seconds": 77,
    "views": 0,
    "likes": 0,
    "comments": 0,
@@ -1830,10 +1860,21 @@
     },
     {
      "video": "-53BsQ49wso",
-     "views": 13,
+     "views": 14,
      "estimatedMinutesWatched": 3,
      "averageViewDuration": 43,
      "averageViewPercentage": 81.47,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "FabgDbwdcgI",
+     "views": 14,
+     "estimatedMinutesWatched": 5,
+     "averageViewDuration": 27,
+     "averageViewPercentage": 21.16,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -1862,6 +1903,17 @@
      "subscribersGained": 0
     },
     {
+     "video": "shdQxrYtv1Q",
+     "views": 11,
+     "estimatedMinutesWatched": 4,
+     "averageViewDuration": 33,
+     "averageViewPercentage": 49.94,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
      "video": "LIAWriD8JbU",
      "views": 10,
      "estimatedMinutesWatched": 45,
@@ -1882,28 +1934,6 @@
      "comments": 0,
      "shares": 0,
      "subscribersGained": 1
-    },
-    {
-     "video": "shdQxrYtv1Q",
-     "views": 10,
-     "estimatedMinutesWatched": 3,
-     "averageViewDuration": 36,
-     "averageViewPercentage": 54.35,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "subscribersGained": 0
-    },
-    {
-     "video": "FabgDbwdcgI",
-     "views": 9,
-     "estimatedMinutesWatched": 3,
-     "averageViewDuration": 34,
-     "averageViewPercentage": 26.369999999999997,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "subscribersGained": 0
     },
     {
      "video": "j7G8ZB0qI5w",
@@ -2005,6 +2035,17 @@
      "subscribersGained": 0
     },
     {
+     "video": "66_rQVhPSno",
+     "views": 6,
+     "estimatedMinutesWatched": 2,
+     "averageViewDuration": 39,
+     "averageViewPercentage": 60.43999999999999,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
      "video": "UZ_7AIMTmhE",
      "views": 6,
      "estimatedMinutesWatched": 3,
@@ -2021,17 +2062,6 @@
      "estimatedMinutesWatched": 1,
      "averageViewDuration": 17,
      "averageViewPercentage": 31.91,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "subscribersGained": 0
-    },
-    {
-     "video": "66_rQVhPSno",
-     "views": 5,
-     "estimatedMinutesWatched": 2,
-     "averageViewDuration": 47,
-     "averageViewPercentage": 73.33,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -2181,6 +2211,28 @@
      "subscribersGained": 0
     },
     {
+     "video": "V2ES9e6vHZ0",
+     "views": 3,
+     "estimatedMinutesWatched": 2,
+     "averageViewDuration": 65,
+     "averageViewPercentage": 97.54,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "kcdZRw2H1nU",
+     "views": 3,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 11,
+     "averageViewPercentage": 9.38,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
      "video": "uo7DMfKfDIE",
      "views": 3,
      "estimatedMinutesWatched": 0,
@@ -2313,6 +2365,17 @@
      "subscribersGained": 0
     },
     {
+     "video": "5VlTJS-VQNI",
+     "views": 1,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 26,
+     "averageViewPercentage": 17.82,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
      "video": "6fjGgaHG3yM",
      "views": 1,
      "estimatedMinutesWatched": 0,
@@ -2413,6 +2476,17 @@
     },
     {
      "video": "iIeb9Fi48RM",
+     "views": 1,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 0,
+     "averageViewPercentage": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "mfuU68uahUM",
      "views": 1,
      "estimatedMinutesWatched": 0,
      "averageViewDuration": 0,
@@ -2685,6 +2759,12 @@
      "views": 29,
      "estimatedMinutesWatched": 9,
      "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-12",
+     "views": 16,
+     "estimatedMinutesWatched": 5,
+     "subscribersGained": 0
     }
    ]
   },
@@ -2702,8 +2782,8 @@
     },
     {
      "insightTrafficSourceType": "YT_SEARCH",
-     "views": 125,
-     "estimatedMinutesWatched": 15
+     "views": 132,
+     "estimatedMinutesWatched": 16
     },
     {
      "insightTrafficSourceType": "RELATED_VIDEO",
@@ -2722,8 +2802,8 @@
     },
     {
      "insightTrafficSourceType": "SHORTS",
-     "views": 1261,
-     "estimatedMinutesWatched": 212
+     "views": 1270,
+     "estimatedMinutesWatched": 216
     }
    ]
   },
@@ -2757,23 +2837,23 @@
    "rows": [
     {
      "deviceType": "DESKTOP",
-     "views": 139,
+     "views": 142,
      "estimatedMinutesWatched": 189
     },
     {
      "deviceType": "TV",
-     "views": 73,
+     "views": 74,
      "estimatedMinutesWatched": 198
     },
     {
      "deviceType": "MOBILE",
-     "views": 1154,
-     "estimatedMinutesWatched": 488
+     "views": 1164,
+     "estimatedMinutesWatched": 492
     },
     {
      "deviceType": "TABLET",
-     "views": 198,
-     "estimatedMinutesWatched": 165
+     "views": 200,
+     "estimatedMinutesWatched": 166
     }
    ]
   },
