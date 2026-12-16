@@ -1,1 +1,2 @@
-# done 2026-12-15T08:4xZ: rs019 (_5hBtUX5GRU), rs020 (jWdgfbMDsHU) uploaded; all slots through 12-18 20:30 scheduled. rs019 came out 104 s with Gemini voices (offline dry run said 87 s) -> keep offline estimate <= 75 s. Next run: write + build 12-19 (12:30, 20:30); 12-18 20:30 was funny news, so use another lane at 12-19 12:30
+rs021_tap_once_for_yes true 2026-12-19 12:30
+rs022_cool_toys true 2026-12-19 20:30

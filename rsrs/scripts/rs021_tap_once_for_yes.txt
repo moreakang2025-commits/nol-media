@@ -1,0 +1,34 @@
+TITLE: He Called 911 But Couldn't Say A Single Word
+MOOD: tense
+SOURCE: 통신보안 short oHAVuXzt4Co "소방대원, 이걸 눈치 챈다고?" 12.3M views (2026-12 ranking; rsrs/ref/oHAVuXzt4Co). Premise from title + top comments: a caller who cannot speak (comments: throat/laryngeal cancer, "후두암 은 말을 못하시구나" 1.9k likes) taps on the phone (comment: the first taps were SOS, "따따따 따따 따 따따따"); the 119 call-taker catches it instead of hanging up (top comment 14.5k likes: firefighters are the smartest; 6.8k: "lucky to reach this person"). Captions not readable (no browser in this cloud run); dialogue written fresh, US 911 setting. Not news: no label.
+THUMB: "TAP ONCE FOR YES"
+HOOK: The line was silent. Most people would've hung up. She didn't.
+FACT: Voices are re-enacted.
+TAGS: 911 call, silent 911 call, dispatcher, tap for yes, rescue, emergency call, heartwarming, can't speak, real story real situation, call recording
+YEAR:
+CAST: DISPATCH | 911 | dispatch_f | Kore | phone | a calm, sharp female 911 dispatcher; low and steady, slows down the moment she realizes the caller can't speak, warm but all business
+CAST: CALLER | Caller | grandpa | Charon | near | an older man who cannot speak; only taps on the phone
+
+[SFX ring]
+DISPATCH: 911, what's the address of your emergency?
+DISPATCH: Hello? ...Sir, I can hear you breathing. Can you talk?
+[SFX tap sos]
+DISPATCH (slowly, realizing): ...Okay. You can't talk. But you can hear me.
+DISPATCH: Listen. Tap once for yes. Twice for no. Are you hurt?
+[SFX tap 1]
+DISPATCH: Is it your breathing?
+[SFX tap 1]
+DISPATCH: Okay. I've got your location. Are you in a house?
+[SFX tap 1]
+DISPATCH (fast, to her partner): Medic and engine, breathing problem, caller can't speak. Go.
+DISPATCH: They're on the way. Is the front door locked?
+[SFX tap 1]
+DISPATCH: That's fine. They'll get in. Don't you get up.
+DISPATCH: Keep tapping so I know you're with me. Okay?
+[SFX tap 1]
+[SFX knock]
+DISPATCH: Hear that? That's them. That's them at your door.
+[SFX tap 3]
+DISPATCH (soft, a catch in her voice): ...You're welcome.
+CAPTION: He had lost his voice to throat cancer.
+CAPTION: Most people would've hung up on the silence. She didn't.

@@ -215,6 +215,11 @@ def sfx(name):
         x = bandpass(rng.normal(0, 1, int(1.6 * RATE)), 150, 2500) * 1500
         return np.concatenate([thump(8000, 0.3, 60), x * env(len(x), 0.2, 0.4)])
     if "radio" in n: return sil(0.35)
+    if n.startswith("tap"):   # "[SFX tap 2]" = N light taps on the phone mic; "tap sos" = ... --- ...
+        if "sos" in n: pat = [0.12] * 3 + [0.36] * 3 + [0.12] * 3
+        else:
+            m = re.search(r"\d+", n); pat = [0.16] * (int(m.group()) if m else 1)
+        return np.concatenate([sil(0.3)] + [np.concatenate([thump(6000, 0.08, 320), sil(g)]) for g in pat] + [sil(0.45)])
     if "knock" in n:
         return np.concatenate([sil(0.3)] + [np.concatenate([thump(9000, 0.15, 110), sil(0.18)]) for _ in range(3)] + [sil(0.6)])
     if "silence" in n: return sil(1.6)
