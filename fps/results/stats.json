@@ -1,10 +1,10 @@
 {
- "collected": "2026-12-16T17:10:33Z",
+ "collected": "2026-12-17T12:57:49Z",
  "channel": {
-  "viewCount": "1075",
+  "viewCount": "1093",
   "subscriberCount": "10",
   "hiddenSubscriberCount": false,
-  "videoCount": "106"
+  "videoCount": "108"
  },
  "videos": [
   {
@@ -1592,10 +1592,10 @@
    "published": "2026-12-15T01:30:33Z",
    "privacy": "public",
    "seconds": 106,
-   "views": 20,
+   "views": 30,
    "likes": 2,
    "comments": 0,
-   "like_rate": 0.1
+   "like_rate": 0.0667
   },
   {
    "id": "F4mcyTN3KXs",
@@ -1634,13 +1634,13 @@
    "theme": "funny (K-call adaptation, premise only)",
    "publish_at": "2026-12-16T17:30:00Z",
    "title": "My Pregnant Wife Had A Craving... I Said One Thing",
-   "published": "2026-12-13T08:39:38Z",
-   "privacy": "private",
+   "published": "2026-12-16T17:30:30Z",
+   "privacy": "public",
    "seconds": 107,
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0,
-   "like_rate": null
+   "like_rate": 0.0
   },
   {
    "id": "MlksNk8-EG4",
@@ -1649,8 +1649,8 @@
    "theme": "funny (news)",
    "publish_at": "2026-12-17T01:30:00Z",
    "title": "Scammer Called Grandma For $8,000... She Used To Be A 911 Dispatcher",
-   "published": "2026-12-13T08:43:06Z",
-   "privacy": "private",
+   "published": "2026-12-17T01:30:00Z",
+   "privacy": "public",
    "seconds": 108,
    "views": 0,
    "likes": 0,
@@ -1742,6 +1742,36 @@
    "published": "2026-12-16T08:35:21Z",
    "privacy": "private",
    "seconds": 66,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "like_rate": null
+  },
+  {
+   "id": "zDDiU7jFSOg",
+   "ep": "rs023_scammer_wrong_name",
+   "kind": "rsrs",
+   "theme": "funny (K-call adaptation, premise + quoted comments)",
+   "publish_at": "2026-12-20T17:30:00Z",
+   "title": "Scammer Asked If He Knew Danny... Big Mistake",
+   "published": "2026-12-17T08:36:42Z",
+   "privacy": "private",
+   "seconds": 90,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "like_rate": null
+  },
+  {
+   "id": "TdMnjHmpsUg",
+   "ep": "rs024_sirens_complaint",
+   "kind": "rsrs",
+   "theme": "funny (news)",
+   "publish_at": "2026-12-21T01:30:00Z",
+   "title": "He Called 911 To Complain About The Sirens",
+   "published": "2026-12-17T08:39:27Z",
+   "privacy": "private",
+   "seconds": 86,
    "views": 0,
    "likes": 0,
    "comments": 0,
@@ -2051,6 +2081,17 @@
      "subscribersGained": 0
     },
     {
+     "video": "0Q-C4pmxq0g",
+     "views": 7,
+     "estimatedMinutesWatched": 5,
+     "averageViewDuration": 39,
+     "averageViewPercentage": 37.3,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 1
+    },
+    {
      "video": "I50lBhaI_YU",
      "views": 7,
      "estimatedMinutesWatched": 1,
@@ -2139,6 +2180,17 @@
      "subscribersGained": 0
     },
     {
+     "video": "E8YnhoKaSYQ",
+     "views": 5,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 9,
+     "averageViewPercentage": 14.56,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
      "video": "fY_WpLbebIk",
      "views": 5,
      "estimatedMinutesWatched": 2,
@@ -2188,17 +2240,6 @@
      "estimatedMinutesWatched": 1,
      "averageViewDuration": 19,
      "averageViewPercentage": 43.22,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "subscribersGained": 0
-    },
-    {
-     "video": "E8YnhoKaSYQ",
-     "views": 4,
-     "estimatedMinutesWatched": 0,
-     "averageViewDuration": 9,
-     "averageViewPercentage": 14.56,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -2304,8 +2345,30 @@
      "subscribersGained": 0
     },
     {
+     "video": "ohyIMW5YMgE",
+     "views": 3,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 10,
+     "averageViewPercentage": 10.9,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
      "video": "uo7DMfKfDIE",
      "views": 3,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 0,
+     "averageViewPercentage": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "4CgWjXr2RDc",
+     "views": 2,
      "estimatedMinutesWatched": 0,
      "averageViewDuration": 0,
      "averageViewPercentage": 0,
@@ -2551,17 +2614,6 @@
      "estimatedMinutesWatched": 0,
      "averageViewDuration": 0,
      "averageViewPercentage": 0,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "subscribersGained": 0
-    },
-    {
-     "video": "ohyIMW5YMgE",
-     "views": 1,
-     "estimatedMinutesWatched": 0,
-     "averageViewDuration": 9,
-     "averageViewPercentage": 9.95,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -2842,6 +2894,12 @@
      "views": 12,
      "estimatedMinutesWatched": 2,
      "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-14",
+     "views": 12,
+     "estimatedMinutesWatched": 5,
+     "subscribersGained": 1
     }
    ]
   },
@@ -2859,7 +2917,7 @@
     },
     {
      "insightTrafficSourceType": "YT_SEARCH",
-     "views": 136,
+     "views": 142,
      "estimatedMinutesWatched": 17
     },
     {
@@ -2879,8 +2937,8 @@
     },
     {
      "insightTrafficSourceType": "SHORTS",
-     "views": 1278,
-     "estimatedMinutesWatched": 218
+     "views": 1284,
+     "estimatedMinutesWatched": 224
     }
    ]
   },
@@ -2919,17 +2977,17 @@
     },
     {
      "deviceType": "TV",
-     "views": 74,
-     "estimatedMinutesWatched": 198
+     "views": 76,
+     "estimatedMinutesWatched": 202
     },
     {
      "deviceType": "MOBILE",
-     "views": 1170,
-     "estimatedMinutesWatched": 492
+     "views": 1179,
+     "estimatedMinutesWatched": 494
     },
     {
      "deviceType": "TABLET",
-     "views": 205,
+     "views": 206,
      "estimatedMinutesWatched": 168
     }
    ]
