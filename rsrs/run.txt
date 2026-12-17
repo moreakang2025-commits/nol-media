@@ -1,1 +1,2 @@
-# done 2026-12-16T08:4xZ: rs021 (5H3ow0vEKiQ, 63 s), rs022 (YWEQ0_h0lpI, 65 s) uploaded; all slots through 12-19 20:30 scheduled. Next run: write + build 12-20 (12:30, 20:30); 12-19 20:30 was funny news, so use another lane at 12-20 12:30
+rs023_scammer_wrong_name true 2026-12-20 12:30
+rs024_sirens_complaint true 2026-12-20 20:30
