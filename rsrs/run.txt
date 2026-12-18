@@ -1,1 +1,2 @@
-# done 2026-12-17T08:4xZ: rs023 (zDDiU7jFSOg, 89 s), rs024 (TdMnjHmpsUg, 85 s) uploaded; all slots through 12-20 20:30 scheduled. Next run: write + build 12-21 (12:30, 20:30); 12-20 20:30 was funny news, so use another lane at 12-21 12:30
+rs025_slap_for_money true 2026-12-21 12:30
+rs026_carry_on_911 true 2026-12-21 20:30

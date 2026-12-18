@@ -1,0 +1,32 @@
+TITLE: Passenger Called 911 Because Their Bag Was Too Big
+MOOD: funny
+SOURCE: Real case, British Columbia, Canada, 2025 — E-Comm 9-1-1 (handles ~99 % of B.C.'s 911 calls) named it the #1 nuisance call of 2025 in its annual list released 2025-12-30 with the call-taker's audio (caller's voice removed): the caller's luggage exceeded the carry-on limits. Call-taker quotes: "Your bag is taller than usual?", "If your bag is oversized, you can check it in, you just can't bring it on as a carry-on.", "Unfortunately, police can't help you with that." Other calls on the list: Walmart wouldn't take back an air fryer, a broken dishwasher, a bad haircut. Call-taker Bailey Mitchell: every 911 call must be treated as an emergency until proven otherwise. Coverage: CP24, CTV News Vancouver, Global News, Lethbridge Herald, Victoria Buzz (2025-12-30) — national coverage in Canada. Caller's gender, words and airport not reported: caller's lines written to fit the call-taker's replies.
+THUMB: "MY BAG IS AN EMERGENCY"
+HOOK: The airline said the bag was too big. So the passenger called 911.
+FACT: True story: British Columbia, Canada, 2025. Caller not named; voices are re-enacted.
+TAGS: 911 call, funny 911 call, carry on, airport, luggage, airline, dispatcher, real 911 call, canada, true story, real story real situation
+YEAR: B.C., Canada, 2025
+CAST: CALLER | Caller | woman | Leda | near | an indignant traveler at an airport gate, breathless, certain this is a real emergency, keeps escalating
+CAST: DISPATCH | 911 | dispatch_m | Charon | phone | a calm male 911 call-taker, patient, very dry, trying very hard to stay professional
+
+[SFX ring]
+DISPATCH: 911, what's your emergency?
+CALLER (breathless): Yes, hi, I need police at the airport. Right now.
+DISPATCH (alert): Okay. What's happening?
+CALLER (outraged): They won't let my bag on the plane!
+DISPATCH (beat): ...Your bag.
+CALLER: My carry-on! They put it in that little metal box thing and it doesn't fit!
+DISPATCH (slowly): So... your bag is taller than usual?
+CALLER (insulted): It's two inches! Two! It fit last time!
+DISPATCH (calm): Ma'am, if your bag is oversized, you can check it in. You just can't bring it on as a carry-on.
+CALLER: Checking it is forty dollars!
+CALLER (desperate): Can't you just send an officer to talk to them?
+DISPATCH (very dry): Unfortunately... police can't help you with that.
+CALLER (gasping): Then who can?! My bag is an emergency!
+DISPATCH (beat): ...The airline, ma'am. The people you're standing in front of.
+CALLER (quiet): ...They're boarding my group.
+DISPATCH (gentle): Then you'd better go.
+[SFX hangup]
+CAPTION: It was voted the most ridiculous 911 call of the year in British Columbia.
+CAPTION: Runners-up: an air fryer return, a broken dishwasher, and a bad haircut.
+CAPTION: True story. British Columbia, 2025.
