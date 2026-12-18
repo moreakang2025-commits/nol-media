@@ -1,10 +1,10 @@
 {
- "collected": "2026-12-17T12:57:49Z",
+ "collected": "2026-12-18T12:39:38Z",
  "channel": {
-  "viewCount": "1093",
+  "viewCount": "1101",
   "subscriberCount": "10",
   "hiddenSubscriberCount": false,
-  "videoCount": "108"
+  "videoCount": "110"
  },
  "videos": [
   {
@@ -1637,7 +1637,7 @@
    "published": "2026-12-16T17:30:30Z",
    "privacy": "public",
    "seconds": 107,
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "comments": 0,
    "like_rate": 0.0
@@ -1664,8 +1664,8 @@
    "theme": "funny (K-call adaptation, premise + quoted comments)",
    "publish_at": "2026-12-17T17:30:00Z",
    "title": "My Son Whispered: \"Dad... Mom Found The Receipt\"",
-   "published": "2026-12-14T08:34:43Z",
-   "privacy": "private",
+   "published": "2026-12-17T17:30:39Z",
+   "privacy": "public",
    "seconds": 59,
    "views": 0,
    "likes": 0,
@@ -1679,13 +1679,13 @@
    "theme": "funny (news)",
    "publish_at": "2026-12-18T01:30:00Z",
    "title": "Toddler Called 911 For \"Emergency Doughnuts\"",
-   "published": "2026-12-14T08:38:04Z",
-   "privacy": "private",
+   "published": "2026-12-18T01:30:30Z",
+   "privacy": "public",
    "seconds": 77,
-   "views": 0,
+   "views": 2,
    "likes": 0,
    "comments": 0,
-   "like_rate": null
+   "like_rate": 0.0
   },
   {
    "id": "_5hBtUX5GRU",
@@ -1916,6 +1916,17 @@
      "subscribersGained": 0
     },
     {
+     "video": "0Q-C4pmxq0g",
+     "views": 17,
+     "estimatedMinutesWatched": 12,
+     "averageViewDuration": 52,
+     "averageViewPercentage": 49.7,
+     "likes": 2,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 2
+    },
+    {
      "video": "AOtjuB-GV3k",
      "views": 17,
      "estimatedMinutesWatched": 3,
@@ -2079,17 +2090,6 @@
      "comments": 0,
      "shares": 0,
      "subscribersGained": 0
-    },
-    {
-     "video": "0Q-C4pmxq0g",
-     "views": 7,
-     "estimatedMinutesWatched": 5,
-     "averageViewDuration": 39,
-     "averageViewPercentage": 37.3,
-     "likes": 1,
-     "comments": 0,
-     "shares": 0,
-     "subscribersGained": 1
     },
     {
      "video": "I50lBhaI_YU",
@@ -2510,6 +2510,17 @@
      "subscribersGained": 0
     },
     {
+     "video": "F4mcyTN3KXs",
+     "views": 1,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 0,
+     "averageViewPercentage": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
      "video": "HR8-W_NsJ7M",
      "views": 1,
      "estimatedMinutesWatched": 0,
@@ -2900,6 +2911,12 @@
      "views": 12,
      "estimatedMinutesWatched": 5,
      "subscribersGained": 1
+    },
+    {
+     "day": "2026-12-15",
+     "views": 11,
+     "estimatedMinutesWatched": 6,
+     "subscribersGained": 1
     }
    ]
   },
@@ -2917,8 +2934,8 @@
     },
     {
      "insightTrafficSourceType": "YT_SEARCH",
-     "views": 142,
-     "estimatedMinutesWatched": 17
+     "views": 148,
+     "estimatedMinutesWatched": 21
     },
     {
      "insightTrafficSourceType": "RELATED_VIDEO",
@@ -2937,8 +2954,8 @@
     },
     {
      "insightTrafficSourceType": "SHORTS",
-     "views": 1284,
-     "estimatedMinutesWatched": 224
+     "views": 1289,
+     "estimatedMinutesWatched": 226
     }
    ]
   },
@@ -2972,8 +2989,8 @@
    "rows": [
     {
      "deviceType": "DESKTOP",
-     "views": 143,
-     "estimatedMinutesWatched": 189
+     "views": 146,
+     "estimatedMinutesWatched": 191
     },
     {
      "deviceType": "TV",
@@ -2982,12 +2999,12 @@
     },
     {
      "deviceType": "MOBILE",
-     "views": 1179,
-     "estimatedMinutesWatched": 494
+     "views": 1186,
+     "estimatedMinutesWatched": 499
     },
     {
      "deviceType": "TABLET",
-     "views": 206,
+     "views": 207,
      "estimatedMinutesWatched": 168
     }
    ]
