@@ -1,0 +1,37 @@
+name: Cozy images
+
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ["cozy/run.txt"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cozy-images
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generate images with Gemini
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python tools/cozy/gen.py
+      - name: Commit new images
+        run: |
+          git config user.name "cozy-bot"
+          git config user.email "cozy-bot@users.noreply.github.com"
+          git add cozy
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git commit -m "cozy: new images $(date -u +%F)"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push

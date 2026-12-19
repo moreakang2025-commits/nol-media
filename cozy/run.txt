@@ -1,0 +1,3 @@
+camp01a 2
+camp01b 2
+camp01c 2
