@@ -3,13 +3,16 @@
 
 Timeline: idle clip repeated; action clips dropped in at set times. Each join gets a short
 crossfade so tiny first/last-frame differences never show. Audio = separate ambience track.
-Usage: assemble.py out.mp4 audio.wav minutes idle.mp4 action1.mp4@sec action2.mp4@sec ...
+Usage: assemble.py out.mp4 audio.wav minutes idleA.mp4,idleB.mp4 action1.mp4@sec action2.mp4@sec ...
+Clips keep their native frame rate (no 24->30 judder). TRIM s are cut from both ends of every clip
+(AI clips slow down there to meet the shared first/last frame) and joins crossfade over XF s.
 """
 import subprocess, sys, json, os
 
-out, audio, minutes, idle = sys.argv[1], sys.argv[2], float(sys.argv[3]), sys.argv[4]
+out, audio, minutes, idles = sys.argv[1], sys.argv[2], float(sys.argv[3]), sys.argv[4].split(',')
 actions = sorted((float(a.split('@')[1]), a.split('@')[0]) for a in sys.argv[5:])
-XF = 0.4
+XF = 1.0
+TRIM = 0.5
 
 def dur(p):
     return float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration',
@@ -17,21 +20,25 @@ def dur(p):
 
 total = minutes * 60
 seq, t, ai = [], 0.0, 0
-d_idle = dur(idle)
+import random
+rnd = random.Random(7)
+last_idle = None
 while t < total:
     if ai < len(actions) and t >= actions[ai][0]:
         clip = actions[ai][1]; ai += 1
     else:
-        clip = idle
-    seq.append(clip); t += dur(clip) - XF
+        choices = [c for c in idles if c != last_idle] or idles
+        clip = rnd.choice(choices); last_idle = clip
+    seq.append(clip); t += dur(clip) - 2 * TRIM - XF
 
 # normalise every clip to the same format, then chain xfades
 tmp = 'asm_tmp'; os.makedirs(tmp, exist_ok=True)
 norm = {}
 for c in set(seq):
     p = os.path.join(tmp, os.path.basename(c))
-    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', c, '-an', '-vf',
-                    'scale=1920:1080:flags=lanczos,fps=30,format=yuv420p', '-c:v', 'libx264',
+    L = dur(c) - 2 * TRIM
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', str(TRIM), '-t', f'{L:.3f}', '-i', c, '-an', '-vf',
+                    'scale=1920:1080:flags=lanczos,format=yuv420p', '-c:v', 'libx264',
                     '-preset', 'veryfast', '-crf', '18', p], check=True)
     norm[c] = p
 # chain in blocks to keep filter graphs small
