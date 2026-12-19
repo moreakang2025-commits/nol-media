@@ -1,21 +1,21 @@
 [
  {
-  "job": "camp02_idle_a",
+  "job": "hanok03_idle_a",
   "model": "gemini-omni-1.2-flash",
   "lastFrame": true
  },
  {
-  "job": "camp02_idle_b",
+  "job": "hanok03_idle_b",
   "model": "gemini-omni-1.2-flash",
   "lastFrame": true
  },
  {
-  "job": "camp02_cat",
+  "job": "hanok03_cat",
   "model": "gemini-omni-1.2-flash",
   "lastFrame": true
  },
  {
-  "job": "camp02_dog",
+  "job": "hanok03_dog",
   "model": "gemini-omni-1.2-flash",
   "lastFrame": true
  }
