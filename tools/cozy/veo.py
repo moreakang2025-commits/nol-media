@@ -53,41 +53,61 @@ def list_veo():
     return plr
 
 
+OMNI = [m for m in os.environ.get("OMNI_MODELS", "").split(",") if m] or [
+    "gemini-omni-1.2-flash", "gemini-omni-1.1-flash"]
+
+
+def find_video(obj):
+    """Walk the interaction response and return (bytes|None, uri|None)."""
+    if isinstance(obj, dict):
+        if obj.get("type") == "video" or str(obj.get("mime_type", obj.get("mimeType", ""))).startswith("video"):
+            if obj.get("data"):
+                return base64.b64decode(obj["data"]), None
+            if obj.get("uri"):
+                return None, obj["uri"]
+        for v in obj.values():
+            r = find_video(v)
+            if r != (None, None):
+                return r
+    elif isinstance(obj, list):
+        for v in obj:
+            r = find_video(v)
+            if r != (None, None):
+                return r
+    return None, None
+
+
 def generate(prompt, img_b64):
-    avail = list_veo()
-    order = [m for m in MODELS if m in avail] + [m for m in avail if m not in MODELS] if avail else MODELS
     last = None
-    for model in order:
+    for model in OMNI:
         for with_last in (True, False):
-            inst = {"prompt": prompt, "image": {"bytesBase64Encoded": img_b64, "mimeType": "image/png"}}
+            inp = [{"type": "image", "data": img_b64, "mime_type": "image/png"}]
             if with_last:
-                inst["lastFrame"] = {"bytesBase64Encoded": img_b64, "mimeType": "image/png"}
-            body = {"instances": [inst], "parameters": {"aspectRatio": "16:9", "durationSeconds": 8,
-                                                         "resolution": "1080p", "negativePrompt": NEG}}
+                inp.append({"type": "image", "data": img_b64, "mime_type": "image/png"})
+                text = ("Use the first image as the FIRST frame and the second image as the LAST frame. "
+                        "8-second video. " + prompt)
+            else:
+                text = "Animate this image. 8-second video. " + prompt
+            inp.append({"type": "text", "text": text})
+            body = {"model": model, "input": inp, "store": False, "background": False, "stream": False,
+                    "response_format": {"type": "video", "aspect_ratio": "16:9", "resolution": "1080p"}}
             try:
-                op = req(f"{BASE}/models/{model}:predictLongRunning", body)
+                r = urllib.request.Request(f"{BASE}/interactions", data=json.dumps(body).encode(),
+                                           headers={"Content-Type": "application/json", "x-goog-api-key": KEY})
+                with urllib.request.urlopen(r, timeout=900) as f:
+                    resp = json.load(f)
             except urllib.error.HTTPError as e:
-                last = f"{model} lastFrame={with_last}: HTTP {e.code} {e.read().decode(errors='ignore')[:300]}"
+                last = f"{model} two-frame={with_last}: HTTP {e.code} {e.read().decode(errors='ignore')[:500]}"
                 print(last)
-                if e.code == 400 and with_last:
-                    continue  # retry same model without lastFrame
-                break
-            name = op["name"]; print(model, "lastFrame", with_last, "op", name)
-            for _ in range(90):
-                time.sleep(10)
-                op = req(f"{BASE}/{name}")
-                if op.get("done"):
-                    break
-            if "error" in op:
-                last = f"{model}: {op['error']}"; print(last); break
-            samples = op.get("response", {}).get("generateVideoResponse", {}).get("generatedSamples", [])
-            if not samples:
-                last = f"{model}: no samples {json.dumps(op)[:400]}"; print(last); break
-            uri = samples[0]["video"]["uri"]
-            r = urllib.request.Request(uri, headers={"x-goog-api-key": KEY})
-            with urllib.request.urlopen(r, timeout=300) as f:
-                data = f.read()
-            print(f"ok {model} lastFrame={with_last} bytes={len(data)}")
+                continue
+            data, uri = find_video(resp)
+            if uri and not data:
+                rq = urllib.request.Request(uri, headers={"x-goog-api-key": KEY})
+                with urllib.request.urlopen(rq, timeout=300) as f:
+                    data = f.read()
+            if not data:
+                last = f"{model}: no video in response {json.dumps(resp)[:600]}"; print(last); continue
+            print(f"ok {model} two-frame={with_last} bytes={len(data)} usage={json.dumps(resp.get('usage', {}))[:300]}")
             return data, model, with_last
     raise RuntimeError(last)
 
