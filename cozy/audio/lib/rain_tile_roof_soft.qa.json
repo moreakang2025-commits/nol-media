@@ -1,0 +1,10 @@
+{
+ "source": "466241__richwise__soft-rain-on-a-tile-roof.wav",
+ "start_s": 7,
+ "minutes": 5.0,
+ "LUFS": -24.0,
+ "truePeak": -8.5,
+ "loudness_wobble_LU": 1.32,
+ "crest_p99_db": 23.0,
+ "pass": true
+}

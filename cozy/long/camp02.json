@@ -20,7 +20,7 @@
   0.44,
   0.97
  ],
- "audio": "cozy/audio/fire_duophonic_master10.flac",
+ "audio": "cozy/audio/lib/fire_campfire_forest.flac",
  "image": "cozy/img/camp02_4.png",
  "master_minutes": 5,
  "hours": 8,
@@ -58,5 +58,5 @@
    "relaxation"
   ]
  },
- "publish_at": "2026-12-21T02:00:00Z"
+ "publish_at": "2026-12-20T02:00:00Z"
 }

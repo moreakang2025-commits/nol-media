@@ -1,0 +1,62 @@
+{
+ "rule": "Cozy, soft, calming only. No loud or harsh sounds. Nabi (orange tabby cat) + Baekgu (white Jindo dog) in every scene, small, calm.",
+ "publish": "one video per day, 11:00 KST (= 21:00 ET previous evening), publish_at = YYYY-MM-DDT02:00:00Z of the KST date",
+ "episodes": [
+  {
+   "id": "camp02",
+   "publish_kst": "2026-12-20",
+   "status": "building",
+   "scene": "rainy-night camping under a tarp, campfire, cat & dog watching the fire",
+   "audio": "lib/fire_campfire_forest.flac"
+  },
+  {
+   "id": "hanok03",
+   "publish_kst": "2026-12-21",
+   "status": "todo",
+   "scene": "Korean hanok house, rain falling from the tiled eaves (cheoma), Nabi and Baekgu lying together on the wooden maru porch listening to the rain, courtyard with jangdok jars and puddles, soft grey-green daylight or early evening",
+   "audio": "lib/rain_tile_roof_soft.flac"
+  },
+  {
+   "id": "cabin04",
+   "publish_kst": "2026-12-22",
+   "status": "idea",
+   "scene": "snowy winter night, inside a wooden cabin by a crackling fireplace, Nabi and Baekgu curled up on a rug, snow falling softly outside the window",
+   "audio": "fireplace (lib/fire_* or new soft fireplace loop)"
+  },
+  {
+   "id": "bedroom05",
+   "publish_kst": "2026-12-23",
+   "status": "idea",
+   "scene": "cozy forest bedroom with big window, gentle night rain outside, warm lamp, Nabi and Baekgu sleeping at the foot of the bed",
+   "audio": "lib/rain_forest_night_light.flac"
+  },
+  {
+   "id": "ryokan06",
+   "publish_kst": "2026-12-24",
+   "status": "idea",
+   "scene": "Japanese ryokan room opening to a rainy moss garden, paper lanterns, Nabi and Baekgu on a tatami cushion",
+   "audio": "lib/rain_tile_roof_soft.flac"
+  },
+  {
+   "id": "choga07",
+   "publish_kst": "2026-12-25",
+   "status": "idea",
+   "scene": "Korean countryside thatched-roof (chogajip) house, gentle spring rain, Nabi and Baekgu under the eaves on a straw mat",
+   "audio": "lib/rain_forest_night_light.flac"
+  },
+  {
+   "id": "library08",
+   "publish_kst": "2026-12-26",
+   "status": "idea",
+   "scene": "quiet old library at night with rain on tall windows, green desk lamp, Nabi asleep on a book stack and Baekgu under the desk",
+   "audio": "quiet library + very light rain (mix at low level)"
+  },
+  {
+   "id": "beach09",
+   "publish_kst": "2026-12-27",
+   "status": "idea",
+   "scene": "small beach cottage porch at dusk, gentle waves, Nabi and Baekgu on a blanket",
+   "audio": "soft ocean waves loop (make from library)"
+  }
+ ]
+}

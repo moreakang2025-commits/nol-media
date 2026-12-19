@@ -1,0 +1,10 @@
+{
+ "source": "670037__felixblume__forest-atmosphere-at-night-with-light-rain-drops-on-foliage-cricket-insect-sometimes-cicada-light-thunder-recorded-in-amazon-rainforest.wav",
+ "start_s": 23,
+ "minutes": 3.5,
+ "LUFS": -24.0,
+ "truePeak": -15.1,
+ "loudness_wobble_LU": 0.74,
+ "crest_p99_db": 19.5,
+ "pass": true
+}
