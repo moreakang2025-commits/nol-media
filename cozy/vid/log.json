@@ -1,16 +1,21 @@
 [
  {
-  "job": "camp01b_idle",
+  "job": "camp02_idle_a",
   "model": "gemini-omni-1.2-flash",
   "lastFrame": true
  },
  {
-  "job": "camp01b_cat",
+  "job": "camp02_idle_b",
   "model": "gemini-omni-1.2-flash",
   "lastFrame": true
  },
  {
-  "job": "camp01b_dog",
+  "job": "camp02_cat",
+  "model": "gemini-omni-1.2-flash",
+  "lastFrame": true
+ },
+ {
+  "job": "camp02_dog",
   "model": "gemini-omni-1.2-flash",
   "lastFrame": true
  }
