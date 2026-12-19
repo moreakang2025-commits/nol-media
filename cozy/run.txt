@@ -1,2 +1,1 @@
-brand_avatar 3
-brand_banner 3
+hanok03 4
