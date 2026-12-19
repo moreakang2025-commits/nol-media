@@ -51,6 +51,15 @@ jobs:
           PY
           fi
           echo "job=$JOB upload=$UP hours=$HOURS"
+      - name: Check upload metadata first
+        if: steps.job.outputs.upload == 'true'
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN_COZY }}
+        run: |
+          python3 -c "import json,sys; j=json.load(open('cozy/long/${{ steps.job.outputs.job }}.json')); m=j['meta']; m['publish_at']=j.get('publish_at'); json.dump(m,open('/tmp/meta_check.json','w'))"
+          python3 tools/cozy/upload.py --check /tmp/meta_check.json
       - name: Build long video
         run: |
           ffmpeg -version | head -1

@@ -9,17 +9,30 @@ def token():
         "refresh_token": os.environ["YT_REFRESH_TOKEN"], "grant_type": "refresh_token"}, timeout=30)
     r.raise_for_status(); return r.json()["access_token"]
 
+def body_for(meta, publish_at=None):
+    body = {"snippet": {"title": meta["title"][:100], "description": meta["description"][:4900], "tags": meta["tags"],
+                        "categoryId": "22", "defaultLanguage": "en"},
+            "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}}
+    publish_at = publish_at or meta.get("publish_at")
+    if publish_at: body["status"]["publishAt"] = publish_at
+    return body
+
+def check(meta_path):
+    """Validate metadata BEFORE a long build: open a resumable session (no video is created)."""
+    meta = json.load(open(meta_path)); tok = token(); hdr = {"Authorization": f"Bearer {tok}"}
+    r = requests.post("https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
+                      headers={**hdr, "Content-Type": "application/json", "X-Upload-Content-Type": "video/mp4",
+                               "X-Upload-Content-Length": "1000000"}, data=json.dumps(body_for(meta)), timeout=60)
+    print("[check]", r.status_code, r.text[:400] if not r.ok else "metadata accepted")
+    if not r.ok: sys.exit(1)
+
 def main(outdir, publish_at=None):
     meta = json.load(open(os.path.join(outdir, "meta.json")))
     tok = token(); hdr = {"Authorization": f"Bearer {tok}"}
     ch = requests.get("https://www.googleapis.com/youtube/v3/channels", params={"part": "snippet", "mine": "true"},
                       headers=hdr, timeout=30).json().get("items", [{}])[0]
     print("[upload] channel:", ch.get("id"), ch.get("snippet", {}).get("title"))
-    body = {"snippet": {"title": meta["title"][:100], "description": meta["description"][:4900], "tags": meta["tags"],
-                        "categoryId": "22", "defaultLanguage": "en", "defaultAudioLanguage": "zxx"},
-            "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}}
-    publish_at = publish_at or meta.get("publish_at")
-    if publish_at: body["status"]["publishAt"] = publish_at
+    body = body_for(meta, publish_at); publish_at = body["status"].get("publishAt")
     video = os.path.join(outdir, "video.mp4"); size = os.path.getsize(video)
     r = requests.post("https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
                       headers={**hdr, "Content-Type": "application/json", "X-Upload-Content-Type": "video/mp4",
@@ -50,7 +63,7 @@ def main(outdir, publish_at=None):
                 tok = token(); hdr = {"Authorization": f"Bearer {tok}"}; f.seek(sent)
             else:
                 raise SystemExit(f"chunk failed {rr.status_code}: {rr.text[:400]}")
-    res = {"video_id": vid, "url": f"https://youtu.be/{vid}", "privacy": "private", "publish_at": publish_at,
+    res = {"video_id": vid, "url": f"https://youtu.be/{vid}", "privacy": "private (scheduled)" if publish_at else "private", "publish_at": publish_at,
            "channel": ch.get("snippet", {}).get("title")}
     thumb = os.path.join(outdir, "thumb.jpg")
     if os.path.exists(thumb):
@@ -61,4 +74,6 @@ def main(outdir, publish_at=None):
     print("[upload]", res); json.dump(res, open(os.path.join(outdir, "upload.json"), "w"), indent=1)
 
 if __name__ == "__main__":
+    if sys.argv[1] == "--check":
+        check(sys.argv[2]); sys.exit(0)
     main(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 and sys.argv[2] not in ("", "-") else None)

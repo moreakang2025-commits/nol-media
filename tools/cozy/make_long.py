@@ -60,6 +60,7 @@ run('ffmpeg', '-y', '-loglevel', 'error', '-i', vlong, '-i', alng, '-map', '0:v'
     '-t', total, final)
 run('ffmpeg', '-y', '-loglevel', 'error', '-i', J['image'], '-vf', 'scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720',
     '-q:v', '2', os.path.join(out, 'thumb.jpg'))
-json.dump(J['meta'], open(os.path.join(out, 'meta.json'), 'w'), indent=1, ensure_ascii=False)
+meta = dict(J['meta']); meta['publish_at'] = J.get('publish_at')
+json.dump(meta, open(os.path.join(out, 'meta.json'), 'w'), indent=1, ensure_ascii=False)
 for f in (vlong, alng, raw): os.remove(f)
 print('FINAL', final, 'seconds', dur(final), 'bytes', os.path.getsize(final))
