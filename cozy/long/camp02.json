@@ -1,0 +1,61 @@
+{
+ "clips_dir": "cozy/vid",
+ "idle": [
+  "camp02_idle_a",
+  "camp02_idle_b"
+ ],
+ "actions": [
+  [
+   "camp02_cat",
+   150
+  ],
+  [
+   "camp02_dog",
+   390
+  ]
+ ],
+ "roi": [
+  0.08,
+  0.58,
+  0.44,
+  0.97
+ ],
+ "audio": "cozy/audio/fire_duophonic_master10.flac",
+ "image": "cozy/img/camp02_4.png",
+ "master_minutes": 10,
+ "hours": 8,
+ "crf": 28,
+ "meta": {
+  "title": "Rainy Night Campfire with a Cat & Dog 🔥 8 Hours Crackling Fire Sounds for Sleep, Relax & Study",
+  "description": "Shelter under the tarp on a rainy night in a misty pine forest. The campfire burns bright and steady, rain falls softly through the dark trees, and a little orange tabby cat and a white Jindo dog sit side by side on a wool blanket, quietly watching the flames with you. Now and then one of them turns, yawns, and settles back in.\n\n🔥 What you'll hear: 8 hours of gentle, crackling campfire in a quiet forest at night, with the soft hiss of embers and an occasional pop of wood. No music, no talking, no sudden loud sounds.\n\n🌙 Play it for:\n• falling asleep and sleeping through the night\n• studying, reading or deep focus\n• relaxing after a long day, meditation or quiet time\n• a cozy background for your room\n\nLeave it on, turn the lights down, and let the fire keep you company. 💛\n\nThanks for listening. If this little camp helped you rest, subscribe for a new cozy ambience every day, and tell us in the comments where you'd like the cat and dog to go next.\n\nℹ️ The scene and animation were created with AI tools. The campfire sound is a real field recording (\"campfire in a forest at night\" by Duophonic, Freesound, CC0), arranged and looped by us.\n\n#campfire #sleepsounds #cozyambience",
+  "tags": [
+   "campfire sounds",
+   "campfire ambience",
+   "crackling fire",
+   "crackling campfire",
+   "fire sounds for sleep",
+   "rainy night camping",
+   "rain camping ambience",
+   "cozy ambience",
+   "cozy campfire",
+   "cat and dog",
+   "sleeping cat",
+   "cozy cat",
+   "white jindo",
+   "orange tabby cat",
+   "sleep sounds",
+   "sleep ambience",
+   "8 hours",
+   "fire crackling 8 hours",
+   "relaxing sounds",
+   "nature sounds",
+   "white noise",
+   "asmr ambience",
+   "study ambience",
+   "deep sleep",
+   "forest night ambience",
+   "camping asmr",
+   "relaxation"
+  ]
+ }
+}
