@@ -15,11 +15,13 @@
   {
    "id": "hanok03",
    "publish_kst": "2026-12-21",
-   "status": "clips",
+   "status": "building",
    "scene": "Korean hanok house, rain falling from the tiled eaves (cheoma), Nabi and Baekgu lying together on the wooden maru porch listening to the rain, courtyard with jangdok jars and puddles, soft grey-green daylight or early evening",
    "audio": "lib/rain_tile_roof_soft.flac",
    "image": "cozy/img/hanok03_3.png",
-   "note": "img 2,4 rejected: dog had orange patches"
+   "note": "img 2,4 rejected: dog had orange patches",
+   "publish_at": "2026-12-21T02:00:00Z",
+   "qa": "clips ok: 0 frozen, pops smoothed (all), animal-area jump 16.8->5.8; audio pass -24 LUFS"
   },
   {
    "id": "cabin04",

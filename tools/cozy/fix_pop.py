@@ -9,17 +9,19 @@ while True:
     if not ok: break
     fr.append(im)
 d = np.array([np.abs(fr[i].astype(np.int16) - fr[i - 1]).mean() for i in range(1, len(fr))])
-k = int(np.argmax(d)) + 1
 out = list(fr)
-if d.max() > 3 * np.median(d) and 6 < k < len(fr) - 6:
+med = np.median(d); done = []
+for k in (np.argsort(d)[::-1][:4] + 1):          # up to 4 chunk pops per clip
+    k = int(k)
+    if d[k - 1] < 3 * med or not (6 < k < len(fr) - 6) or any(abs(k - j) < 10 for j in done):
+        continue
     R = 4
     a, b = fr[k - R - 1].astype(np.float32), fr[k + R].astype(np.float32)
     for j, i in enumerate(range(k - R, k + R)):
         w = (j + 1) / (2 * R + 1)
-        # blend own frame with a smooth bridge between the frames outside the pop
-        bridge = a * (1 - w) + b * w
-        out[i] = cv2.addWeighted(fr[i], 0.4, bridge.astype(np.uint8), 0.6, 0)
-    print(f'{src}: smoothed pop at frame {k} ({k / fps:.2f}s), jump {d.max():.1f} vs median {np.median(d):.1f}')
+        out[i] = cv2.addWeighted(fr[i], 0.4, (a * (1 - w) + b * w).astype(np.uint8), 0.6, 0)
+    done.append(k)
+    print(f'{src}: smoothed pop at frame {k} ({k / fps:.2f}s), jump {d[k - 1]:.1f} vs median {med:.1f}')
 h, w = fr[0].shape[:2]
 p = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{w}x{h}',
                       '-r', str(fps), '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '16',
