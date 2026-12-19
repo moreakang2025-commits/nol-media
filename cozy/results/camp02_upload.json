@@ -1,3 +1,8 @@
 {
- "error": "upload init 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Request contains an invalid argument.\",\n    \"errors\": [\n      {\n        \"domain\": \"youtube.api.v3.VideoInsertResponse.Error\",\n        \"reason\": \"INVALID_REQUEST_METADATA\"\n      }\n    ],\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n"
+ "video_id": "7J1uRMX8hHE",
+ "url": "https://youtu.be/7J1uRMX8hHE",
+ "privacy": "private (scheduled)",
+ "publish_at": "2026-12-21T02:00:00Z",
+ "channel": "Nabi & Baekgu",
+ "thumbnail": "failed 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\": [\n      {\n        \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n        \"domain\": \"you"
 }
