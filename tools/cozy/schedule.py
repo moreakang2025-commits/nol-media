@@ -11,8 +11,11 @@ for line in open("cozy/schedule.txt"):
     line = line.strip()
     if not line or line.startswith("#"): continue
     vid, when = line.split()[:2]
-    cur = requests.get("https://www.googleapis.com/youtube/v3/videos", params={"part": "status", "id": vid},
-                       headers=hdr, timeout=30).json()["items"][0]["status"]
+    g = requests.get("https://www.googleapis.com/youtube/v3/videos", params={"part": "status,processingDetails", "id": vid},
+                     headers=hdr, timeout=30).json()
+    items = g.get("items", [])
+    print("lookup:", json.dumps(items[0] if items else g)[:600])
+    cur = items[0]["status"] if items else {}
     st = {"privacyStatus": "private", "selfDeclaredMadeForKids": False,
           "containsSyntheticMedia": cur.get("containsSyntheticMedia", True), "embeddable": True}
     if when == "public": st["privacyStatus"] = "public"
