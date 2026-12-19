@@ -1,0 +1,3 @@
+camp01b_idle cozy/img/camp01b_2.png
+camp01b_cat cozy/img/camp01b_2.png
+camp01b_dog cozy/img/camp01b_2.png
