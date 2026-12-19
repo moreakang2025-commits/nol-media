@@ -1,0 +1,18 @@
+[
+ {
+  "video": "7J1uRMX8hHE",
+  "request": "2026-12-20T02:00:00Z",
+  "ok": true,
+  "status": {
+   "uploadStatus": "rejected",
+   "rejectionReason": "length",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-20T02:00:00Z",
+   "license": "youtube",
+   "embeddable": true,
+   "publicStatsViewable": false,
+   "selfDeclaredMadeForKids": false,
+   "containsSyntheticMedia": true
+  }
+ }
+]
