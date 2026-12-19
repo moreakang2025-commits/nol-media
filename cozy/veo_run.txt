@@ -1,4 +1,4 @@
-camp02_idle_a cozy/img/camp02_4.png
-camp02_idle_b cozy/img/camp02_4.png
-camp02_cat cozy/img/camp02_4.png
-camp02_dog cozy/img/camp02_4.png
+hanok03_idle_a cozy/img/hanok03_3.png
+hanok03_idle_b cozy/img/hanok03_3.png
+hanok03_cat cozy/img/hanok03_3.png
+hanok03_dog cozy/img/hanok03_3.png
