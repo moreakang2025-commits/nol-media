@@ -18,6 +18,7 @@ def main(outdir, publish_at=None):
     body = {"snippet": {"title": meta["title"][:100], "description": meta["description"][:4900], "tags": meta["tags"],
                         "categoryId": "22", "defaultLanguage": "en", "defaultAudioLanguage": "zxx"},
             "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}}
+    publish_at = publish_at or meta.get("publish_at")
     if publish_at: body["status"]["publishAt"] = publish_at
     video = os.path.join(outdir, "video.mp4"); size = os.path.getsize(video)
     r = requests.post("https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
