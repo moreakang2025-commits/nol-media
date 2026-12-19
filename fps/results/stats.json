@@ -1,10 +1,10 @@
 {
- "collected": "2026-12-18T12:39:38Z",
+ "collected": "2026-12-19T11:58:54Z",
  "channel": {
-  "viewCount": "1101",
+  "viewCount": "1105",
   "subscriberCount": "10",
   "hiddenSubscriberCount": false,
-  "videoCount": "110"
+  "videoCount": "112"
  },
  "videos": [
   {
@@ -1397,7 +1397,7 @@
    "published": "2026-12-07T23:30:10Z",
    "privacy": "public",
    "seconds": 65,
-   "views": 6,
+   "views": 7,
    "likes": 0,
    "comments": 0,
    "like_rate": 0.0
@@ -1502,7 +1502,7 @@
    "published": "2026-12-10T17:30:03Z",
    "privacy": "public",
    "seconds": 72,
-   "views": 20,
+   "views": 21,
    "likes": 0,
    "comments": 0,
    "like_rate": 0.0
@@ -1682,7 +1682,7 @@
    "published": "2026-12-18T01:30:30Z",
    "privacy": "public",
    "seconds": 77,
-   "views": 2,
+   "views": 5,
    "likes": 0,
    "comments": 0,
    "like_rate": 0.0
@@ -1694,13 +1694,13 @@
    "theme": "K-call adaptation (warm/funny, premise + quoted comments)",
    "publish_at": "2026-12-18T17:30:00Z",
    "title": "Grandpa Scratched My Car... Then He Called Me",
-   "published": "2026-12-15T08:32:34Z",
-   "privacy": "private",
+   "published": "2026-12-18T17:30:13Z",
+   "privacy": "public",
    "seconds": 105,
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0,
-   "like_rate": null
+   "like_rate": 0.0
   },
   {
    "id": "jWdgfbMDsHU",
@@ -1709,13 +1709,13 @@
    "theme": "funny (news)",
    "publish_at": "2026-12-19T01:30:00Z",
    "title": "Little Boy Called 911 On His Dad For Running A Red Light",
-   "published": "2026-12-15T08:35:35Z",
-   "privacy": "private",
+   "published": "2026-12-19T01:30:19Z",
+   "privacy": "public",
    "seconds": 74,
-   "views": 0,
+   "views": 43,
    "likes": 0,
    "comments": 0,
-   "like_rate": null
+   "like_rate": 0.0
   },
   {
    "id": "5H3ow0vEKiQ",
@@ -1894,6 +1894,17 @@
      "subscribersGained": 0
     },
     {
+     "video": "0Q-C4pmxq0g",
+     "views": 29,
+     "estimatedMinutesWatched": 20,
+     "averageViewDuration": 56,
+     "averageViewPercentage": 53.59,
+     "likes": 2,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 2
+    },
+    {
      "video": "DKuUcvhEB4Y",
      "views": 22,
      "estimatedMinutesWatched": 125,
@@ -1914,17 +1925,6 @@
      "comments": 0,
      "shares": 0,
      "subscribersGained": 0
-    },
-    {
-     "video": "0Q-C4pmxq0g",
-     "views": 17,
-     "estimatedMinutesWatched": 12,
-     "averageViewDuration": 52,
-     "averageViewPercentage": 49.7,
-     "likes": 2,
-     "comments": 0,
-     "shares": 0,
-     "subscribersGained": 2
     },
     {
      "video": "AOtjuB-GV3k",
@@ -2136,6 +2136,28 @@
      "subscribersGained": 0
     },
     {
+     "video": "UZ_7AIMTmhE",
+     "views": 7,
+     "estimatedMinutesWatched": 3,
+     "averageViewDuration": 53,
+     "averageViewPercentage": 81.36,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "jhLx4SXHyNI",
+     "views": 7,
+     "estimatedMinutesWatched": 2,
+     "averageViewDuration": 45,
+     "averageViewPercentage": 67.42,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
      "video": "4DJCG3h71EQ",
      "views": 6,
      "estimatedMinutesWatched": 2,
@@ -2153,17 +2175,6 @@
      "averageViewDuration": 39,
      "averageViewPercentage": 60.43999999999999,
      "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "subscribersGained": 0
-    },
-    {
-     "video": "UZ_7AIMTmhE",
-     "views": 6,
-     "estimatedMinutesWatched": 3,
-     "averageViewDuration": 69,
-     "averageViewPercentage": 105.52,
-     "likes": 1,
      "comments": 0,
      "shares": 0,
      "subscribersGained": 0
@@ -2207,17 +2218,6 @@
      "estimatedMinutesWatched": 0,
      "averageViewDuration": 0,
      "averageViewPercentage": 0,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "subscribersGained": 0
-    },
-    {
-     "video": "jhLx4SXHyNI",
-     "views": 5,
-     "estimatedMinutesWatched": 2,
-     "averageViewDuration": 45,
-     "averageViewPercentage": 67.42,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -2511,6 +2511,17 @@
     },
     {
      "video": "F4mcyTN3KXs",
+     "views": 1,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 0,
+     "averageViewPercentage": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "G0nvYL69B9c",
      "views": 1,
      "estimatedMinutesWatched": 0,
      "averageViewDuration": 0,
@@ -2917,6 +2928,12 @@
      "views": 11,
      "estimatedMinutesWatched": 6,
      "subscribersGained": 1
+    },
+    {
+     "day": "2026-12-16",
+     "views": 16,
+     "estimatedMinutesWatched": 8,
+     "subscribersGained": 0
     }
    ]
   },
@@ -2934,8 +2951,8 @@
     },
     {
      "insightTrafficSourceType": "YT_SEARCH",
-     "views": 148,
-     "estimatedMinutesWatched": 21
+     "views": 154,
+     "estimatedMinutesWatched": 24
     },
     {
      "insightTrafficSourceType": "RELATED_VIDEO",
@@ -2954,8 +2971,8 @@
     },
     {
      "insightTrafficSourceType": "SHORTS",
-     "views": 1289,
-     "estimatedMinutesWatched": 226
+     "views": 1299,
+     "estimatedMinutesWatched": 232
     }
    ]
   },
@@ -2989,23 +3006,23 @@
    "rows": [
     {
      "deviceType": "DESKTOP",
-     "views": 146,
+     "views": 147,
      "estimatedMinutesWatched": 191
     },
     {
      "deviceType": "TV",
-     "views": 76,
-     "estimatedMinutesWatched": 202
+     "views": 79,
+     "estimatedMinutesWatched": 205
     },
     {
      "deviceType": "MOBILE",
-     "views": 1186,
-     "estimatedMinutesWatched": 499
+     "views": 1195,
+     "estimatedMinutesWatched": 502
     },
     {
      "deviceType": "TABLET",
-     "views": 207,
-     "estimatedMinutesWatched": 168
+     "views": 210,
+     "estimatedMinutesWatched": 171
     }
    ]
   },
