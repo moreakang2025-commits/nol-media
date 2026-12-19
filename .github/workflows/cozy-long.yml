@@ -73,8 +73,9 @@ jobs:
           J=${{ steps.job.outputs.job }}
           for i in $(seq 1 48); do
             git fetch -q origin main
-            if git ls-tree -r origin/main --name-only | grep -qx "cozy/hold/$J"; then echo "holding ($i)"; sleep 300; else echo "go"; break; fi
+            if git ls-tree -r origin/main --name-only | grep -qx "cozy/hold/$J"; then echo "holding ($i)"; sleep 300; else echo "go"; exit 0; fi
           done
+          echo "still on hold after 4 h -> not uploading (would be rejected)"; exit 1
       - name: Upload (private)
         if: steps.job.outputs.upload == 'true'
         env:
