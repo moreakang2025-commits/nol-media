@@ -1,0 +1,3 @@
+#aspect 16:9
+#ref cozy/img/camp02_4.png
+Ultra-wide cinematic banner background, photorealistic. A cozy rainy-night camp in a misty pine forest: a warm campfire glowing on the left side, a soft canvas tarp edge with dripping rain at the top, gentle rain falling through dark blue trees, a lantern glowing on the right side. In the lower right, small and cute, the same orange tabby cat and white Korean Jindo dog from the reference image sit together on a blanket. The whole middle band of the image is calm, dark and simple with soft bokeh and mist, leaving a large empty area in the center for a title. Warm orange light versus cool deep blue, peaceful sleepy mood. No text, no letters, no logos, no watermark.

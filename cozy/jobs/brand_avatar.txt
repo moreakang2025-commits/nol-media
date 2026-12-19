@@ -1,0 +1,3 @@
+#aspect 1:1
+#ref cozy/img/camp02_4.png
+Create a YouTube channel profile picture featuring the same two animals as in the reference image: a fluffy orange tabby cat and a white Korean Jindo dog. They are curled up asleep together on a soft wool blanket, the cat snuggled against the dog's chest, both eyes peacefully closed, cozy and adorable. Warm golden firelight glows softly on their fur from one side, the background is a smooth deep dark blue-black with a faint warm vignette, very simple and uncluttered so it reads clearly at tiny sizes. The two animals are centered and fill most of the square, nothing important near the corners (it will be cropped to a circle). Photorealistic, soft and painterly lighting, high detail fur. No text, no letters, no logos, no watermark.

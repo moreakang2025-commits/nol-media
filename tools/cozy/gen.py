@@ -14,17 +14,17 @@ ROOT = Path(__file__).resolve().parents[2]
 C = ROOT / "cozy"
 
 
-def call16x9(prompt):
+def call16x9(prompt, aspect="16:9", ref=None):
     orig = g.json.dumps
     def dumps(obj, *a, **k):  # patch aspect ratio only for this request body
         try:
-            obj["generationConfig"]["imageConfig"]["aspectRatio"] = "16:9"
+            obj["generationConfig"]["imageConfig"]["aspectRatio"] = aspect
         except Exception:
             pass
         return orig(obj, *a, **k)
     g.json.dumps = dumps
     try:
-        return g.call(prompt)
+        return g.call(prompt, ref)
     finally:
         g.json.dumps = orig
 
@@ -36,13 +36,19 @@ def main():
         if not line or line.startswith("#"):
             continue
         job, count = line.split()[0], int(line.split()[1])
-        prompt = (C / "jobs" / f"{job}.txt").read_text().strip()
+        raw = (C / "jobs" / f"{job}.txt").read_text().strip().splitlines()
+        aspect, ref = "16:9", None   # optional header lines: "#aspect 1:1", "#ref cozy/img/x.png"
+        while raw and raw[0].startswith("#"):
+            k, v = raw.pop(0)[1:].split(None, 1)
+            if k == "aspect": aspect = v.strip()
+            if k == "ref": ref = (ROOT / v.strip()).read_bytes()
+        prompt = "\n".join(raw).strip()
         for n in range(1, count + 1):
             out = C / "img" / f"{job}_{n}.png"
             if out.exists():
                 continue
             print(f"{job} #{n}")
-            out.write_bytes(call16x9(prompt))
+            out.write_bytes(call16x9(prompt, aspect, ref))
             time.sleep(2)
 
 
