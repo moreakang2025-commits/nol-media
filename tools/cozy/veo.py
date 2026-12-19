@@ -85,9 +85,9 @@ def generate(prompt, img_b64):
             if with_last:
                 inp.append({"type": "image", "data": img_b64, "mime_type": "image/png"})
                 text = ("Use the first image as the FIRST frame and the second image as the LAST frame. "
-                        "8-second video. " + prompt)
+                        "10-second video. " + prompt)
             else:
-                text = "Animate this image. 8-second video. " + prompt
+                text = "Animate this image. 10-second video. " + prompt
             inp.append({"type": "text", "text": text})
             body = {"model": model, "input": inp, "store": False, "background": False, "stream": False,
                     "response_format": {"type": "video", "aspect_ratio": "16:9", "resolution": "1080p"}}

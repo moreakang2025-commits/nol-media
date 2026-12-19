@@ -1,5 +1,4 @@
-camp01b_idle cozy/img/camp01b_2.png
-camp01b_cat cozy/img/camp01b_2.png
-camp01b_dog cozy/img/camp01b_2.png
-# retry 1797687531
-# omni 1797687658
+camp02_idle_a cozy/img/camp02_4.png
+camp02_idle_b cozy/img/camp02_4.png
+camp02_cat cozy/img/camp02_4.png
+camp02_dog cozy/img/camp02_4.png
