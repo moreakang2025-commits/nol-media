@@ -1,1 +1,1 @@
-camp02 false 0.05
+camp02 true
