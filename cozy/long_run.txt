@@ -1,1 +1,2 @@
 camp02 true
+# run 2026-12-20 01:10 KST (fixed metadata)
