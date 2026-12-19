@@ -35,18 +35,27 @@ def crop169(path):
 
 
 def list_veo():
+    names, plr, token = [], [], ""
     try:
-        ms = req(f"{BASE}/models?pageSize=200").get("models", [])
-        names = [m["name"].split("/")[-1] for m in ms if "veo" in m["name"]]
-        print("available veo models:", names)
-        return names
+        while True:
+            d = req(f"{BASE}/models?pageSize=1000" + (f"&pageToken={token}" if token else ""))
+            for m in d.get("models", []):
+                n = m["name"].split("/")[-1]; names.append(n)
+                if "predictLongRunning" in m.get("supportedGenerationMethods", []):
+                    plr.append(n)
+            token = d.get("nextPageToken", "")
+            if not token:
+                break
     except Exception as e:
-        print("list models failed:", e); return []
+        print("list models failed:", e)
+    print("ALL MODELS:", names)
+    print("LONG-RUNNING (video) MODELS:", plr)
+    return plr
 
 
 def generate(prompt, img_b64):
     avail = list_veo()
-    order = [m for m in MODELS if not avail or m in avail] + [m for m in avail if m not in MODELS]
+    order = [m for m in MODELS if m in avail] + [m for m in avail if m not in MODELS] if avail else MODELS
     last = None
     for model in order:
         for with_last in (True, False):
