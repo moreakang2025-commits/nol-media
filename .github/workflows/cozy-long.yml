@@ -19,7 +19,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 350
     steps:
       - name: Free disk space
         run: |
@@ -66,6 +66,15 @@ jobs:
           python3 tools/cozy/make_long.py cozy/long/${{ steps.job.outputs.job }}.json /tmp/out
           ls -la /tmp/out; df -h /
           rm -rf /tmp/out/work
+      - name: Wait for go signal (optional)
+        if: steps.job.outputs.upload == 'true'
+        run: |
+          # If cozy/hold/<job> exists, keep the finished build and wait (max ~4.5 h) until it is deleted.
+          J=${{ steps.job.outputs.job }}
+          for i in $(seq 1 48); do
+            git fetch -q origin main
+            if git ls-tree -r origin/main --name-only | grep -qx "cozy/hold/$J"; then echo "holding ($i)"; sleep 300; else echo "go"; break; fi
+          done
       - name: Upload (private)
         if: steps.job.outputs.upload == 'true'
         env:

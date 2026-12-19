@@ -14,7 +14,13 @@ def body_for(meta, publish_at=None):
                         "categoryId": "22", "defaultLanguage": "en"},
             "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}}
     publish_at = publish_at or meta.get("publish_at")
-    if publish_at: body["status"]["publishAt"] = publish_at
+    if publish_at:
+        import datetime as dt
+        when = dt.datetime.fromisoformat(publish_at.replace("Z", "+00:00"))
+        if when > dt.datetime.now(dt.timezone.utc) + dt.timedelta(minutes=20):
+            body["status"]["publishAt"] = publish_at
+        else:  # the slot has passed: go public right away instead of missing the day
+            body["status"]["privacyStatus"] = "public"
     return body
 
 def check(meta_path):
@@ -32,7 +38,7 @@ def main(outdir, publish_at=None):
     ch = requests.get("https://www.googleapis.com/youtube/v3/channels", params={"part": "snippet", "mine": "true"},
                       headers=hdr, timeout=30).json().get("items", [{}])[0]
     print("[upload] channel:", ch.get("id"), ch.get("snippet", {}).get("title"))
-    body = body_for(meta, publish_at); publish_at = body["status"].get("publishAt")
+    body = body_for(meta, publish_at); publish_at = body["status"].get("publishAt") or (None if body["status"]["privacyStatus"] != "public" else "now")
     video = os.path.join(outdir, "video.mp4"); size = os.path.getsize(video)
     r = requests.post("https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
                       headers={**hdr, "Content-Type": "application/json", "X-Upload-Content-Type": "video/mp4",
@@ -63,7 +69,7 @@ def main(outdir, publish_at=None):
                 tok = token(); hdr = {"Authorization": f"Bearer {tok}"}; f.seek(sent)
             else:
                 raise SystemExit(f"chunk failed {rr.status_code}: {rr.text[:400]}")
-    res = {"video_id": vid, "url": f"https://youtu.be/{vid}", "privacy": "private (scheduled)" if publish_at else "private", "publish_at": publish_at,
+    res = {"video_id": vid, "url": f"https://youtu.be/{vid}", "privacy": body["status"]["privacyStatus"] + (" (scheduled)" if body["status"].get("publishAt") else ""), "publish_at": publish_at,
            "channel": ch.get("snippet", {}).get("title")}
     thumb = os.path.join(outdir, "thumb.jpg")
     if os.path.exists(thumb):
@@ -71,6 +77,13 @@ def main(outdir, publish_at=None):
             t = requests.post(f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={vid}",
                               headers={**hdr, "Content-Type": "image/jpeg"}, data=f, timeout=120)
         res["thumbnail"] = "set" if t.ok else f"failed {t.status_code}: {t.text[:300]}"
+    import time
+    for _ in range(12):
+        time.sleep(20)
+        it = requests.get("https://www.googleapis.com/youtube/v3/videos", params={"part": "status", "id": vid}, headers=hdr, timeout=30).json().get("items", [])
+        if it:
+            res["upload_status"] = it[0]["status"].get("uploadStatus"); res["rejection"] = it[0]["status"].get("rejectionReason")
+            if res["upload_status"] != "uploaded": break
     print("[upload]", res); json.dump(res, open(os.path.join(outdir, "upload.json"), "w"), indent=1)
 
 if __name__ == "__main__":

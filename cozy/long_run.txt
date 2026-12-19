@@ -1,2 +1,2 @@
 camp02 true
-# run 2026-12-20 01:10 KST (fixed metadata)
+# rerun 2026-12-20 02:45 KST: build now, hold until channel verified
