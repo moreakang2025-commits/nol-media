@@ -5,24 +5,26 @@
   {
    "id": "camp02",
    "publish_kst": "2026-12-20",
-   "status": "scheduled",
+   "status": "published",
    "scene": "rainy-night camping under a tarp, campfire, cat & dog watching the fire",
    "audio": "lib/fire_campfire_forest.flac",
-   "video_id": "7J1uRMX8hHE",
+   "video_id": "v0_y8jjR0gI",
    "publish_at": "2026-12-20T02:00:00Z",
-   "note": "custom thumbnail 403 (channel needs intermediate features enabled)"
+   "note": "rejected uploads before phone verification: 7J1uRMX8hHE, zfW2iJkEESI",
+   "published": "2026-12-20 ~11:15 KST"
   },
   {
    "id": "hanok03",
    "publish_kst": "2026-12-21",
-   "status": "building",
+   "status": "scheduled",
    "scene": "Korean hanok house, rain falling from the tiled eaves (cheoma), Nabi and Baekgu lying together on the wooden maru porch listening to the rain, courtyard with jangdok jars and puddles, soft grey-green daylight or early evening",
    "audio": "lib/rain_tile_roof_soft.flac",
    "image": "cozy/img/hanok03e_2.png",
    "note": "12/20 대표님: slightly darker early evening -> hanok03e (afternoon version hanok03 dropped, its held build exits without upload)",
    "publish_at": "2026-12-21T02:00:00Z",
    "qa": "evening clips ok: 0 frozen, pops smoothed, animal-area jump 5.6, dog colour checked (white)",
-   "long_job": "hanok03e"
+   "long_job": "hanok03e",
+   "video_id": "1mS4uFLrdXg"
   },
   {
    "id": "cabin04",

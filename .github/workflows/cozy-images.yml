@@ -33,5 +33,5 @@ jobs:
           git add cozy
           if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
           git commit -m "cozy: new images $(date -u +%F)"
-          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git pull --rebase -X theirs origin "${GITHUB_REF_NAME}"
           git push

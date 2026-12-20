@@ -96,4 +96,4 @@ jobs:
           git add cozy/results
           git diff --cached --quiet && exit 0
           git commit -m "cozy: long result $J"
-          git pull --rebase origin "${GITHUB_REF_NAME}"; git push
+          git pull --rebase -X theirs origin "${GITHUB_REF_NAME}"; git push
