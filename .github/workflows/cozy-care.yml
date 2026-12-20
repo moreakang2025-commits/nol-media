@@ -1,0 +1,26 @@
+name: Cozy channel care
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ["cozy/care.txt"]
+permissions:
+  contents: write
+jobs:
+  care:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q requests
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN_COZY }}
+        run: cd tools/cozy && python3 channel_care.py
+      - run: |
+          git config user.name "cozy-bot"; git config user.email "cozy-bot@users.noreply.github.com"
+          git add cozy/results; git diff --cached --quiet && exit 0
+          git commit -m "cozy: care result"; git pull --rebase -X theirs origin "${GITHUB_REF_NAME}"; git push
