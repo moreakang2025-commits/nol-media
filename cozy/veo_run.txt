@@ -1,4 +1,1 @@
-cabin04_idle_a cozy/img/cabin04_4.png
-cabin04_idle_b cozy/img/cabin04_4.png
-cabin04_cat cozy/img/cabin04_4.png
-cabin04_dog cozy/img/cabin04_4.png
+cabin04_dog2 cozy/img/cabin04_4.png
