@@ -1,10 +1,10 @@
 {
- "video_id": "zfW2iJkEESI",
- "url": "https://youtu.be/zfW2iJkEESI",
- "privacy": "private (scheduled)",
- "publish_at": "2026-12-20T02:00:00Z",
+ "video_id": "v0_y8jjR0gI",
+ "url": "https://youtu.be/v0_y8jjR0gI",
+ "privacy": "public",
+ "publish_at": "now",
  "channel": "Nabi & Baekgu",
- "thumbnail": "failed 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\": [\n      {\n        \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n        \"domain\": \"you",
+ "thumbnail": "set",
  "upload_status": "uploaded",
  "rejection": null
 }
