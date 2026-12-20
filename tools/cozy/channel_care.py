@@ -56,17 +56,20 @@ def main():
         pc = requests.post(API + "commentThreads", params={"part": "snippet"}, headers=H, timeout=30,
                            json={"snippet": {"videoId": vid, "topLevelComment": {"snippet": {"textOriginal": txt}}}})
         posted.append([e["id"], pc.status_code, pc.json().get("id") if pc.ok else pc.text[:200]])
+        if pc.ok: e["first_comment_id"] = pc.json().get("id")
     res["first_comments"] = posted
+    if posted: json.dump(q, open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../cozy/queue.json"), "w"), indent=1, ensure_ascii=False)
     # replies queued by the daily session: cozy/replies.json [{"thread": id, "text": "..."}], each sent once
     rp = os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../cozy/replies.json")
     if os.path.exists(rp):
-        sent = []
-        for r_ in json.load(open(rp)):
+        sent = []; _rl = json.load(open(rp))
+        for r_ in _rl:
             if r_.get("sent"): continue
             a = requests.post(API + "comments", params={"part": "snippet"}, headers=H, timeout=30,
                               json={"snippet": {"parentId": r_["thread"], "textOriginal": r_["text"]}})
             r_["sent"] = a.ok; sent.append([r_["thread"], a.status_code])
         res["replies_sent"] = sent
+        json.dump(_rl, open(rp, "w"), indent=1, ensure_ascii=False)
     c = requests.get(API + "commentThreads", params={"part": "snippet", "allThreadsRelatedToChannelId": "UCVuzq3H_ns0zGD0fWOAaIUg", "maxResults": 50, "order": "time"}, headers=H, timeout=30)
     if c.ok:
         res["comments"] = [{"thread": t["id"], "video": t["snippet"].get("videoId"), "text": t["snippet"]["topLevelComment"]["snippet"]["textOriginal"][:300],
