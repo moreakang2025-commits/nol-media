@@ -1,0 +1,61 @@
+{
+ "clips_dir": "cozy/vid",
+ "idle": [
+  "hanok03e_idle_a",
+  "hanok03e_idle_b"
+ ],
+ "actions": [
+  [
+   "hanok03e_cat",
+   90
+  ],
+  [
+   "hanok03e_dog",
+   210
+  ]
+ ],
+ "roi": [
+  0.1,
+  0.6,
+  0.44,
+  0.95
+ ],
+ "audio": "cozy/audio/lib/rain_tile_roof_soft.flac",
+ "image": "cozy/img/hanok03e_2.png",
+ "master_minutes": 5,
+ "hours": 8,
+ "crf": 28,
+ "publish_at": "2026-12-21T02:00:00Z",
+ "meta": {
+  "title": "Rainy Evening at a Korean Hanok with a Cat & Dog 🌧️ 8 Hours Soft Rain on Roof Tiles for Sleep",
+  "description": "Rest on the wooden porch of a quiet Korean hanok house as a rainy day turns into a soft blue evening. Warm light glows through the paper doors while a gentle rain falls. Water drips softly from the curved tiled eaves, the courtyard jars glisten in the mist, and Nabi the little orange tabby cat and Baekgu the white Jindo dog are curled up together on a cushion, listening to the rain with you. Once in a while one of them lifts a sleepy head, then settles back down.\n\n🌧️ What you'll hear: 8 hours of soft, steady rain on traditional roof tiles. No music, no talking, no thunder, no sudden loud sounds.\n\n🌙 Play it for:\n• falling asleep and sleeping through the night\n• studying, reading or deep focus\n• relaxing, meditation or quiet time at home\n\nLet the rain slow everything down. 💛\n\nSubscribe for a new cozy ambience every day, and tell us in the comments where Nabi & Baekgu should go next.\n\nℹ️ The scene and animation were created with AI tools. The rain sound is a real field recording (\"Soft rain on a tile roof\" by richwise, Freesound, CC0), arranged and looped by us.\n\n#rainsounds #sleepsounds #cozyambience",
+  "tags": [
+   "rain sounds",
+   "rain on roof",
+   "gentle rain",
+   "soft rain",
+   "rain sounds for sleeping",
+   "rainy evening",
+   "korean hanok",
+   "hanok rain",
+   "rainy day ambience",
+   "cozy ambience",
+   "cat and dog",
+   "sleeping cat",
+   "cozy cat",
+   "white jindo",
+   "orange tabby cat",
+   "sleep sounds",
+   "8 hours",
+   "relaxing sounds",
+   "nature sounds",
+   "white noise",
+   "asmr ambience",
+   "study ambience",
+   "deep sleep",
+   "korean traditional house",
+   "rain on tiles",
+   "nabi and baekgu"
+  ]
+ }
+}
