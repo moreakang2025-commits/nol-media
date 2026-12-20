@@ -24,13 +24,21 @@ def body_for(meta, publish_at=None):
     return body
 
 def check(meta_path):
-    """Validate metadata BEFORE a long build: open a resumable session (no video is created)."""
-    meta = json.load(open(meta_path)); tok = token(); hdr = {"Authorization": f"Bearer {tok}"}
-    r = requests.post("https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
-                      headers={**hdr, "Content-Type": "application/json", "X-Upload-Content-Type": "video/mp4",
-                               "X-Upload-Content-Length": "1000000"}, data=json.dumps(body_for(meta)), timeout=60)
-    print("[check]", r.status_code, r.text[:400] if not r.ok else "metadata accepted")
-    if not r.ok: sys.exit(1)
+    """Validate metadata BEFORE a long build, locally + a token test.
+    (Opening a resumable session creates an empty 'pending' video in Studio, so we no longer do that.)"""
+    meta = json.load(open(meta_path)); b = body_for(meta); sn = b["snippet"]; errs = []
+    if not 1 <= len(sn.get("title", "")) <= 100: errs.append(f"title length {len(sn.get('title',''))}")
+    for k in ("title", "description"):
+        if "<" in sn.get(k, "") or ">" in sn.get(k, ""): errs.append(f"{k} has < or >")
+    if len(sn.get("description", "").encode()) > 5000: errs.append("description > 5000 bytes")
+    if sum(len(t) + (2 if " " in t else 0) + 1 for t in sn.get("tags", [])) > 500: errs.append("tags > 500 chars")
+    if "defaultAudioLanguage" in sn: errs.append("defaultAudioLanguage not allowed")
+    tok = token()
+    ch = requests.get("https://www.googleapis.com/youtube/v3/channels", params={"part": "id", "mine": "true"},
+                      headers={"Authorization": f"Bearer {tok}"}, timeout=30)
+    if not ch.ok or not ch.json().get("items"): errs.append(f"token/channel check {ch.status_code}")
+    print("[check]", "metadata accepted" if not errs else errs)
+    if errs: sys.exit(1)
 
 def main(outdir, publish_at=None):
     meta = json.load(open(os.path.join(outdir, "meta.json")))
