@@ -29,9 +29,13 @@
   {
    "id": "cabin04",
    "publish_kst": "2026-12-22",
-   "status": "idea",
-   "scene": "snowy winter night, inside a wooden cabin by a crackling fireplace, Nabi and Baekgu curled up on a rug, snow falling softly outside the window",
-   "audio": "fireplace (lib/fire_* or new soft fireplace loop)"
+   "status": "next",
+   "scene": "Christmas winter night inside a cozy wooden log cabin. A stone fireplace with a gently burning log fire is the focus. A big window beside it shows snow softly falling over a pine forest. A decorated Christmas tree with warm fairy lights in the corner, garland and stockings on the mantel, warm amber light, deep cozy atmosphere. Nabi (orange tabby cat) wears a small red Santa hat and Baekgu (white Korean Jindo dog) wears a red-and-white knitted Christmas sweater; they lie together on a soft rug in front of the fireplace, small in frame.",
+   "audio": "SOFT indoor fireplace loop from Freesound 501417 (visionear, CC0, indoor living-room fireplace) -> lib/fireplace_cabin_soft.flac; tame loud pops, no harsh crackle",
+   "owner_idea": true,
+   "motion": "fire flickers gently, snow falls slowly outside the window, tree lights twinkle softly; cat action: slow blink + ear twitch, dog action: lifts head and settles back",
+   "title_hint": "Cozy Christmas Cabin with a Cat & Dog 🎄 8 Hours Crackling Fireplace & Falling Snow for Sleep, Relax & Study",
+   "note": "대표님 아이디어 12/20: 오두막 벽난로 + 큰 창밖 눈 + 크리스마스 트리, 나비·백구 산타모자/옷, 벽난로 ASMR"
   },
   {
    "id": "bedroom05",
