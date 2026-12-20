@@ -43,3 +43,15 @@ Channel: Nabi & Baekgu (@NabiAndBaekgu, UCVuzq3H_ns0zGD0fWOAaIUg). English, glob
 ## Title formula (from top channels)
 [cozy place + weather] with a Cat & Dog + [emoji] + [8 Hours] + [sound] + "for Sleep, Relax & Study". ≤100 chars.
 Description: scene → what you'll hear (no music/talking/sudden sounds) → uses → subscribe line → AI disclosure + CC0 credit → 3 hashtags.
+
+## Monetization readiness — show real care (owner's rule, 12/20)
+YouTube YPP reviewers look at the whole channel for "inauthentic / repetitive" content. Every episode must look hand-made and cared for:
+1. **Every episode clearly different**: new place or season or time of day or sound; never reuse an image or clip from another episode; never two similar scenes in a row.
+2. **Description written fresh each time** (not a template swap): 2–3 sentences of the scene's own little story (what Nabi and Baekgu are doing, the season, the light), what you hear and why we chose this recording, then uses, CC0 credit, AI disclosure. Add a timestamp line "Gentle cat moment ~1:30 · Baekgu ~3:30 (repeats every 5 min)".
+3. **Playlists**: set "playlists" on each episode in queue.json (titles in tools/cozy/channel_care.py) — or leave empty to auto-match by keywords.
+4. **First comment**: write a warm, personal "first_comment" for each episode in queue.json (thank viewers, one line on how we made it, ask what place they'd like next). No links, no begging for subs.
+5. **Channel care run** after each upload and each day: put a new line in cozy/care.txt → workflow "Cozy channel care" (adds playlists, posts first comments on published episodes, lists viewer comments in cozy/results/care_last.json).
+6. **Reply to viewers**: read care_last.json comments; for real comments write short, kind, specific replies into cozy/replies.json (`[{"thread": id, "text": "..."}]`), then run care again. Never reply to spam; never argue.
+7. **Use viewer requests** as ideas in queue.json (note "viewer request" and thank them in that episode's first comment).
+8. Keep a short production note per episode in queue.json (what was fixed in QA) — evidence of care.
+9. Weekly (Sundays): check the channel page looks complete (banner, profile, description, playlists, sections).
