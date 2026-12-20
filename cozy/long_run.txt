@@ -1,1 +1,2 @@
-hanok03 true
+camp02 true
+# rerun 2026-12-20 10:05 KST after channel phone verification -> public immediately

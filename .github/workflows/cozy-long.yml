@@ -13,7 +13,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: cozy-long
+  group: cozy-long-${{ github.run_id }}
   cancel-in-progress: false
 
 jobs:
