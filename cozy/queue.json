@@ -76,6 +76,22 @@
    "status": "idea",
    "scene": "small beach cottage porch at dusk, gentle waves, Nabi and Baekgu on a blanket",
    "audio": "soft ocean waves loop (make from library)"
+  },
+  {
+   "id": "attic10",
+   "publish_kst": "2026-12-28",
+   "status": "idea",
+   "scene": "cozy attic reading nook under a slanted wooden roof, gentle rain on a skylight window, warm lamp, knitted blankets and books, Nabi and Baekgu curled on a window cushion",
+   "audio": "lib/rain_forest_night_light.flac (or a soft rain-on-window loop)",
+   "research": "12/21: rain-on-window bedrooms/attics are a staple of Rainy Bedroom / Calmed By Nature"
+  },
+  {
+   "id": "aframe11",
+   "publish_kst": "2026-12-29",
+   "status": "idea",
+   "scene": "glass A-frame cabin in a snowy pine forest at blue hour, snow falling slowly past huge windows, small wood stove glowing, Nabi and Baekgu on a sheepskin by the stove",
+   "audio": "lib/fireplace_cabin_soft.flac at low level (no howling wind)",
+   "research": "12/21: 'snow falling in the forest 8 hours' and 'cozy cabin winter night' titles are evergreen winter performers"
   }
  ]
 }
