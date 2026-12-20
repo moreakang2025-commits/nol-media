@@ -16,6 +16,9 @@ cv2.ellipse(mask, (int(cx), int(cy)), (int(rx), int(ry)), 0, 0, 360, 1.0, -1)
 mask = cv2.GaussianBlur(mask, (0, 0), min(rx, ry) * 0.25)[..., None]
 WEIGHTS = np.array([1, 2, 3, 4, 3, 2, 1], np.float32); WEIGHTS /= WEIGHTS.sum()
 R = len(WEIGHTS) // 2
+SIG = 30.0
+BX0, BX1 = max(0, int((x0 - (x1 - x0) * 0.1) * W)), min(W, int((x1 + (x1 - x0) * 0.1) * W) + 1)
+BY0, BY1 = max(0, int((y0 - (y1 - y0) * 0.1) * H)), min(H, int((y1 + (y1 - y0) * 0.1) * H) + 1)
 dec = subprocess.Popen(['ffmpeg', '-loglevel', 'error', '-i', src, '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-'],
                        stdout=subprocess.PIPE)
 enc = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}',
@@ -28,9 +31,18 @@ def read():
     return np.frombuffer(b, np.uint8).reshape(H, W, 3) if len(b) == n else None
 def emit(i):
     frames = [buf[min(max(i + k, 0), len(buf) - 1)] for k in range(-R, R + 1)]
-    avg = sum(w * f.astype(np.float32) for w, f in zip(WEIGHTS, frames))
-    cur = buf[i].astype(np.float32)
-    enc.stdin.write(np.clip(cur * (1 - mask) + avg * mask, 0, 255).astype(np.uint8).tobytes())
+    # motion-aware: neighbours only count where they look like the current frame (fur flicker),
+    # so real head/ear movement stays sharp instead of ghosting (12/21 fix)
+    out = buf[i].copy()
+    cur = buf[i][BY0:BY1, BX0:BX1].astype(np.float32)
+    acc = np.zeros_like(cur); wsum = np.zeros(cur.shape[:2] + (1,), np.float32)
+    for w, f in zip(WEIGHTS, frames):
+        f = f[BY0:BY1, BX0:BX1].astype(np.float32)
+        wk = w * np.exp(-(np.abs(f - cur).mean(2, keepdims=True) / SIG) ** 2)
+        acc += wk * f; wsum += wk
+    m = mask[BY0:BY1, BX0:BX1]
+    out[BY0:BY1, BX0:BX1] = np.clip(cur * (1 - m) + acc / wsum * m, 0, 255).astype(np.uint8)
+    enc.stdin.write(out.tobytes())
 # sliding window: keep 2R+1 frames
 idx = 0; done = False
 while True:

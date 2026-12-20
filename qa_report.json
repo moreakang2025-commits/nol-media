@@ -1,0 +1,17 @@
+{
+ "/tmp/claude-0/-home-claude-nol-media/187c95dd-7280-55b9-bbc9-eaf2719f82de/scratchpad/fp.wav": {
+  "LUFS": -24.0,
+  "truePeak_dB": -7.5,
+  "loudness_wobble_LU": 0.38042071710597425,
+  "hiss_%>8k": 0.64,
+  "centroid_Hz": 485,
+  "tonal_peaks": 0,
+  "harsh_clicks_per_min": 614.8,
+  "clipped_samples": 0,
+  "dc_offset": 1e-05,
+  "stereo_corr": 0.85,
+  "seam_sample_jump_pctile": 13.3,
+  "seam_env_jump_pctile": 78.0,
+  "FAIL": []
+ }
+}

@@ -27,12 +27,17 @@
    "qa": "evening clips ok: 0 frozen, pops smoothed, animal-area jump 5.6, dog colour checked (white)",
    "long_job": "hanok03e",
    "video_id": "1mS4uFLrdXg",
-   "qa_status_check": "12/21 03:30 KST: processed, publishAt 2026-12-21T02:00:00Z confirmed"
+   "qa_status_check": "12/21 03:30 KST: processed, publishAt 2026-12-21T02:00:00Z confirmed",
+   "first_comment": "Thank you for resting on the hanok porch with Nabi and Baekgu this evening 🌧️🐾 We chose a quiet recording of rain on real roof tiles and kept only its softest, steadiest stretch so it can play all night. Have you ever heard rain on a Korean tiled roof? Tell us where you're listening from 💛",
+   "playlists": [
+    "Rain Sounds with Nabi & Baekgu",
+    "Korean & Asian Cozy Places"
+   ]
   },
   {
    "id": "cabin04",
    "publish_kst": "2026-12-22",
-   "status": "clips",
+   "status": "building",
    "scene": "Christmas winter night inside a cozy wooden log cabin. A stone fireplace with a gently burning log fire is the focus. A big window beside it shows snow softly falling over a pine forest. A decorated Christmas tree with warm fairy lights in the corner, garland and stockings on the mantel, warm amber light, deep cozy atmosphere. Nabi (orange tabby cat) wears a small red Santa hat and Baekgu (white Korean Jindo dog) wears a red-and-white knitted Christmas sweater; they lie together on a soft rug in front of the fireplace, small in frame.",
    "audio": "lib/fireplace_cabin_soft.flac",
    "owner_idea": true,
@@ -40,7 +45,15 @@
    "title_hint": "Cozy Christmas Cabin with a Cat & Dog 🎄 8 Hours Crackling Fireplace & Falling Snow for Sleep, Relax & Study",
    "note": "대표님 아이디어 12/20: 오두막 벽난로 + 큰 창밖 눈 + 크리스마스 트리, 나비·백구 산타모자/옷, 벽난로 ASMR | 12/21 image: cabin04_4 picked (fire centered, both animals small, hat+sweater correct, white dog)",
    "audio_credit": "\"Aachen_Burning Fireplace Crackling Fire Sounds\" by visionear (Freesound 501417, CC0) — softened: lowpass 7.5k, pops compressed/limited, -24 LUFS",
-   "image": "cozy/img/cabin04_4.png"
+   "image": "cozy/img/cabin04_4.png",
+   "long_job": "cabin04",
+   "publish_at": "2026-12-22T02:00:00Z",
+   "playlists": [
+    "Fireplace & Campfire with Nabi & Baekgu",
+    "Winter & Christmas Cozy Ambience"
+   ],
+   "qa": "clips: 0 frozen, chunk pops smoothed (2-3 per clip), cat/dog identity + hat/sweater stable, dog stays white. Dog clip v1 lifted head too fast (ghosting after smoothing) -> regenerated dog2 (slower). smooth_roi.py made motion-aware (SIG 30): animal-area jump 8.5->5.2, no ghosting on head movement. Audio fireplace_cabin_soft: -24 LUFS, TP -7.5 dB, wobble 0.38 LU, FAIL none.",
+   "first_comment": "Merry Christmas from Nabi and Baekgu 🎄🐾 We dreamed up this one for the holidays: a little log cabin, a soft fire, snow at the window, and our two friends in their holiday best. We softened the louder fire pops by hand so nothing wakes you. Where are you spending this winter night, and where should Nabi and Baekgu go next? ❄️"
   },
   {
    "id": "bedroom05",
