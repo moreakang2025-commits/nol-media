@@ -1,4 +1,4 @@
-hanok03e_idle_a cozy/img/hanok03e_2.png
-hanok03e_idle_b cozy/img/hanok03e_2.png
-hanok03e_cat cozy/img/hanok03e_2.png
-hanok03e_dog cozy/img/hanok03e_2.png
+cabin04_idle_a cozy/img/cabin04_4.png
+cabin04_idle_b cozy/img/cabin04_4.png
+cabin04_cat cozy/img/cabin04_4.png
+cabin04_dog cozy/img/cabin04_4.png
