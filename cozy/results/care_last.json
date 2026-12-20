@@ -1,0 +1,53 @@
+{
+ "scopes": [
+  "https://www.googleapis.com/auth/youtube.force-ssl",
+  "https://www.googleapis.com/auth/youtube.upload"
+ ],
+ "created": [
+  [
+   "Rain Sounds with Nabi & Baekgu",
+   200
+  ],
+  [
+   "Fireplace & Campfire with Nabi & Baekgu",
+   200
+  ],
+  [
+   "Winter & Christmas Cozy Ambience",
+   200
+  ],
+  [
+   "Korean & Asian Cozy Places",
+   200
+  ]
+ ],
+ "playlists": {
+  "Rain Sounds with Nabi & Baekgu": "PLXsHvCNVyCMU",
+  "Fireplace & Campfire with Nabi & Baekgu": "PLNdwtSt0cMUg",
+  "Winter & Christmas Cozy Ambience": "PLU9MTbPAYFEQ",
+  "Korean & Asian Cozy Places": "PLEx2C0RhBkUE"
+ },
+ "added": [
+  [
+   "camp02",
+   "Rain Sounds with Nabi & Baekgu",
+   200
+  ],
+  [
+   "camp02",
+   "Fireplace & Campfire with Nabi & Baekgu",
+   200
+  ],
+  [
+   "hanok03",
+   "Rain Sounds with Nabi & Baekgu",
+   200
+  ],
+  [
+   "hanok03",
+   "Korean & Asian Cozy Places",
+   200
+  ]
+ ],
+ "comments": []
+}
