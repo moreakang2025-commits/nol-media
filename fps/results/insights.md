@@ -1,17 +1,17 @@
-# Front Porch Stories — insights (2026-12-19 11:58 UTC)
-Channel: 10 subscribers, 1105 total views. Public FPS videos analysed: 112.
+# Front Porch Stories — insights (2026-12-20 12:08 UTC)
+Channel: 10 subscribers, 1162 total views. Public FPS videos analysed: 114.
 Analytics API (watch time, retention, audience, traffic): ON
 
 ### Long-form vs Shorts
 | group | n | views | views/day | views@48h avg | likes | like rate |
 |---|---|---|---|---|---|---|
-| Shorts | 94 | 994 | 1.6 | 9.5 | 11 | 1.1% |
+| Shorts | 96 | 1036 | 1.3 | 9.4 | 11 | 1.1% |
 | long-form | 18 | 158 | 0.2 | 5.9 | 8 | 5.1% |
 
 ### Short role (which part of the story)
 | group | n | views | views/day | views@48h avg | likes | like rate |
 |---|---|---|---|---|---|---|
-| Real Story call Short | 20 | 162 | 6.1 | 6.6 | 2 | 1.2% |
+| Real Story call Short | 22 | 204 | 4.2 | 6.7 | 2 | 1.0% |
 | s1 insult | 18 | 453 | 1.0 | 23.1 | 7 | 1.5% |
 | standalone Short | 10 | 56 | 0.4 | 3.5 | 1 | 1.8% |
 | s4 payoff | 17 | 205 | 0.3 | 12.3 | 1 | 0.5% |
@@ -21,9 +21,9 @@ Analytics API (watch time, retention, audience, traffic): ON
 ### Shorts publish time (ET)
 | group | n | views | views/day | views@48h avg | likes | like rate |
 |---|---|---|---|---|---|---|
-| 20:30 ET | 28 | 436 | 4.5 | 14.8 | 4 | 0.9% |
+| 20:30 ET | 29 | 468 | 3.2 | 14.7 | 4 | 0.9% |
+| 12:30 ET | 27 | 221 | 0.6 | 7.5 | 4 | 1.8% |
 | 18:30 ET | 25 | 311 | 0.5 | 10.2 | 3 | 1.0% |
-| 12:30 ET | 26 | 211 | 0.4 | 7.6 | 4 | 1.9% |
 | 15:30 ET | 15 | 36 | 0.1 | 2.1 | 0 | 0.0% |
 
 ### Theme lane (long-form)
@@ -39,43 +39,44 @@ Analytics API (watch time, retention, audience, traffic): ON
 ### Theme lane (Shorts)
 | group | n | views | views/day | views@48h avg | likes | like rate |
 |---|---|---|---|---|---|---|
-| funny (news) | 6 | 105 | 18.6 | 14.0 | 2 | 1.9% |
-| funny | 1 | 14 | 1.9 | 14.0 | 0 | 0.0% |
-| tense/moving | 1 | 15 | 1.6 | 15.0 | 0 | 0.0% |
-| K-call adaptation (warm/funny, premise + quoted comments) | 1 | 1 | 1.3 | nan | 0 | 0.0% |
+| funny (news) | 7 | 137 | 11.4 | 13.2 | 2 | 1.5% |
+| K-call adaptation (warm/funny, premise + quoted comments) | 1 | 5 | 2.8 | 5.0 | 0 | 0.0% |
+| tense (K-call adaptation, premise + quoted comments) | 1 | 2 | 2.6 | nan | 0 | 0.0% |
+| funny | 1 | 14 | 1.7 | 14.0 | 0 | 0.0% |
+| funny (K-call adaptation, premise + quoted comments) | 1 | 4 | 1.4 | 0.0 | 0 | 0.0% |
+| tense/moving | 1 | 15 | 1.4 | 15.0 | 0 | 0.0% |
 | C | 14 | 282 | 0.9 | 19.9 | 2 | 0.7% |
-| funny (K-call adaptation) | 3 | 14 | 0.8 | 4.7 | 0 | 0.0% |
-| funny (K-call adaptation, premise only) | 1 | 2 | 0.7 | 2.0 | 0 | 0.0% |
+| funny (K-call adaptation) | 3 | 14 | 0.7 | 4.7 | 0 | 0.0% |
+| funny (K-call adaptation, premise only) | 1 | 2 | 0.5 | 2.0 | 0 | 0.0% |
 | A | 24 | 371 | 0.5 | 13.3 | 2 | 0.5% |
 | B | 11 | 130 | 0.5 | 11.1 | 5 | 3.8% |
-| 일단스피커폰 idea (funny) | 1 | 2 | 0.4 | 2.0 | 0 | 0.0% |
+| 일단스피커폰 idea (funny) | 1 | 2 | 0.3 | 2.0 | 0 | 0.0% |
 | tense/moving (news) | 3 | 7 | 0.3 | 2.3 | 0 | 0.0% |
 | scary | 1 | 2 | 0.2 | 2.0 | 0 | 0.0% |
 | F | 8 | 25 | 0.1 | 1.2 | 0 | 0.0% |
 | E | 8 | 19 | 0.1 | 1.9 | 0 | 0.0% |
 | D | 9 | 5 | 0.0 | 0.4 | 0 | 0.0% |
 | tense (K-call adaptation) | 1 | 0 | 0.0 | 0.0 | 0 | 0.0% |
-| funny (K-call adaptation, premise + quoted comments) | 1 | 0 | 0.0 | 0.0 | 0 | 0.0% |
 
 ### Weekday (all)
 | group | n | views | views/day | views@48h avg | likes | like rate |
 |---|---|---|---|---|---|---|
-| Fri | 15 | 349 | 7.4 | 23.0 | 6 | 1.7% |
-| Thu | 15 | 207 | 0.7 | 12.1 | 3 | 1.4% |
-| Mon | 14 | 75 | 0.7 | 4.6 | 2 | 2.7% |
-| Sat | 15 | 94 | 0.5 | 5.9 | 0 | 0.0% |
-| Tue | 22 | 285 | 0.5 | 10.5 | 4 | 1.4% |
-| Wed | 17 | 117 | 0.4 | 5.5 | 3 | 2.6% |
+| Fri | 15 | 368 | 3.6 | 21.7 | 6 | 1.6% |
+| Sat | 17 | 108 | 2.1 | 5.9 | 0 | 0.0% |
+| Thu | 15 | 216 | 0.9 | 11.9 | 3 | 1.4% |
+| Mon | 14 | 75 | 0.6 | 4.6 | 2 | 2.7% |
+| Tue | 22 | 285 | 0.4 | 10.5 | 4 | 1.4% |
+| Wed | 17 | 117 | 0.3 | 5.5 | 3 | 2.6% |
 | Sun | 14 | 25 | 0.1 | 1.7 | 1 | 4.0% |
 
 ### Top 5 videos by views/day
 | ep | kind | slot | views | views/day | likes | title |
 |---|---|---|---|---|---|---|
-| rs020_dad_red_light_911 | rsrs | 20:30 ET | 43 | 98.5 | 0 | Little Boy Called 911 On His Dad For Running A Red Light |
-| rs012_ice_cream_911 | rsrs | 20:30 ET | 30 | 6.8 | 2 | 4-Year-Old Calls 911: "Come And Get My Mommy" |
-| ep11 | s1 | 18:30 ET | 182 | 6.4 | 2 | My Niece Said Fire The Homeless Kid Or Else #Shorts |
-| ep17 | s1 | 20:30 ET | 56 | 4.2 | 0 | My Son Said The Homeless Kid Is Casing My House #Shorts |
-| rs018_emergency_doughnuts | rsrs | 20:30 ET | 5 | 3.5 | 0 | Toddler Called 911 For "Emergency Doughnuts" |
+| rs020_dad_red_light_911 | rsrs | 20:30 ET | 58 | 40.2 | 0 | Little Boy Called 911 On His Dad For Running A Red Light |
+| rs022_cool_toys | rsrs | 20:30 ET | 12 | 27.1 | 0 | Little Boy Called The Police To Show Them His Toys |
+| ep11 | s1 | 18:30 ET | 182 | 6.2 | 2 | My Niece Said Fire The Homeless Kid Or Else #Shorts |
+| rs012_ice_cream_911 | rsrs | 20:30 ET | 30 | 5.5 | 2 | 4-Year-Old Calls 911: "Come And Get My Mommy" |
+| rs018_emergency_doughnuts | rsrs | 20:30 ET | 10 | 4.1 | 0 | Toddler Called 911 For "Emergency Doughnuts" |
 
 ### Watch time (Analytics API)
 | video | views | avg view % | avg seconds | subs gained |
@@ -90,7 +91,7 @@ Analytics API (watch time, retention, audience, traffic): ON
 | VX6om1hMY_0 | 42 | 36% | 13 | 1 |
 | hAG4V8CPWJ8 | 34 | 42% | 793 | 1 |
 | njImyvMpDCE | 34 | 29% | 14 | 0 |
-| 0Q-C4pmxq0g | 29 | 54% | 56 | 2 |
+| 0Q-C4pmxq0g | 30 | 54% | 56 | 2 |
 | DKuUcvhEB4Y | 22 | 48% | 377 | 0 |
 | gpaUTcyfB38 | 20 | 30% | 21 | 0 |
 | AOtjuB-GV3k | 17 | 42% | 24 | 0 |
@@ -111,7 +112,7 @@ Analytics API (watch time, retention, audience, traffic): ON
 },
 {
 "insightTrafficSourceType": "YT_SEARCH",
-"views": 154,
+"views": 155,
 "estimatedMinutesWatched": 24
 },
 {
@@ -126,12 +127,12 @@ Analytics API (watch time, retention, audience, traffic): ON
 },
 {
 "insightTrafficSourceType": "EXT_URL",
-"views": 1,
-"estimatedMinutesWatched": 0
+"views": 3,
+"estimatedMinutesWatched": 2
 },
 {
 "insightTrafficSourceType": "SHORTS",
-"views": 1299,
+"views": 1300,
 "estimatedMinutesWatched": 232
 }
 ]
@@ -168,12 +169,12 @@ Analytics API (watch time, retention, audience, traffic): ON
 },
 {
 "deviceType": "MOBILE",
-"views": 1195,
-"estimatedMinutesWatched": 502
+"views": 1198,
+"estimatedMinutesWatched": 504
 },
 {
 "deviceType": "TABLET",
-"views": 210,
+"views": 211,
 "estimatedMinutesWatched": 171
 }
 ]

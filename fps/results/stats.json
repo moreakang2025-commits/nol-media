@@ -1,10 +1,10 @@
 {
- "collected": "2026-12-19T11:58:54Z",
+ "collected": "2026-12-20T12:08:19Z",
  "channel": {
-  "viewCount": "1105",
+  "viewCount": "1162",
   "subscriberCount": "10",
   "hiddenSubscriberCount": false,
-  "videoCount": "112"
+  "videoCount": "114"
  },
  "videos": [
   {
@@ -1667,10 +1667,10 @@
    "published": "2026-12-17T17:30:39Z",
    "privacy": "public",
    "seconds": 59,
-   "views": 0,
+   "views": 4,
    "likes": 0,
    "comments": 0,
-   "like_rate": null
+   "like_rate": 0.0
   },
   {
    "id": "T6deN5ZoyP0",
@@ -1682,7 +1682,7 @@
    "published": "2026-12-18T01:30:30Z",
    "privacy": "public",
    "seconds": 77,
-   "views": 5,
+   "views": 10,
    "likes": 0,
    "comments": 0,
    "like_rate": 0.0
@@ -1697,7 +1697,7 @@
    "published": "2026-12-18T17:30:13Z",
    "privacy": "public",
    "seconds": 105,
-   "views": 1,
+   "views": 5,
    "likes": 0,
    "comments": 0,
    "like_rate": 0.0
@@ -1712,7 +1712,7 @@
    "published": "2026-12-19T01:30:19Z",
    "privacy": "public",
    "seconds": 74,
-   "views": 43,
+   "views": 58,
    "likes": 0,
    "comments": 0,
    "like_rate": 0.0
@@ -1724,13 +1724,13 @@
    "theme": "tense (K-call adaptation, premise + quoted comments)",
    "publish_at": "2026-12-19T17:30:00Z",
    "title": "He Called 911 But Couldn't Say A Single Word",
-   "published": "2026-12-16T08:32:34Z",
-   "privacy": "private",
+   "published": "2026-12-19T17:30:11Z",
+   "privacy": "public",
    "seconds": 64,
-   "views": 0,
+   "views": 2,
    "likes": 0,
    "comments": 0,
-   "like_rate": null
+   "like_rate": 0.0
   },
   {
    "id": "YWEQ0_h0lpI",
@@ -1739,13 +1739,13 @@
    "theme": "funny (news)",
    "publish_at": "2026-12-20T01:30:00Z",
    "title": "Little Boy Called The Police To Show Them His Toys",
-   "published": "2026-12-16T08:35:21Z",
-   "privacy": "private",
+   "published": "2026-12-20T01:30:24Z",
+   "privacy": "public",
    "seconds": 66,
-   "views": 0,
+   "views": 12,
    "likes": 0,
    "comments": 0,
-   "like_rate": null
+   "like_rate": 0.0
   },
   {
    "id": "zDDiU7jFSOg",
@@ -1895,7 +1895,7 @@
     },
     {
      "video": "0Q-C4pmxq0g",
-     "views": 29,
+     "views": 30,
      "estimatedMinutesWatched": 20,
      "averageViewDuration": 56,
      "averageViewPercentage": 53.59,
@@ -2389,6 +2389,17 @@
      "subscribersGained": 0
     },
     {
+     "video": "G0nvYL69B9c",
+     "views": 2,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 0,
+     "averageViewPercentage": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
      "video": "LWMNLVWH284",
      "views": 2,
      "estimatedMinutesWatched": 0,
@@ -2405,6 +2416,17 @@
      "estimatedMinutesWatched": 0,
      "averageViewDuration": 0,
      "averageViewPercentage": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "T6deN5ZoyP0",
+     "views": 2,
+     "estimatedMinutesWatched": 1,
+     "averageViewDuration": 116,
+     "averageViewPercentage": 151.69,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -2511,17 +2533,6 @@
     },
     {
      "video": "F4mcyTN3KXs",
-     "views": 1,
-     "estimatedMinutesWatched": 0,
-     "averageViewDuration": 0,
-     "averageViewPercentage": 0,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "subscribersGained": 0
-    },
-    {
-     "video": "G0nvYL69B9c",
      "views": 1,
      "estimatedMinutesWatched": 0,
      "averageViewDuration": 0,
@@ -2934,6 +2945,12 @@
      "views": 16,
      "estimatedMinutesWatched": 8,
      "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-17",
+     "views": 4,
+     "estimatedMinutesWatched": 1,
+     "subscribersGained": 0
     }
    ]
   },
@@ -2951,7 +2968,7 @@
     },
     {
      "insightTrafficSourceType": "YT_SEARCH",
-     "views": 154,
+     "views": 155,
      "estimatedMinutesWatched": 24
     },
     {
@@ -2966,12 +2983,12 @@
     },
     {
      "insightTrafficSourceType": "EXT_URL",
-     "views": 1,
-     "estimatedMinutesWatched": 0
+     "views": 3,
+     "estimatedMinutesWatched": 2
     },
     {
      "insightTrafficSourceType": "SHORTS",
-     "views": 1299,
+     "views": 1300,
      "estimatedMinutesWatched": 232
     }
    ]
@@ -3016,12 +3033,12 @@
     },
     {
      "deviceType": "MOBILE",
-     "views": 1195,
-     "estimatedMinutesWatched": 502
+     "views": 1198,
+     "estimatedMinutesWatched": 504
     },
     {
      "deviceType": "TABLET",
-     "views": 210,
+     "views": 211,
      "estimatedMinutesWatched": 171
     }
    ]
