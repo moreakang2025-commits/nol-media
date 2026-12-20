@@ -1,21 +1,6 @@
 [
  {
-  "job": "cabin04_idle_a",
-  "model": "gemini-omni-1.2-flash",
-  "lastFrame": true
- },
- {
-  "job": "cabin04_idle_b",
-  "model": "gemini-omni-1.2-flash",
-  "lastFrame": true
- },
- {
-  "job": "cabin04_cat",
-  "model": "gemini-omni-1.2-flash",
-  "lastFrame": true
- },
- {
-  "job": "cabin04_dog",
+  "job": "cabin04_dog2",
   "model": "gemini-omni-1.2-flash",
   "lastFrame": true
  }
