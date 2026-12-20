@@ -1,0 +1,10 @@
+{
+ "source": "soft.wav",
+ "start_s": 175,
+ "minutes": 5.0,
+ "LUFS": -24.0,
+ "truePeak": -7.5,
+ "loudness_wobble_LU": 0.38,
+ "crest_p99_db": 21.9,
+ "pass": true
+}
