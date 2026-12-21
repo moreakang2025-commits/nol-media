@@ -1,10 +1,10 @@
 {
- "collected": "2026-12-20T12:08:19Z",
+ "collected": "2026-12-21T15:07:57Z",
  "channel": {
-  "viewCount": "1162",
+  "viewCount": "1204",
   "subscriberCount": "10",
   "hiddenSubscriberCount": false,
-  "videoCount": "114"
+  "videoCount": "116"
  },
  "videos": [
   {
@@ -1442,7 +1442,7 @@
    "published": "2026-12-12T01:30:37Z",
    "privacy": "public",
    "seconds": 132,
-   "views": 14,
+   "views": 15,
    "likes": 0,
    "comments": 0,
    "like_rate": 0.0
@@ -1652,10 +1652,10 @@
    "published": "2026-12-17T01:30:00Z",
    "privacy": "public",
    "seconds": 108,
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0,
-   "like_rate": null
+   "like_rate": 0.0
   },
   {
    "id": "m7u4SSbVAOg",
@@ -1682,7 +1682,7 @@
    "published": "2026-12-18T01:30:30Z",
    "privacy": "public",
    "seconds": 77,
-   "views": 10,
+   "views": 9,
    "likes": 0,
    "comments": 0,
    "like_rate": 0.0
@@ -1712,7 +1712,7 @@
    "published": "2026-12-19T01:30:19Z",
    "privacy": "public",
    "seconds": 74,
-   "views": 58,
+   "views": 59,
    "likes": 0,
    "comments": 0,
    "like_rate": 0.0
@@ -1727,7 +1727,7 @@
    "published": "2026-12-19T17:30:11Z",
    "privacy": "public",
    "seconds": 64,
-   "views": 2,
+   "views": 7,
    "likes": 0,
    "comments": 0,
    "like_rate": 0.0
@@ -1742,7 +1742,7 @@
    "published": "2026-12-20T01:30:24Z",
    "privacy": "public",
    "seconds": 66,
-   "views": 12,
+   "views": 19,
    "likes": 0,
    "comments": 0,
    "like_rate": 0.0
@@ -1754,8 +1754,8 @@
    "theme": "funny (K-call adaptation, premise + quoted comments)",
    "publish_at": "2026-12-20T17:30:00Z",
    "title": "Scammer Asked If He Knew Danny... Big Mistake",
-   "published": "2026-12-17T08:36:42Z",
-   "privacy": "private",
+   "published": "2026-12-20T17:30:17Z",
+   "privacy": "public",
    "seconds": 90,
    "views": 0,
    "likes": 0,
@@ -1769,13 +1769,13 @@
    "theme": "funny (news)",
    "publish_at": "2026-12-21T01:30:00Z",
    "title": "He Called 911 To Complain About The Sirens",
-   "published": "2026-12-17T08:39:27Z",
-   "privacy": "private",
+   "published": "2026-12-21T01:30:13Z",
+   "privacy": "public",
    "seconds": 86,
-   "views": 0,
+   "views": 7,
    "likes": 0,
    "comments": 0,
-   "like_rate": null
+   "like_rate": 0.0
   }
  ],
  "analytics": {
@@ -1872,6 +1872,17 @@
      "subscribersGained": 1
     },
     {
+     "video": "jWdgfbMDsHU",
+     "views": 42,
+     "estimatedMinutesWatched": 18,
+     "averageViewDuration": 40,
+     "averageViewPercentage": 55.16,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
      "video": "hAG4V8CPWJ8",
      "views": 34,
      "estimatedMinutesWatched": 291,
@@ -1917,10 +1928,10 @@
     },
     {
      "video": "gpaUTcyfB38",
-     "views": 20,
+     "views": 21,
      "estimatedMinutesWatched": 4,
-     "averageViewDuration": 21,
-     "averageViewPercentage": 29.7,
+     "averageViewDuration": 20,
+     "averageViewPercentage": 28.52,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -2092,6 +2103,17 @@
      "subscribersGained": 0
     },
     {
+     "video": "66_rQVhPSno",
+     "views": 7,
+     "estimatedMinutesWatched": 2,
+     "averageViewDuration": 39,
+     "averageViewPercentage": 60.43999999999999,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
      "video": "I50lBhaI_YU",
      "views": 7,
      "estimatedMinutesWatched": 1,
@@ -2163,17 +2185,6 @@
      "estimatedMinutesWatched": 2,
      "averageViewDuration": 42,
      "averageViewPercentage": 33.88,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "subscribersGained": 0
-    },
-    {
-     "video": "66_rQVhPSno",
-     "views": 6,
-     "estimatedMinutesWatched": 2,
-     "averageViewDuration": 39,
-     "averageViewPercentage": 60.43999999999999,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -2262,6 +2273,17 @@
      "estimatedMinutesWatched": 3,
      "averageViewDuration": 102,
      "averageViewPercentage": 177.07,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "T6deN5ZoyP0",
+     "views": 4,
+     "estimatedMinutesWatched": 2,
+     "averageViewDuration": 61,
+     "averageViewPercentage": 80.29,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -2416,17 +2438,6 @@
      "estimatedMinutesWatched": 0,
      "averageViewDuration": 0,
      "averageViewPercentage": 0,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "subscribersGained": 0
-    },
-    {
-     "video": "T6deN5ZoyP0",
-     "views": 2,
-     "estimatedMinutesWatched": 1,
-     "averageViewDuration": 116,
-     "averageViewPercentage": 151.69,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -2588,6 +2599,17 @@
     },
     {
      "video": "Z1e8jhU-1bw",
+     "views": 1,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 0,
+     "averageViewPercentage": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "_5hBtUX5GRU",
      "views": 1,
      "estimatedMinutesWatched": 0,
      "averageViewDuration": 0,
@@ -2951,6 +2973,12 @@
      "views": 4,
      "estimatedMinutesWatched": 1,
      "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-18",
+     "views": 47,
+     "estimatedMinutesWatched": 19,
+     "subscribersGained": 0
     }
    ]
   },
@@ -2968,8 +2996,8 @@
     },
     {
      "insightTrafficSourceType": "YT_SEARCH",
-     "views": 155,
-     "estimatedMinutesWatched": 24
+     "views": 164,
+     "estimatedMinutesWatched": 26
     },
     {
      "insightTrafficSourceType": "RELATED_VIDEO",
@@ -2983,13 +3011,13 @@
     },
     {
      "insightTrafficSourceType": "EXT_URL",
-     "views": 3,
+     "views": 4,
      "estimatedMinutesWatched": 2
     },
     {
      "insightTrafficSourceType": "SHORTS",
-     "views": 1300,
-     "estimatedMinutesWatched": 232
+     "views": 1337,
+     "estimatedMinutesWatched": 249
     }
    ]
   },
@@ -3011,7 +3039,7 @@
    "rows": [
     {
      "country": "US",
-     "views": 689
+     "views": 729
     },
     {
      "country": "KR",
@@ -3023,23 +3051,23 @@
    "rows": [
     {
      "deviceType": "DESKTOP",
-     "views": 147,
-     "estimatedMinutesWatched": 191
+     "views": 151,
+     "estimatedMinutesWatched": 194
     },
     {
      "deviceType": "TV",
-     "views": 79,
-     "estimatedMinutesWatched": 205
+     "views": 89,
+     "estimatedMinutesWatched": 209
     },
     {
      "deviceType": "MOBILE",
-     "views": 1198,
-     "estimatedMinutesWatched": 504
+     "views": 1226,
+     "estimatedMinutesWatched": 514
     },
     {
      "deviceType": "TABLET",
-     "views": 211,
-     "estimatedMinutesWatched": 171
+     "views": 216,
+     "estimatedMinutesWatched": 173
     }
    ]
   },
