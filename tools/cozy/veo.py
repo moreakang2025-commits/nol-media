@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Veo image-to-video for the cozy channel (first frame = last frame -> clips join seamlessly).
 
-cozy/veo_run.txt lines: <job_id> <image_path>   (prompt in cozy/veo/<job_id>.txt)
+cozy/veo_run.txt lines: <job_id> <image_path> [720p|1080p]   (prompt in cozy/veo/<job_id>.txt)
 Output: cozy/vid/<job_id>.mp4 (skips existing). Env: GEMINI_API_KEY, VEO_MODELS (optional).
 """
 import base64, io, json, os, sys, time, urllib.request, urllib.error
@@ -77,7 +77,7 @@ def find_video(obj):
     return None, None
 
 
-def generate(prompt, img_b64):
+def generate(prompt, img_b64, res="1080p"):
     last = None
     for model in OMNI:
         for with_last in (True, False):
@@ -90,7 +90,7 @@ def generate(prompt, img_b64):
                 text = "Animate this image. 10-second video. " + prompt
             inp.append({"type": "text", "text": text})
             body = {"model": model, "input": inp, "store": False, "background": False, "stream": False,
-                    "response_format": {"type": "video", "aspect_ratio": "16:9", "resolution": "1080p"}}
+                    "response_format": {"type": "video", "aspect_ratio": "16:9", "resolution": res}}
             try:
                 r = urllib.request.Request(f"{BASE}/interactions", data=json.dumps(body).encode(),
                                            headers={"Content-Type": "application/json", "x-goog-api-key": KEY})
@@ -119,14 +119,15 @@ def main():
         line = line.strip()
         if not line or line.startswith("#"):
             continue
-        job, img = line.split()[:2]
+        parts = line.split(); job, img = parts[:2]
+        res = parts[2] if len(parts) > 2 else "1080p"   # optional 3rd column: 720p (cost mode)
         out = C / "vid" / f"{job}.mp4"
         if out.exists():
             continue
         prompt = (C / "veo" / f"{job}.txt").read_text().strip()
-        data, model, lf = generate(prompt, crop169(ROOT / img))
+        data, model, lf = generate(prompt, crop169(ROOT / img), res)
         out.write_bytes(data)
-        log.append({"job": job, "model": model, "lastFrame": lf})
+        log.append({"job": job, "model": model, "lastFrame": lf, "resolution": res})
     if log:
         (C / "vid" / "log.json").write_text(json.dumps(log, indent=1))
 
