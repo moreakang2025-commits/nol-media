@@ -1,6 +1,6 @@
 {
  "rule": "Cozy, soft, calming only. No loud or harsh sounds. Nabi (orange tabby cat) + Baekgu (white Jindo dog) in every scene, small, calm.",
- "publish": "one video per day, 11:00 KST (= 21:00 ET previous evening), publish_at = YYYY-MM-DDT02:00:00Z of the KST date",
+ "publish": "3 per week: Tue/Thu/Sat 11:00 KST (publish_at = YYYY-MM-DDT02:00:00Z). Production runs Mon/Wed/Fri 03:23 KST. (12/21 대표님 decision, see PLAYBOOK 'Cost mode')",
  "episodes": [
   {
    "id": "camp02",
@@ -60,42 +60,42 @@
   },
   {
    "id": "bedroom05",
-   "publish_kst": "2026-12-23",
+   "publish_kst": "2026-12-24",
    "status": "idea",
    "scene": "cozy forest bedroom with big window, gentle night rain outside, warm lamp, Nabi and Baekgu sleeping at the foot of the bed",
    "audio": "lib/rain_forest_night_light.flac"
   },
   {
    "id": "ryokan06",
-   "publish_kst": "2026-12-24",
+   "publish_kst": "2026-12-26",
    "status": "idea",
    "scene": "Japanese ryokan room opening to a rainy moss garden, paper lanterns, Nabi and Baekgu on a tatami cushion",
    "audio": "lib/rain_tile_roof_soft.flac"
   },
   {
    "id": "choga07",
-   "publish_kst": "2026-12-25",
+   "publish_kst": "2026-12-29",
    "status": "idea",
    "scene": "Korean countryside thatched-roof (chogajip) house, gentle spring rain, Nabi and Baekgu under the eaves on a straw mat",
    "audio": "lib/rain_forest_night_light.flac"
   },
   {
    "id": "library08",
-   "publish_kst": "2026-12-26",
+   "publish_kst": "2026-12-31",
    "status": "idea",
    "scene": "quiet old library at night with rain on tall windows, green desk lamp, Nabi asleep on a book stack and Baekgu under the desk",
    "audio": "quiet library + very light rain (mix at low level)"
   },
   {
    "id": "beach09",
-   "publish_kst": "2026-12-27",
+   "publish_kst": "2027-01-02",
    "status": "idea",
    "scene": "small beach cottage porch at dusk, gentle waves, Nabi and Baekgu on a blanket",
    "audio": "soft ocean waves loop (make from library)"
   },
   {
    "id": "attic10",
-   "publish_kst": "2026-12-28",
+   "publish_kst": "2027-01-05",
    "status": "idea",
    "scene": "cozy attic reading nook under a slanted wooden roof, gentle rain on a skylight window, warm lamp, knitted blankets and books, Nabi and Baekgu curled on a window cushion",
    "audio": "lib/rain_forest_night_light.flac (or a soft rain-on-window loop)",
@@ -103,7 +103,7 @@
   },
   {
    "id": "aframe11",
-   "publish_kst": "2026-12-29",
+   "publish_kst": "2027-01-07",
    "status": "idea",
    "scene": "glass A-frame cabin in a snowy pine forest at blue hour, snow falling slowly past huge windows, small wood stove glowing, Nabi and Baekgu on a sheepskin by the stove",
    "audio": "lib/fireplace_cabin_soft.flac at low level (no howling wind)",
