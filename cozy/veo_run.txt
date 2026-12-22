@@ -1,1 +1,2 @@
-cabin04_dog2 cozy/img/cabin04_4.png
+bedroom05_idle cozy/img/bedroom05_2.png 720p
+bedroom05_pets cozy/img/bedroom05_2.png 720p
