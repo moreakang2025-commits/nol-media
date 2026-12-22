@@ -1,7 +1,14 @@
 [
  {
-  "job": "cabin04_dog2",
+  "job": "bedroom05_idle",
   "model": "gemini-omni-1.2-flash",
-  "lastFrame": true
+  "lastFrame": true,
+  "resolution": "720p"
+ },
+ {
+  "job": "bedroom05_pets",
+  "model": "gemini-omni-1.2-flash",
+  "lastFrame": true,
+  "resolution": "720p"
  }
 ]
