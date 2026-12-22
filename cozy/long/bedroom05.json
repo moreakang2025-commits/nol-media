@@ -1,0 +1,61 @@
+{
+ "clips_dir": "cozy/vid",
+ "idle": [
+  "bedroom05_idle"
+ ],
+ "actions": [
+  [
+   "bedroom05_pets",
+   90
+  ],
+  [
+   "bedroom05_pets",
+   210
+  ]
+ ],
+ "roi": [
+  0.62,
+  0.52,
+  1.0,
+  1.0
+ ],
+ "audio": "cozy/audio/lib/rain_forest_night_light.flac",
+ "image": "cozy/img/bedroom05_2.png",
+ "master_minutes": 5,
+ "hours": 8,
+ "crf": 20,
+ "publish_at": "2026-12-24T02:00:00Z",
+ "meta": {
+  "title": "Cozy Forest Bedroom on a Rainy Night with a Cat & Dog 🌧️ 8 Hours Gentle Rain for Sleep & Relax",
+  "description": "Deep in a pine forest, a little wooden cabin bedroom glows warm on a quiet rainy night. Light rain drifts over the dark trees beyond the big windows, small drops slide slowly down the glass, and a string of tiny lights and the bedside lamp keep the room soft and golden. Nabi, our orange tabby, and Baekgu, the white Jindo, curled up together at the foot of the bed long ago. Once in a while Nabi blinks a sleepy eye and Baekgu lifts his head to look at the rain, then settles back against his friend.\n\n🌧️ What you'll hear: 8 hours of light, steady rain falling on forest leaves at night, with a few soft night insects far away. We chose a real night-forest recording and kept only its gentlest, most even stretch, then smoothed it so it can loop all night. No music, no talking, no heavy storm, no sudden loud sounds.\n\n🐾 Gentle Nabi & Baekgu moment ~1:30 and ~3:30 (repeats every 5 min)\n\n🌙 Play it for:\n• falling asleep on a long winter night\n• reading, studying or quiet focus\n• a calm background on rainy days at home\n\nSubscribe for a new cozy ambience every Tuesday, Thursday and Saturday, and tell us in the comments which cozy place Nabi & Baekgu should visit next.\n\nℹ️ The scene and animation were created with AI tools. The rain sound is a real field recording (\"Forest atmosphere at night with light rain drops on foliage\" by felix.blume, Freesound, CC0), trimmed, softened and looped by us.\n\n#rainsounds #cozybedroom #sleepsounds",
+  "tags": [
+   "rain sounds",
+   "gentle rain",
+   "light rain",
+   "rain on window",
+   "rainy night",
+   "cozy bedroom",
+   "forest bedroom",
+   "rain in the forest",
+   "forest rain sounds",
+   "sleep sounds",
+   "rain for sleeping",
+   "8 hours",
+   "relaxing sounds",
+   "asmr ambience",
+   "study ambience",
+   "deep sleep",
+   "cat and dog",
+   "sleeping cat",
+   "cozy cat",
+   "white jindo",
+   "orange tabby cat",
+   "cozy cabin",
+   "winter night",
+   "nabi and baekgu"
+  ]
+ },
+ "no_pop_fix": [
+  "bedroom05_pets"
+ ]
+}

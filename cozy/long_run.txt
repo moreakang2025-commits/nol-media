@@ -1,1 +1,1 @@
-cabin04 true
+bedroom05 true

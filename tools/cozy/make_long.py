@@ -4,7 +4,8 @@
 usage: make_long.py cozy/long/<job>.json out_dir
 job json: {"clips_dir": "cozy/vid", "idle": ["camp02_idle_a", ...], "actions": [["camp02_cat", 150], ...],
            "roi": [x0, y0, x1, y1], "audio": "cozy/audio/x.flac", "image": "cozy/img/x.png",
-           "master_minutes": 10, "hours": 8, "meta": {...title/description/tags...}}
+           "master_minutes": 10, "hours": 8, "meta": {...title/description/tags...},
+           "no_pop_fix": ["clip names to skip fix_pop for (e.g. 720p clips whose biggest jump is real animal motion)"]}
 Steps: smooth AI chunk pops -> assemble master (native fps, trimmed ends, 1 s crossfades) ->
 smooth animal area -> make the master loop seamlessly (tail crossfades into head) ->
 repeat master with stream copy -> loop audio -> mux. Also writes thumb.jpg + meta.json.
@@ -21,6 +22,8 @@ def dur(p): return float(subprocess.check_output(['ffprobe', '-v', 'error', '-sh
 fixed = {}
 for name in set(J['idle']) | {a[0] for a in J['actions']}:
     dst = os.path.join(tmp, f'fx_{name}.mp4')
+    if name in J.get('no_pop_fix', []):   # real motion (not a chunk pop) would be ghosted by the blend
+        fixed[name] = os.path.abspath(os.path.join(J['clips_dir'], name + '.mp4')); continue
     run(py, os.path.join(HERE, 'fix_pop.py'), os.path.join(J['clips_dir'], name + '.mp4'), dst)
     fixed[name] = dst
 XF = 1.0

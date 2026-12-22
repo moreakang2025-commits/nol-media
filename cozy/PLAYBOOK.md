@@ -5,6 +5,7 @@ Channel: Nabi & Baekgu (@NabiAndBaekgu, UCVuzq3H_ns0zGD0fWOAaIUg). English, glob
 ## ★ Cost mode (owner decision 12/21 11:00 KST — overrides "one video per day", "4 clips", "generate 4" below)
 - Publish 3 per week: **Tue / Thu / Sat 11:00 KST**. Production runs Mon / Wed / Fri 03:23 KST and makes the NEXT day's episode. First cost-mode episode: made 12/23 → public 12/24 (Thu).
 - Per episode: 2 image candidates (max 2 more if both fail); **2 clips only** (background idle + one clip where Nabi & Baekgu do a small gentle action together); generate at **720p** (veo_run.txt 3rd column `720p`; assemble.py upscales to 1080p with lanczos); max 1 regeneration.
+- 720p QA notes (12/23): Omni 720p clips change in small steps every 4 frames (normal, not pops). If fix_pop's biggest jump is real animal motion it ghosts the head → list that clip in "no_pop_fix" in cozy/long/<id>.json. Dark, low-motion scenes: crf 28 freezes small rain between keyframes → use "crf": 20.
 - Target cost ≈ $1.5–2.5 per episode. Write the estimated cost into the episode in queue.json and in the report.
 
 ## Hard rules (owner's words)

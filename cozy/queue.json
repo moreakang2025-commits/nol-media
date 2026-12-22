@@ -63,9 +63,27 @@
   {
    "id": "bedroom05",
    "publish_kst": "2026-12-24",
-   "status": "idea",
-   "scene": "cozy forest bedroom with big window, gentle night rain outside, warm lamp, Nabi and Baekgu sleeping at the foot of the bed",
-   "audio": "lib/rain_forest_night_light.flac"
+   "status": "building",
+   "scene": "cozy wooden cabin bedroom in a pine forest on a light-rain night, huge windows, raindrops on glass, warm bedside lamp and fairy lights, Nabi and Baekgu curled up together at the foot of the bed",
+   "audio": "lib/rain_forest_night_light.flac",
+   "image": "cozy/img/bedroom05_2.png",
+   "long_job": "bedroom05",
+   "publish_at": "2026-12-24T02:00:00Z",
+   "audio_credit": "\"Forest atmosphere at night with light rain drops on foliage\" by felix.blume (Freesound 670037, CC0) — 3.5 min steadiest stretch, -24 LUFS",
+   "playlists": [
+    "Rain Sounds with Nabi & Baekgu"
+   ],
+   "first_comment": "Thank you for spending this quiet rainy night with Nabi and Baekgu 🌧️🐾 This time we wanted the simplest kind of cozy: a warm bed, a little lamp, and light rain on the forest outside the window. We kept only the softest, steadiest part of a real night-forest recording so nothing loud breaks your sleep. What does rain sound like where you are tonight? 💛",
+   "cost": {
+    "images": 2,
+    "clips": 2,
+    "clip_resolution": "720p (lanczos upscale to 1080p, free)",
+    "clip_seconds": 20,
+    "regenerations": 0,
+    "est_usd": 1.4,
+    "note": "Omni 1.2 Flash ~$0.07/s at 720p x 20 s; images ~ few cents"
+   },
+   "qa": "image 2 of 2 picked (#1 had a confusing room reflection in the glass). Clips: no frozen frames, cat stays orange, dog stays white, no extra animals. 720p clips have tiny 4-frame latent steps (normal for this model), no real pops; fix_pop's blend ghosted the dog's head on the pets clip -> new no_pop_fix option skips it. Dark low-motion scene: crf 28 froze the raindrops between keyframes -> crf 20 for this episode. Audio rain_forest_night_light: -24 LUFS, TP -15.1 dB, wobble 0.74 LU, 0 harsh clicks, FAIL none."
   },
   {
    "id": "ryokan06",
@@ -110,6 +128,22 @@
    "scene": "glass A-frame cabin in a snowy pine forest at blue hour, snow falling slowly past huge windows, small wood stove glowing, Nabi and Baekgu on a sheepskin by the stove",
    "audio": "lib/fireplace_cabin_soft.flac at low level (no howling wind)",
    "research": "12/21: 'snow falling in the forest 8 hours' and 'cozy cabin winter night' titles are evergreen winter performers"
+  },
+  {
+   "id": "greenhouse12",
+   "publish_kst": "2027-01-09",
+   "status": "idea",
+   "scene": "old glass greenhouse full of green plants and potted ferns on a grey winter afternoon, soft rain on the glass roof, a little wicker chair with a blanket, Nabi and Baekgu napping on the blanket",
+   "audio": "lib/rain_tile_roof_soft.flac or a soft rain-on-glass loop (no heavy drumming)",
+   "research": "12/23: rain-on-glass / greenhouse and conservatory rain scenes are a recurring theme on big rain-ambience channels"
+  },
+  {
+   "id": "treehouse13",
+   "publish_kst": "2027-01-12",
+   "status": "idea",
+   "scene": "cozy treehouse room high in misty pine trees at blue hour, light drizzle outside the round window, fairy lights and a small heater glow, Nabi and Baekgu on a floor cushion",
+   "audio": "lib/rain_forest_night_light.flac (different stretch than bedroom05)",
+   "research": "12/23: treehouse / forest cabin rain rooms are evergreen; keep it different from bedroom05 (daylight blue hour, round window)"
   }
  ]
 }
