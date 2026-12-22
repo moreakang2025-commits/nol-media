@@ -63,7 +63,7 @@
   {
    "id": "bedroom05",
    "publish_kst": "2026-12-24",
-   "status": "building",
+   "status": "scheduled",
    "scene": "cozy wooden cabin bedroom in a pine forest on a light-rain night, huge windows, raindrops on glass, warm bedside lamp and fairy lights, Nabi and Baekgu curled up together at the foot of the bed",
    "audio": "lib/rain_forest_night_light.flac",
    "image": "cozy/img/bedroom05_2.png",
@@ -83,7 +83,8 @@
     "est_usd": 1.4,
     "note": "Omni 1.2 Flash ~$0.07/s at 720p x 20 s; images ~ few cents"
    },
-   "qa": "image 2 of 2 picked (#1 had a confusing room reflection in the glass). Clips: no frozen frames, cat stays orange, dog stays white, no extra animals. 720p clips have tiny 4-frame latent steps (normal for this model), no real pops; fix_pop's blend ghosted the dog's head on the pets clip -> new no_pop_fix option skips it. Dark low-motion scene: crf 28 froze the raindrops between keyframes -> crf 20 for this episode. Audio rain_forest_night_light: -24 LUFS, TP -15.1 dB, wobble 0.74 LU, 0 harsh clicks, FAIL none."
+   "qa": "image 2 of 2 picked (#1 had a confusing room reflection in the glass). Clips: no frozen frames, cat stays orange, dog stays white, no extra animals. 720p clips have tiny 4-frame latent steps (normal for this model), no real pops; fix_pop's blend ghosted the dog's head on the pets clip -> new no_pop_fix option skips it. Dark low-motion scene: crf 28 froze the raindrops between keyframes -> crf 20 for this episode. Audio rain_forest_night_light: -24 LUFS, TP -15.1 dB, wobble 0.74 LU, 0 harsh clicks, FAIL none.",
+   "video_id": "wx2Upr23NbA"
   },
   {
    "id": "ryokan06",
