@@ -91,9 +91,12 @@
   {
    "id": "ryokan06",
    "publish_kst": "2026-12-26",
-   "status": "images",
+   "status": "clips",
    "scene": "traditional Japanese ryokan room on a rainy late afternoon, open shoji doors onto a green moss garden with stone lantern and pond, rain dripping from the eaves, warm paper lanterns, Nabi and Baekgu on a zabuton cushion looking out at the rain",
-   "audio": "lib/rain_tile_roof_soft.flac"
+   "audio": "lib/rain_tile_roof_soft.flac",
+   "image": "cozy/img/ryokan06_1.png",
+   "publish_at": "2026-12-26T02:00:00Z",
+   "note": "12/25 image: 1 of 2 picked (#2 had a calligraphy scroll with letters on the wall)"
   },
   {
    "id": "choga07",

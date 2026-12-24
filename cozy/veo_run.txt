@@ -1,2 +1,2 @@
-bedroom05_idle cozy/img/bedroom05_2.png 720p
-bedroom05_pets cozy/img/bedroom05_2.png 720p
+ryokan06_idle cozy/img/ryokan06_1.png 720p
+ryokan06_pets cozy/img/ryokan06_1.png 720p
