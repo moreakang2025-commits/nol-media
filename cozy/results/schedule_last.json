@@ -1,12 +1,11 @@
 [
  {
   "video": "wx2Upr23NbA",
-  "request": "2026-12-24T02:00:00Z",
+  "request": "public",
   "ok": true,
   "status": {
    "uploadStatus": "processed",
-   "privacyStatus": "private",
-   "publishAt": "2026-12-24T02:00:00Z",
+   "privacyStatus": "public",
    "license": "youtube",
    "embeddable": true,
    "publicStatsViewable": false,
