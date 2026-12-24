@@ -1,1 +1,1 @@
-bedroom05 true
+ryokan06 true

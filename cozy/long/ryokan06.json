@@ -1,0 +1,59 @@
+{
+ "clips_dir": "cozy/vid",
+ "idle": [
+  "ryokan06_idle"
+ ],
+ "actions": [
+  [
+   "ryokan06_pets",
+   90
+  ],
+  [
+   "ryokan06_pets",
+   210
+  ]
+ ],
+ "roi": [
+  0.5,
+  0.6,
+  0.8,
+  0.97
+ ],
+ "audio": "cozy/audio/lib/rain_tile_roof_soft.flac",
+ "image": "cozy/img/ryokan06_1.png",
+ "master_minutes": 5,
+ "hours": 8,
+ "crf": 20,
+ "publish_at": "2026-12-26T02:00:00Z",
+ "meta": {
+  "title": "Rainy Japanese Ryokan with a Cat & Dog 🌧️ 8 Hours Soft Rain on the Moss Garden for Sleep & Relax",
+  "description": "The shoji doors of an old Japanese ryokan stand wide open to a moss garden on a quiet rainy afternoon. Soft rain falls over the maple trees and the little stone lantern, drops slip from the wooden eaves into the moss, and tiny rings spread across the pond. Inside, two paper lanterns glow warm over the tatami. Nabi, our orange tabby, and Baekgu, the white Jindo, share a floor cushion by the doors and watch the garden together. Now and then Nabi gives a slow sleepy blink and Baekgu turns to check on his friend before looking back at the rain.\n\n🌧️ What you'll hear: 8 hours of soft, steady rain dripping from a traditional tiled roof. We picked a gentle real recording and kept its calmest, most even stretch so it can loop all night. No music, no talking, no thunder, no sudden loud sounds.\n\n🐾 Gentle Nabi & Baekgu moment ~1:30 and ~3:30 (repeats every 5 min)\n\n🍵 Play it for:\n• falling asleep on a quiet night\n• reading, studying or slow focused work\n• a peaceful tea break or meditation at home\n\nSubscribe for a new cozy ambience every Tuesday, Thursday and Saturday, and tell us in the comments which cozy place Nabi & Baekgu should visit next.\n\nℹ️ The scene and animation were created with AI tools. The rain sound is a real field recording (\"Soft rain on a tile roof\" by richwise, Freesound, CC0), trimmed, softened and looped by us.\n\n#rainsounds #japaneseambience #sleepsounds",
+  "tags": [
+   "rain sounds",
+   "soft rain",
+   "gentle rain",
+   "japanese ryokan",
+   "ryokan rain",
+   "japanese garden rain",
+   "moss garden",
+   "rain on roof",
+   "rainy day",
+   "japanese ambience",
+   "zen ambience",
+   "sleep sounds",
+   "rain for sleeping",
+   "8 hours",
+   "relaxing sounds",
+   "asmr ambience",
+   "study ambience",
+   "tea time",
+   "cat and dog",
+   "cozy cat",
+   "white jindo",
+   "orange tabby cat",
+   "cozy ambience",
+   "nabi and baekgu"
+  ]
+ },
+ "no_pop_fix": []
+}

@@ -91,12 +91,29 @@
   {
    "id": "ryokan06",
    "publish_kst": "2026-12-26",
-   "status": "clips",
+   "status": "building",
    "scene": "traditional Japanese ryokan room on a rainy late afternoon, open shoji doors onto a green moss garden with stone lantern and pond, rain dripping from the eaves, warm paper lanterns, Nabi and Baekgu on a zabuton cushion looking out at the rain",
    "audio": "lib/rain_tile_roof_soft.flac",
    "image": "cozy/img/ryokan06_1.png",
    "publish_at": "2026-12-26T02:00:00Z",
-   "note": "12/25 image: 1 of 2 picked (#2 had a calligraphy scroll with letters on the wall)"
+   "note": "12/25 image: 1 of 2 picked (#2 had a calligraphy scroll with letters on the wall)",
+   "long_job": "ryokan06",
+   "audio_credit": "\"Soft rain on a tile roof\" by richwise (Freesound 466241, CC0) — 5 min steadiest stretch, -24 LUFS",
+   "playlists": [
+    "Rain Sounds with Nabi & Baekgu",
+    "Korean & Asian Cozy Places"
+   ],
+   "cost": {
+    "images": 2,
+    "clips": 2,
+    "clip_resolution": "720p (lanczos upscale to 1080p, free)",
+    "clip_seconds": 20,
+    "regenerations": 0,
+    "est_usd": 1.4,
+    "note": "Omni 1.2 Flash ~$0.07/s at 720p x 20 s; images ~ few cents"
+   },
+   "qa": "image 1 of 2 picked (#2 had calligraphy letters on a wall scroll). Clips 720p: 0 frozen frames, cat stays orange tabby, dog stays white, no extra animals, dog turns head to cat and back slowly. fix_pop smoothed 3 tiny chunk steps (jump 0.8) per clip, no ghosting on the head turn. 60 s preview: animal-area median change 0.13, max 2.1 only at encoder keyframes; crf 20 to keep rain/foliage detail. Audio rain_tile_roof_soft: -24 LUFS, TP -8.5 dB, wobble 1.32 LU, FAIL none.",
+   "first_comment": "Thank you for sitting by the ryokan's open doors with Nabi and Baekgu this afternoon 🌧️🍵 We wanted a slow, quiet place this time: a moss garden, a little stone lantern, and soft rain dripping from old wooden eaves. We kept only the gentlest part of a real rain-on-tile recording so it can play all night without a single loud moment. Have you ever stayed somewhere like this? Tell us where you're listening from 💛"
   },
   {
    "id": "choga07",
