@@ -85,7 +85,8 @@
    },
    "qa": "image 2 of 2 picked (#1 had a confusing room reflection in the glass). Clips: no frozen frames, cat stays orange, dog stays white, no extra animals. 720p clips have tiny 4-frame latent steps (normal for this model), no real pops; fix_pop's blend ghosted the dog's head on the pets clip -> new no_pop_fix option skips it. Dark low-motion scene: crf 28 froze the raindrops between keyframes -> crf 20 for this episode. Audio rain_forest_night_light: -24 LUFS, TP -15.1 dB, wobble 0.74 LU, 0 harsh clicks, FAIL none.",
    "video_id": "wx2Upr23NbA",
-   "published": "2026-12-24 11:00 KST (confirmed public+processed 12/25 03:30 KST)"
+   "published": "2026-12-24 11:00 KST (confirmed public+processed 12/25 03:30 KST)",
+   "first_comment_id": "Ugy39a5GqzY7FhDhgK14AaABAg"
   },
   {
    "id": "ryokan06",
