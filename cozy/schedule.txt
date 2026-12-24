@@ -1,2 +1,2 @@
-# 2026-12-23 04:45 KST check: bedroom05 scheduled 12/24 11:00 KST
-wx2Upr23NbA 2026-12-24T02:00:00Z
+# 2026-12-25 03:30 KST check: bedroom05 should be public since 12/24 11:00 KST
+wx2Upr23NbA public
