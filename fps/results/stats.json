@@ -1,7 +1,7 @@
 {
- "collected": "2026-12-25T13:41:28Z",
+ "collected": "2026-12-26T12:57:49Z",
  "channel": {
-  "viewCount": "1237",
+  "viewCount": "1240",
   "subscriberCount": "10",
   "hiddenSubscriberCount": false,
   "videoCount": "116"
@@ -92,7 +92,7 @@
    "published": "2026-11-11T17:30:24Z",
    "privacy": "public",
    "seconds": 57,
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "comments": 0,
    "like_rate": 0.0
@@ -1502,7 +1502,7 @@
    "published": "2026-12-10T17:30:03Z",
    "privacy": "public",
    "seconds": 72,
-   "views": 21,
+   "views": 22,
    "likes": 0,
    "comments": 0,
    "like_rate": 0.0
@@ -1652,7 +1652,7 @@
    "published": "2026-12-17T01:30:00Z",
    "privacy": "public",
    "seconds": 108,
-   "views": 5,
+   "views": 6,
    "likes": 0,
    "comments": 0,
    "like_rate": 0.0
@@ -2576,6 +2576,17 @@
      "subscribersGained": 0
     },
     {
+     "video": "urUT5YO4vvM",
+     "views": 2,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 0,
+     "averageViewPercentage": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
      "video": "yLiTp3HN_1Y",
      "views": 2,
      "estimatedMinutesWatched": 0,
@@ -3069,6 +3080,12 @@
      "views": 9,
      "estimatedMinutesWatched": 0,
      "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-23",
+     "views": 2,
+     "estimatedMinutesWatched": 0,
+     "subscribersGained": 0
     }
    ]
   },
@@ -3083,6 +3100,11 @@
      "insightTrafficSourceType": "SUBSCRIBER",
      "views": 20,
      "estimatedMinutesWatched": 31
+    },
+    {
+     "insightTrafficSourceType": "YT_CHANNEL",
+     "views": 2,
+     "estimatedMinutesWatched": 0
     },
     {
      "insightTrafficSourceType": "YT_SEARCH",
@@ -3146,7 +3168,7 @@
     },
     {
      "deviceType": "TV",
-     "views": 104,
+     "views": 106,
      "estimatedMinutesWatched": 216
     },
     {
