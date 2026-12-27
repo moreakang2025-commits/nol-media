@@ -1,12 +1,12 @@
 [
  {
-  "job": "ryokan06_idle",
+  "job": "aframe11_idle",
   "model": "gemini-omni-1.2-flash",
   "lastFrame": true,
   "resolution": "720p"
  },
  {
-  "job": "ryokan06_pets",
+  "job": "aframe11_pets",
   "model": "gemini-omni-1.2-flash",
   "lastFrame": true,
   "resolution": "720p"
