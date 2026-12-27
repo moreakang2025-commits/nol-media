@@ -1,0 +1,59 @@
+{
+ "clips_dir": "cozy/vid",
+ "idle": [
+  "aframe11_idle"
+ ],
+ "actions": [
+  [
+   "aframe11_pets",
+   90
+  ],
+  [
+   "aframe11_pets",
+   210
+  ]
+ ],
+ "roi": [
+  0.58,
+  0.78,
+  0.82,
+  0.98
+ ],
+ "audio": "cozy/audio/lib/fireplace_cabin_soft.flac",
+ "image": "cozy/img/aframe11_1.png",
+ "master_minutes": 5,
+ "hours": 8,
+ "crf": 20,
+ "publish_at": "2026-12-29T02:00:00Z",
+ "no_pop_fix": [],
+ "meta": {
+  "title": "Snowy A-Frame Cabin with a Cat & Dog ❄️ 8 Hours Crackling Wood Stove Sounds for Sleep & Relax",
+  "description": "Snow is falling quietly over a pine forest at blue hour, and inside a little glass A-frame cabin a small wood stove glows warm and orange. Through the tall triangle window the snowy trees fade into the deep blue evening while the flakes drift down without a breath of wind. Nabi, our orange tabby, and Baekgu, the white Jindo, are curled up together on a sheepskin rug near the stove. Now and then Nabi stretches a sleepy paw, and Baekgu lifts his head to look at the fire before settling back down beside his friend.\n\n🔥 What you'll hear: 8 hours of a gentle wood fire crackling softly indoors. We chose a calm real fireplace recording and softened the louder pops by hand so nothing jolts you awake. No music, no talking, no wind, no sudden loud sounds.\n\n🐾 Gentle Nabi & Baekgu moment ~1:30 and ~3:30 (repeats every 5 min)\n\n❄️ Play it for:\n• falling asleep on a cold winter night\n• reading, studying or quiet focused work\n• a slow, warm evening at home as the year ends\n\nSubscribe for a new cozy ambience every Tuesday, Thursday and Saturday, and tell us in the comments which cozy place Nabi & Baekgu should visit next.\n\nℹ️ The scene and animation were created with AI tools. The fire sound is a real field recording (\"Aachen_Burning Fireplace Crackling Fire Sounds\" by visionear, Freesound, CC0), softened and looped by us.\n\n#woodstove #snowycabin #sleepsounds",
+  "tags": [
+   "wood stove",
+   "crackling fire",
+   "fire sounds",
+   "fireplace sounds",
+   "a-frame cabin",
+   "snowy cabin",
+   "winter cabin",
+   "cozy cabin",
+   "snow falling",
+   "winter ambience",
+   "snowy forest",
+   "cozy winter",
+   "sleep sounds",
+   "8 hours",
+   "relaxing sounds",
+   "asmr ambience",
+   "study ambience",
+   "reading ambience",
+   "cat and dog",
+   "cozy cat",
+   "white jindo",
+   "orange tabby cat",
+   "cozy ambience",
+   "nabi and baekgu"
+  ]
+ }
+}

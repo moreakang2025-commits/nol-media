@@ -91,7 +91,7 @@
   {
    "id": "ryokan06",
    "publish_kst": "2026-12-26",
-   "status": "scheduled",
+   "status": "published",
    "scene": "traditional Japanese ryokan room on a rainy late afternoon, open shoji doors onto a green moss garden with stone lantern and pond, rain dripping from the eaves, warm paper lanterns, Nabi and Baekgu on a zabuton cushion looking out at the rain",
    "audio": "lib/rain_tile_roof_soft.flac",
    "image": "cozy/img/ryokan06_1.png",
@@ -115,14 +115,36 @@
    "qa": "image 1 of 2 picked (#2 had calligraphy letters on a wall scroll). Clips 720p: 0 frozen frames, cat stays orange tabby, dog stays white, no extra animals, dog turns head to cat and back slowly. fix_pop smoothed 3 tiny chunk steps (jump 0.8) per clip, no ghosting on the head turn. 60 s preview: animal-area median change 0.13, max 2.1 only at encoder keyframes; crf 20 to keep rain/foliage detail. Audio rain_tile_roof_soft: -24 LUFS, TP -8.5 dB, wobble 1.32 LU, FAIL none.",
    "first_comment": "Thank you for sitting by the ryokan's open doors with Nabi and Baekgu this afternoon 🌧️🍵 We wanted a slow, quiet place this time: a moss garden, a little stone lantern, and soft rain dripping from old wooden eaves. We kept only the gentlest part of a real rain-on-tile recording so it can play all night without a single loud moment. Have you ever stayed somewhere like this? Tell us where you're listening from 💛",
    "video_id": "GcNN4pj7Xxw",
-   "qa_status_check": "12/25 ~05:00 KST: uploadStatus uploaded (YouTube still processing the 8.6 GB file), not rejected, publishAt 2026-12-26T02:00:00Z confirmed"
+   "qa_status_check": "12/25 ~05:00 KST: uploadStatus uploaded (YouTube still processing the 8.6 GB file), not rejected, publishAt 2026-12-26T02:00:00Z confirmed",
+   "published": "2026-12-26 11:00 KST (confirmed public+processed 12/28 03:30 KST)"
   },
   {
-   "id": "choga07",
+   "id": "aframe11",
    "publish_kst": "2026-12-29",
-   "status": "idea",
-   "scene": "Korean countryside thatched-roof (chogajip) house, gentle spring rain, Nabi and Baekgu under the eaves on a straw mat",
-   "audio": "lib/rain_forest_night_light.flac"
+   "status": "building",
+   "scene": "glass A-frame cabin in a snowy pine forest at blue hour, snow falling slowly past huge windows, small wood stove glowing, Nabi and Baekgu on a sheepskin by the stove",
+   "audio": "lib/fireplace_cabin_soft.flac",
+   "research": "12/21: 'snow falling in the forest 8 hours' and 'cozy cabin winter night' titles are evergreen winter performers",
+   "image": "cozy/img/aframe11_1.png",
+   "long_job": "aframe11",
+   "publish_at": "2026-12-29T02:00:00Z",
+   "audio_credit": "\"Aachen_Burning Fireplace Crackling Fire Sounds\" by visionear (Freesound 501417, CC0) — softened: lowpass 7.5k, pops compressed/limited, -24 LUFS",
+   "playlists": [
+    "Fireplace & Campfire with Nabi & Baekgu",
+    "Winter & Christmas Cozy Ambience"
+   ],
+   "note": "12/28: moved ahead of choga07 (spring rain) so a winter fire scene follows two rain episodes (hanok/ryokan-style Asian rain back to back avoided). Image 1 of 2 picked (both fine; #1 has the stove more visible and the animals smaller).",
+   "first_comment": "Thank you for spending this snowy evening in the little A-frame with Nabi and Baekgu ❄️🔥 We wanted the quietest kind of winter this time: snow drifting past a tall window, a small wood stove glowing, and two friends curled up on a warm rug. We softened every louder crackle by hand so the fire can stay with you all night. Is it snowing where you are tonight? Tell us where you're listening from 💛",
+   "cost": {
+    "images": 2,
+    "clips": 2,
+    "clip_resolution": "720p (lanczos upscale to 1080p, free)",
+    "clip_seconds": 20,
+    "regenerations": 0,
+    "est_usd": 1.4,
+    "note": "Omni 1.2 Flash ~$0.07/s at 720p x 20 s; images ~ few cents"
+   },
+   "qa": "image 1 of 2 picked (both clean; #1 shows the stove fire more and keeps the animals smaller). Clips 720p: 0 frozen frames, cat stays orange tabby, dog stays white, no extra animals, no morphing during the dog's slow head lift + cat paw stretch (checked frame strips). Biggest in-clip jump 1.1 (below fix_pop threshold, no ghosting). 60 s preview: 0 frozen, animal-area median change 0.18, max 2.4 (no jumps >3), loop seam continuous, snowflakes stay visible at crf 20. Audio fireplace_cabin_soft: -24 LUFS, TP -7.5 dB, wobble 0.38 LU, FAIL none (crackle clicks are the fire itself)."
   },
   {
    "id": "library08",
@@ -147,16 +169,8 @@
    "research": "12/21: rain-on-window bedrooms/attics are a staple of Rainy Bedroom / Calmed By Nature"
   },
   {
-   "id": "aframe11",
-   "publish_kst": "2027-01-07",
-   "status": "idea",
-   "scene": "glass A-frame cabin in a snowy pine forest at blue hour, snow falling slowly past huge windows, small wood stove glowing, Nabi and Baekgu on a sheepskin by the stove",
-   "audio": "lib/fireplace_cabin_soft.flac at low level (no howling wind)",
-   "research": "12/21: 'snow falling in the forest 8 hours' and 'cozy cabin winter night' titles are evergreen winter performers"
-  },
-  {
    "id": "greenhouse12",
-   "publish_kst": "2027-01-09",
+   "publish_kst": "2027-01-07",
    "status": "idea",
    "scene": "old glass greenhouse full of green plants and potted ferns on a grey winter afternoon, soft rain on the glass roof, a little wicker chair with a blanket, Nabi and Baekgu napping on the blanket",
    "audio": "lib/rain_tile_roof_soft.flac or a soft rain-on-glass loop (no heavy drumming)",
@@ -164,11 +178,35 @@
   },
   {
    "id": "treehouse13",
-   "publish_kst": "2027-01-12",
+   "publish_kst": "2027-01-09",
    "status": "idea",
    "scene": "cozy treehouse room high in misty pine trees at blue hour, light drizzle outside the round window, fairy lights and a small heater glow, Nabi and Baekgu on a floor cushion",
    "audio": "lib/rain_forest_night_light.flac (different stretch than bedroom05)",
    "research": "12/23: treehouse / forest cabin rain rooms are evergreen; keep it different from bedroom05 (daylight blue hour, round window)"
+  },
+  {
+   "id": "lodge14",
+   "publish_kst": "2027-01-12",
+   "status": "idea",
+   "scene": "small stone mountain hut on a snowy winter morning, soft daylight, snow falling gently outside a deep-set window, a low fire in an old stone hearth, wool blankets, a kettle on a hook, Nabi and Baekgu dozing on a woven rug",
+   "audio": "lib/fire_campfire_forest.flac at low level (different from cabin04/aframe11 stove sound), no wind",
+   "research": "12/28: 'snow falling in the forest 8 hours' / cozy cabin snow+fire titles are evergreen winter performers (New Bliss, Council of Bliss)"
+  },
+  {
+   "id": "lighthouse15",
+   "publish_kst": "2027-01-14",
+   "status": "idea",
+   "scene": "keeper's cottage room inside an old lighthouse on a misty evening, light drizzle on a round window looking over a calm grey sea, warm lamp, a mug of tea, Nabi and Baekgu on a window seat",
+   "audio": "lib/rain_forest_night_light.flac (different stretch) - no waves, no wind",
+   "research": "12/28: rain-on-window rooms are the staple of big rain channels; coastal variant keeps the set varied"
+  },
+  {
+   "id": "choga07",
+   "publish_kst": "2027-03-20",
+   "status": "idea",
+   "scene": "Korean countryside thatched-roof (chogajip) house, gentle spring rain, Nabi and Baekgu under the eaves on a straw mat",
+   "audio": "lib/rain_forest_night_light.flac",
+   "note": "spring rain scene: moved to early spring (12/28)"
   }
  ]
 }
