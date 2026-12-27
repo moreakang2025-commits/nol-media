@@ -1,2 +1,2 @@
-ryokan06_idle cozy/img/ryokan06_1.png 720p
-ryokan06_pets cozy/img/ryokan06_1.png 720p
+aframe11_idle cozy/img/aframe11_1.png 720p
+aframe11_pets cozy/img/aframe11_1.png 720p
