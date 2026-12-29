@@ -122,7 +122,7 @@
   {
    "id": "aframe11",
    "publish_kst": "2026-12-29",
-   "status": "scheduled",
+   "status": "published",
    "scene": "glass A-frame cabin in a snowy pine forest at blue hour, snow falling slowly past huge windows, small wood stove glowing, Nabi and Baekgu on a sheepskin by the stove",
    "audio": "lib/fireplace_cabin_soft.flac",
    "research": "12/21: 'snow falling in the forest 8 hours' and 'cozy cabin winter night' titles are evergreen winter performers",
@@ -147,14 +147,16 @@
    },
    "qa": "image 1 of 2 picked (both clean; #1 shows the stove fire more and keeps the animals smaller). Clips 720p: 0 frozen frames, cat stays orange tabby, dog stays white, no extra animals, no morphing during the dog's slow head lift + cat paw stretch (checked frame strips). Biggest in-clip jump 1.1 (below fix_pop threshold, no ghosting). 60 s preview: 0 frozen, animal-area median change 0.18, max 2.4 (no jumps >3), loop seam continuous, snowflakes stay visible at crf 20. Audio fireplace_cabin_soft: -24 LUFS, TP -7.5 dB, wobble 0.38 LU, FAIL none (crackle clicks are the fire itself).",
    "video_id": "ykDyz19XIgA",
-   "qa_status_check": "12/28 ~04:40 KST: uploadStatus uploaded (YouTube still processing 10.2 GB), not rejected, publishAt 2026-12-29T02:00:00Z confirmed"
+   "qa_status_check": "12/28 ~04:40 KST: uploadStatus uploaded (YouTube still processing 10.2 GB), not rejected, publishAt 2026-12-29T02:00:00Z confirmed",
+   "published": "2026-12-29 11:00 KST (confirmed public+processed 12/30 03:25 KST)"
   },
   {
    "id": "library08",
    "publish_kst": "2026-12-31",
-   "status": "idea",
+   "status": "images",
    "scene": "quiet old library at night with rain on tall windows, green desk lamp, Nabi asleep on a book stack and Baekgu under the desk",
-   "audio": "quiet library + very light rain (mix at low level)"
+   "audio": "lib/rain_tile_roof_soft.flac",
+   "note": "12/30: Freesound not reachable from the session -> reuse library soft rain loop (rain on old roof/windows); no library room tone (page turns could be sudden)"
   },
   {
    "id": "beach09",

@@ -3,3 +3,4 @@ run 2026-12-21T02:26Z hanok03 first comment + playlists
 run 2026-12-22T18:32Z cabin04 first comment + comments check
 run 2026-12-24T18:30Z bedroom05 first comment + playlists + comments check
 run 2026-12-27T18:45Z ryokan06 first comment + playlists + comments check
+run 2026-12-29T18:30Z aframe11 first comment + playlists + comments check
