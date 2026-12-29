@@ -1,11 +1,12 @@
 [
  {
-  "video": "ykDyz19XIgA",
-  "request": "public",
+  "video": "iT15GKbVMok",
+  "request": "2026-12-31T02:00:00Z",
   "ok": true,
   "status": {
-   "uploadStatus": "processed",
-   "privacyStatus": "public",
+   "uploadStatus": "uploaded",
+   "privacyStatus": "private",
+   "publishAt": "2026-12-31T02:00:00Z",
    "license": "youtube",
    "embeddable": true,
    "publicStatsViewable": false,
