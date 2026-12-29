@@ -1,4 +1,6 @@
 # 2026-12-28 KST check: aframe11 scheduled 12/29 11:00 KST
 # ykDyz19XIgA 2026-12-29T02:00:00Z (done)
 # 2026-12-30 KST check: aframe11 should be public since 12/29 11:00 KST (status check, keeps public)
-ykDyz19XIgA public
+# ykDyz19XIgA public (done: public+processed)
+# 2026-12-30 KST check: library08 scheduled 12/31 11:00 KST
+iT15GKbVMok 2026-12-31T02:00:00Z
