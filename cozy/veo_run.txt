@@ -1,2 +1,2 @@
-aframe11_idle cozy/img/aframe11_1.png 720p
-aframe11_pets cozy/img/aframe11_1.png 720p
+library08_idle cozy/img/library08_2.png 720p
+library08_pets cozy/img/library08_2.png 720p

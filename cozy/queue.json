@@ -153,10 +153,11 @@
   {
    "id": "library08",
    "publish_kst": "2026-12-31",
-   "status": "images",
+   "status": "clips",
    "scene": "quiet old library at night with rain on tall windows, green desk lamp, Nabi asleep on a book stack and Baekgu under the desk",
    "audio": "lib/rain_tile_roof_soft.flac",
-   "note": "12/30: Freesound not reachable from the session -> reuse library soft rain loop (rain on old roof/windows); no library room tone (page turns could be sudden)"
+   "note": "12/30: Freesound not reachable from the session -> reuse library soft rain loop (rain on old roof/windows); no library room tone (page turns could be sudden). Image 2 of 2 picked (#1 animals larger and a green lamp reflection blob on the window; #2 animals smaller, more calm space).",
+   "image": "cozy/img/library08_2.png"
   },
   {
    "id": "beach09",
