@@ -1,5 +1,5 @@
 {
- "collected": "2026-12-30T14:15:16Z",
+ "collected": "2026-12-31T14:27:57Z",
  "channel": {
   "viewCount": "1251",
   "subscriberCount": "10",
@@ -1607,7 +1607,7 @@
    "published": "2026-12-15T17:30:05Z",
    "privacy": "public",
    "seconds": 141,
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "comments": 0,
    "like_rate": 0.0
@@ -1906,10 +1906,10 @@
     },
     {
      "video": "0Q-C4pmxq0g",
-     "views": 30,
-     "estimatedMinutesWatched": 20,
-     "averageViewDuration": 56,
-     "averageViewPercentage": 53.59,
+     "views": 31,
+     "estimatedMinutesWatched": 21,
+     "averageViewDuration": 55,
+     "averageViewPercentage": 52.05,
      "likes": 2,
      "comments": 0,
      "shares": 0,
@@ -2246,6 +2246,17 @@
      "subscribersGained": 0
     },
     {
+     "video": "kcdZRw2H1nU",
+     "views": 6,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 10,
+     "averageViewPercentage": 8.44,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
      "video": "nRfg24Axpng",
      "views": 6,
      "estimatedMinutesWatched": 1,
@@ -2295,17 +2306,6 @@
      "estimatedMinutesWatched": 0,
      "averageViewDuration": 0,
      "averageViewPercentage": 0,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "subscribersGained": 0
-    },
-    {
-     "video": "kcdZRw2H1nU",
-     "views": 5,
-     "estimatedMinutesWatched": 0,
-     "averageViewDuration": 10,
-     "averageViewPercentage": 8.44,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -3110,6 +3110,12 @@
      "views": 1,
      "estimatedMinutesWatched": 0,
      "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-28",
+     "views": 2,
+     "estimatedMinutesWatched": 0,
+     "subscribersGained": 0
     }
    ]
   },
@@ -3132,7 +3138,7 @@
     },
     {
      "insightTrafficSourceType": "YT_SEARCH",
-     "views": 212,
+     "views": 214,
      "estimatedMinutesWatched": 54
     },
     {
@@ -3187,8 +3193,8 @@
    "rows": [
     {
      "deviceType": "DESKTOP",
-     "views": 165,
-     "estimatedMinutesWatched": 216
+     "views": 166,
+     "estimatedMinutesWatched": 217
     },
     {
      "deviceType": "TV",
@@ -3197,7 +3203,7 @@
     },
     {
      "deviceType": "MOBILE",
-     "views": 1280,
+     "views": 1281,
      "estimatedMinutesWatched": 528
     },
     {
