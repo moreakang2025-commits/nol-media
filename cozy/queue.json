@@ -154,7 +154,7 @@
   {
    "id": "library08",
    "publish_kst": "2026-12-31",
-   "status": "scheduled",
+   "status": "published",
    "scene": "quiet old library at night with rain on tall windows, green desk lamp, Nabi asleep on a book stack and Baekgu under the desk",
    "audio": "lib/rain_tile_roof_soft.flac",
    "note": "12/30: Freesound not reachable from the session -> reuse library soft rain loop (rain on old roof/windows); no library room tone (page turns could be sudden). Image 2 of 2 picked (#1 animals larger and a green lamp reflection blob on the window; #2 animals smaller, more calm space).",
@@ -177,16 +177,25 @@
    "qa": "image 2 of 2 picked. Clips 720p: 0 frozen frames (1 near-still frame in idle, invisible), cat stays orange tabby, dog stays white, no extra animals, no morphing during the dog's slow head lift toward the window and back (raw frame strips). fix_pop on idle smoothed 2 tiny chunk steps (jump 0.8). Pets: fix_pop's blend at frame 192 ghosted the dog's head while it lowers -> pets in no_pop_fix (raw is clean, biggest jump 1.1). 60 s preview: 0 frozen, animal-area median change 0.15, max 2.6 only at crossfade joins (none >3); rain streaks on the window stay visible at crf 20. Audio rain_tile_roof_soft: -24 LUFS, TP -8.5 dB, wobble 1.32 LU, FAIL none (clicks = raindrops).",
    "first_comment": "Thank you for spending this rainy night in the old library with Nabi and Baekgu 📚🌧️ We wanted the quietest room we could imagine for the last night of the year: a green lamp, a warm cup of tea, rows of old books, and soft rain on a tall window. We kept only the gentlest, steadiest part of a real rain recording so you can read, study or sleep without a single loud moment. What are you reading tonight? Tell us where you're listening from 💛",
    "video_id": "iT15GKbVMok",
-   "qa_status_check": "12/30 ~04:50 KST: uploadStatus uploaded (YouTube still processing 7.2 GB), not rejected, publishAt 2026-12-31T02:00:00Z confirmed"
+   "qa_status_check": "12/30 ~04:50 KST: uploadStatus uploaded (YouTube still processing 7.2 GB), not rejected, publishAt 2026-12-31T02:00:00Z confirmed",
+   "published": "2026-12-31 11:00 KST (status check + care run 01-01 03:30 KST)"
   },
   {
    "id": "lodge14",
    "publish_kst": "2027-01-02",
-   "status": "idea",
+   "status": "images",
    "scene": "small stone mountain hut on a snowy winter morning, soft daylight, snow falling gently outside a deep-set window, a low fire in an old stone hearth, wool blankets, a kettle on a hook, Nabi and Baekgu dozing on a woven rug",
    "audio": "lib/fire_campfire_forest.flac at low level (different from cabin04/aframe11 stove sound), no wind",
    "research": "12/28: 'snow falling in the forest 8 hours' / cozy cabin snow+fire titles are evergreen winter performers (New Bliss, Council of Bliss)",
-   "note": "12/30: moved to 01-02 (beach09 has no waves loop yet; snowy daylight hut keeps it different from library08 rain night)"
+   "note": "12/30: moved to 01-02 (beach09 has no waves loop yet; snowy daylight hut keeps it different from library08 rain night)",
+   "cost": {
+    "images": 2,
+    "clips": 0,
+    "clip_resolution": "720p",
+    "clip_seconds": 0,
+    "regenerations": 0,
+    "est_usd": 0
+   }
   },
   {
    "id": "attic10",
