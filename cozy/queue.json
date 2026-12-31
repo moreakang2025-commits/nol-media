@@ -184,19 +184,20 @@
   {
    "id": "lodge14",
    "publish_kst": "2027-01-02",
-   "status": "images",
+   "status": "clips",
    "scene": "small stone mountain hut on a snowy winter morning, soft daylight, snow falling gently outside a deep-set window, a low fire in an old stone hearth, wool blankets, a kettle on a hook, Nabi and Baekgu dozing on a woven rug",
    "audio": "lib/fire_campfire_forest.flac at low level (different from cabin04/aframe11 stove sound), no wind",
    "research": "12/28: 'snow falling in the forest 8 hours' / cozy cabin snow+fire titles are evergreen winter performers (New Bliss, Council of Bliss)",
-   "note": "12/30: moved to 01-02 (beach09 has no waves loop yet; snowy daylight hut keeps it different from library08 rain night)",
+   "note": "12/30: moved to 01-02 (beach09 has no waves loop yet; snowy daylight hut keeps it different from library08 rain night) | 01-01 image: 2 of 2 picked (#1 the dog's back took orange firelight and looked less white; #2 dog clearly white, animals smaller, fire + window both visible)",
    "cost": {
     "images": 2,
-    "clips": 0,
+    "clips": 2,
     "clip_resolution": "720p",
-    "clip_seconds": 0,
+    "clip_seconds": 20,
     "regenerations": 0,
     "est_usd": 0
-   }
+   },
+   "image": "cozy/img/lodge14_2.png"
   },
   {
    "id": "attic10",

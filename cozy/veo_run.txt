@@ -1,2 +1,2 @@
-library08_idle cozy/img/library08_2.png 720p
-library08_pets cozy/img/library08_2.png 720p
+lodge14_idle cozy/img/lodge14_2.png 720p
+lodge14_pets cozy/img/lodge14_2.png 720p
