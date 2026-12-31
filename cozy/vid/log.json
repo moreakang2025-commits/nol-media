@@ -1,12 +1,12 @@
 [
  {
-  "job": "library08_idle",
+  "job": "lodge14_idle",
   "model": "gemini-omni-1.2-flash",
   "lastFrame": true,
   "resolution": "720p"
  },
  {
-  "job": "library08_pets",
+  "job": "lodge14_pets",
   "model": "gemini-omni-1.2-flash",
   "lastFrame": true,
   "resolution": "720p"
