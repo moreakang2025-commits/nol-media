@@ -1,0 +1,1 @@
+{"LUFS": -24.0, "truePeak_dB": -7.7, "loudness_wobble_LU": 0.21576368053800968, "hiss_%>8k": 0.4, "centroid_Hz": 389, "tonal_peaks": 0, "harsh_clicks_per_min": 727.3, "clipped_samples": 0, "dc_offset": 0.00017, "stereo_corr": 0.82, "seam_sample_jump_pctile": 95.0, "seam_env_jump_pctile": 15.8, "FAIL": []}

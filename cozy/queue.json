@@ -184,20 +184,30 @@
   {
    "id": "lodge14",
    "publish_kst": "2027-01-02",
-   "status": "clips",
+   "status": "building",
    "scene": "small stone mountain hut on a snowy winter morning, soft daylight, snow falling gently outside a deep-set window, a low fire in an old stone hearth, wool blankets, a kettle on a hook, Nabi and Baekgu dozing on a woven rug",
-   "audio": "lib/fire_campfire_forest.flac at low level (different from cabin04/aframe11 stove sound), no wind",
+   "audio": "lib/fire_hearth_soft.flac",
    "research": "12/28: 'snow falling in the forest 8 hours' / cozy cabin snow+fire titles are evergreen winter performers (New Bliss, Council of Bliss)",
    "note": "12/30: moved to 01-02 (beach09 has no waves loop yet; snowy daylight hut keeps it different from library08 rain night) | 01-01 image: 2 of 2 picked (#1 the dog's back took orange firelight and looked less white; #2 dog clearly white, animals smaller, fire + window both visible)",
    "cost": {
     "images": 2,
     "clips": 2,
-    "clip_resolution": "720p",
+    "clip_resolution": "720p (lanczos upscale to 1080p, free)",
     "clip_seconds": 20,
     "regenerations": 0,
-    "est_usd": 0
+    "est_usd": 1.4,
+    "note": "Omni 1.2 Flash ~$0.07/s at 720p x 20 s; images ~ few cents"
    },
-   "image": "cozy/img/lodge14_2.png"
+   "image": "cozy/img/lodge14_2.png",
+   "long_job": "lodge14",
+   "publish_at": "2027-01-02T02:00:00Z",
+   "audio_credit": "\"campfire in a forest at night\" by Duophonic (Freesound, CC0) — softened for an indoor hearth: lowpass 7k, gentle compression, limiter, -24 LUFS (new lib/fire_hearth_soft.flac)",
+   "playlists": [
+    "Fireplace & Campfire with Nabi & Baekgu",
+    "Winter & Christmas Cozy Ambience"
+   ],
+   "qa": "image 2 of 2 picked (#1 dog's back looked orange in the firelight). Clips 720p (gemini-omni-1.2-flash, first=last frame): 0 frozen frames, cat stays orange tabby, dog stays white, no extra animals, no morphing during the dog's slow head lift toward the fire and back (ROI frame strips). Idle: fix_pop smoothed 3 tiny chunk steps (jump 2.1 vs median 0.5). Pets: fix_pop's blend at frame 192 ghosted the dog's head -> pets in no_pop_fix (raw is clean). 60 s preview after smooth_roi: 0 frozen, animal-area median change 0.19, one 3.45 step at the head lift itself (checked frame by frame, no ghost). Audio: original campfire loop had truePeak -2.4 dB (over the -3 dB rule) -> made fire_hearth_soft (processed on a 3x loop so the seam stays continuous): -24 LUFS, TP -7.7 dB, wobble 0.22 LU, FAIL none.",
+   "first_comment": "Happy New Year from Nabi and Baekgu ❄️🔥 For the first weekend of the year we wanted a slow, quiet morning: a little stone hut in the mountains, snow drifting past the window, and a small fire warming the kettle. We softened every brighter crackle by hand so the fire stays gentle all day and all night. Is it snowing where you are? Tell us where you're listening from 💛"
   },
   {
    "id": "attic10",
@@ -238,6 +248,23 @@
    "scene": "keeper's cottage room inside an old lighthouse on a misty evening, light drizzle on a round window looking over a calm grey sea, warm lamp, a mug of tea, Nabi and Baekgu on a window seat",
    "audio": "lib/rain_forest_night_light.flac (different stretch) - no waves, no wind",
    "research": "12/28: rain-on-window rooms are the staple of big rain channels; coastal variant keeps the set varied"
+  },
+  {
+   "id": "bakery16",
+   "publish_kst": "2027-01-16",
+   "status": "idea",
+   "scene": "small village bakery before dawn on a snowy morning, closed to customers, warm glow from a brick bread oven, loaves cooling on wooden racks, snow falling softly outside the shop window, Nabi and Baekgu on a flour sack by the oven",
+   "audio": "lib/fire_hearth_soft.flac at low level (oven fire) — no kitchen clatter, no people",
+   "research": "01-01: 'cozy winter morning' + fire/snow rooms remain the strongest seasonal theme on big ambience channels; bakery/shop interiors vary the set"
+  },
+  {
+   "id": "zen17",
+   "publish_kst": "2027-01-19",
+   "status": "idea",
+   "scene": "quiet mountain temple guest room with an open wooden veranda onto a raked zen garden, light misty rain, moss and a small stone basin, Nabi and Baekgu on a cushion on the veranda",
+   "audio": "lib/rain_tile_roof_soft.flac (different stretch) — no bells, no chanting",
+   "research": "01-01: '8 hours zen garden / temple ambience' is a recurring sleep-ambience title; keep it away from ryokan06/hanok03 in the order",
+   "note": "Asian rain scene: never back-to-back with hanok/ryokan-style episodes"
   },
   {
    "id": "choga07",
