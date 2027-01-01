@@ -1,30 +1,30 @@
-# Front Porch Stories — insights (2026-12-31 14:27 UTC)
-Channel: 10 subscribers, 1251 total views. Public FPS videos analysed: 116.
+# Front Porch Stories — insights (2027-01-01 14:54 UTC)
+Channel: 10 subscribers, 1257 total views. Public FPS videos analysed: 116.
 Analytics API (watch time, retention, audience, traffic): ON
 
 ### Long-form vs Shorts
 | group | n | views | views/day | views@48h avg | likes | like rate |
 |---|---|---|---|---|---|---|
-| Shorts | 98 | 1090 | 0.4 | 9.9 | 11 | 1.0% |
+| Shorts | 98 | 1095 | 0.4 | 9.9 | 11 | 1.0% |
 | long-form | 18 | 162 | 0.2 | 5.9 | 8 | 4.9% |
 
 ### Short role (which part of the story)
 | group | n | views | views/day | views@48h avg | likes | like rate |
 |---|---|---|---|---|---|---|
 | Real Story call Short | 24 | 253 | 0.7 | 9.4 | 2 | 0.8% |
-| s1 insult | 18 | 454 | 0.7 | 23.1 | 7 | 1.5% |
-| s4 payoff | 17 | 205 | 0.3 | 12.3 | 1 | 0.5% |
-| standalone Short | 10 | 59 | 0.2 | 3.5 | 1 | 1.7% |
-| s2 plan | 15 | 83 | 0.1 | 4.1 | 0 | 0.0% |
+| s1 insult | 18 | 454 | 0.6 | 23.1 | 7 | 1.5% |
+| s4 payoff | 17 | 205 | 0.2 | 12.3 | 1 | 0.5% |
+| standalone Short | 10 | 62 | 0.2 | 3.5 | 1 | 1.6% |
+| s2 plan | 15 | 85 | 0.1 | 4.1 | 0 | 0.0% |
 | s3 hidden card | 14 | 36 | 0.1 | 2.0 | 0 | 0.0% |
 
 ### Shorts publish time (ET)
 | group | n | views | views/day | views@48h avg | likes | like rate |
 |---|---|---|---|---|---|---|
 | 20:30 ET | 30 | 506 | 0.7 | 16.2 | 4 | 0.8% |
-| 18:30 ET | 25 | 314 | 0.3 | 10.2 | 3 | 1.0% |
-| 12:30 ET | 28 | 234 | 0.3 | 7.2 | 4 | 1.7% |
-| 15:30 ET | 15 | 36 | 0.1 | 2.1 | 0 | 0.0% |
+| 18:30 ET | 25 | 317 | 0.3 | 10.2 | 3 | 0.9% |
+| 12:30 ET | 28 | 234 | 0.2 | 7.2 | 4 | 1.7% |
+| 15:30 ET | 15 | 38 | 0.1 | 2.1 | 0 | 0.0% |
 
 ### Theme lane (long-form)
 | group | n | views | views/day | views@48h avg | likes | like rate |
@@ -39,13 +39,13 @@ Analytics API (watch time, retention, audience, traffic): ON
 ### Theme lane (Shorts)
 | group | n | views | views/day | views@48h avg | likes | like rate |
 |---|---|---|---|---|---|---|
-| funny (news) | 8 | 174 | 1.6 | 19.6 | 2 | 1.1% |
-| funny | 1 | 15 | 0.8 | 14.0 | 0 | 0.0% |
+| funny (news) | 8 | 174 | 1.5 | 19.6 | 2 | 1.1% |
+| funny | 1 | 15 | 0.7 | 14.0 | 0 | 0.0% |
 | tense/moving | 1 | 15 | 0.7 | 15.0 | 0 | 0.0% |
-| tense (K-call adaptation, premise + quoted comments) | 1 | 7 | 0.6 | 7.0 | 0 | 0.0% |
 | C | 14 | 284 | 0.6 | 19.9 | 2 | 0.7% |
+| tense (K-call adaptation, premise + quoted comments) | 1 | 7 | 0.5 | 7.0 | 0 | 0.0% |
 | K-call adaptation (warm/funny, premise + quoted comments) | 1 | 5 | 0.4 | 5.0 | 0 | 0.0% |
-| A | 24 | 372 | 0.3 | 13.3 | 2 | 0.5% |
+| A | 24 | 377 | 0.3 | 13.3 | 2 | 0.5% |
 | B | 11 | 132 | 0.3 | 11.1 | 5 | 3.8% |
 | funny (K-call adaptation) | 3 | 15 | 0.3 | 4.7 | 0 | 0.0% |
 | tense/moving (news) | 3 | 11 | 0.2 | 2.3 | 0 | 0.0% |
@@ -61,22 +61,22 @@ Analytics API (watch time, retention, audience, traffic): ON
 ### Weekday (all)
 | group | n | views | views/day | views@48h avg | likes | like rate |
 |---|---|---|---|---|---|---|
-| Fri | 15 | 375 | 0.9 | 24.2 | 6 | 1.6% |
+| Fri | 15 | 375 | 0.8 | 24.2 | 6 | 1.6% |
 | Thu | 15 | 221 | 0.4 | 11.9 | 3 | 1.4% |
-| Sat | 17 | 126 | 0.4 | 6.7 | 0 | 0.0% |
+| Sat | 17 | 126 | 0.3 | 6.7 | 0 | 0.0% |
 | Tue | 22 | 289 | 0.3 | 10.5 | 4 | 1.4% |
 | Mon | 14 | 77 | 0.2 | 4.6 | 2 | 2.6% |
-| Wed | 17 | 126 | 0.2 | 5.5 | 3 | 2.4% |
-| Sun | 16 | 38 | 0.1 | 2.3 | 1 | 2.6% |
+| Wed | 17 | 128 | 0.2 | 5.5 | 3 | 2.3% |
+| Sun | 16 | 41 | 0.1 | 2.3 | 1 | 2.4% |
 
 ### Top 5 videos by views/day
 | ep | kind | slot | views | views/day | likes | title |
 |---|---|---|---|---|---|---|
-| rs020_dad_red_light_911 | rsrs | 20:30 ET | 62 | 4.9 | 0 | Little Boy Called 911 On His Dad For Running A Red Light |
-| ep11 | s1 | 18:30 ET | 182 | 4.5 | 2 | My Niece Said Fire The Homeless Kid Or Else #Shorts |
-| ep17 | s1 | 20:30 ET | 56 | 2.2 | 0 | My Son Said The Homeless Kid Is Casing My House #Shorts |
-| ep03 | s4 | 20:30 ET | 96 | 2.0 | 0 | I Took The Microphone At Our 50th Anniversary #Shorts |
-| rs012_ice_cream_911 | rsrs | 20:30 ET | 31 | 1.9 | 2 | 4-Year-Old Calls 911: "Come And Get My Mommy" |
+| rs020_dad_red_light_911 | rsrs | 20:30 ET | 62 | 4.6 | 0 | Little Boy Called 911 On His Dad For Running A Red Light |
+| ep11 | s1 | 18:30 ET | 182 | 4.4 | 2 | My Niece Said Fire The Homeless Kid Or Else #Shorts |
+| ep17 | s1 | 20:30 ET | 56 | 2.1 | 0 | My Son Said The Homeless Kid Is Casing My House #Shorts |
+| ep03 | s4 | 20:30 ET | 96 | 1.9 | 0 | I Took The Microphone At Our 50th Anniversary #Shorts |
+| rs012_ice_cream_911 | rsrs | 20:30 ET | 31 | 1.8 | 2 | 4-Year-Old Calls 911: "Come And Get My Mommy" |
 
 ### Watch time (Analytics API)
 | video | views | avg view % | avg seconds | subs gained |
@@ -117,7 +117,7 @@ Analytics API (watch time, retention, audience, traffic): ON
 },
 {
 "insightTrafficSourceType": "YT_SEARCH",
-"views": 214,
+"views": 217,
 "estimatedMinutesWatched": 54
 },
 {
@@ -164,12 +164,12 @@ Analytics API (watch time, retention, audience, traffic): ON
 [
 {
 "deviceType": "DESKTOP",
-"views": 166,
+"views": 167,
 "estimatedMinutesWatched": 217
 },
 {
 "deviceType": "TV",
-"views": 106,
+"views": 108,
 "estimatedMinutesWatched": 216
 },
 {

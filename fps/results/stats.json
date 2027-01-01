@@ -1,7 +1,7 @@
 {
- "collected": "2026-12-31T14:27:57Z",
+ "collected": "2027-01-01T14:54:56Z",
  "channel": {
-  "viewCount": "1251",
+  "viewCount": "1257",
   "subscriberCount": "10",
   "hiddenSubscriberCount": false,
   "videoCount": "116"
@@ -107,7 +107,7 @@
    "published": "2026-11-11T20:30:10Z",
    "privacy": "public",
    "seconds": 46,
-   "views": 13,
+   "views": 15,
    "likes": 0,
    "comments": 0,
    "like_rate": 0.0
@@ -1382,10 +1382,10 @@
    "published": "2026-12-06T23:30:06Z",
    "privacy": "public",
    "seconds": 66,
-   "views": 7,
+   "views": 10,
    "likes": 1,
    "comments": 0,
-   "like_rate": 0.1429
+   "like_rate": 0.1
   },
   {
    "id": "66_rQVhPSno",
@@ -2103,6 +2103,17 @@
      "subscribersGained": 0
     },
     {
+     "video": "66_rQVhPSno",
+     "views": 8,
+     "estimatedMinutesWatched": 2,
+     "averageViewDuration": 31,
+     "averageViewPercentage": 48.82,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
      "video": "Axk7S-FSaxo",
      "views": 8,
      "estimatedMinutesWatched": 15,
@@ -2235,17 +2246,6 @@
      "subscribersGained": 0
     },
     {
-     "video": "66_rQVhPSno",
-     "views": 6,
-     "estimatedMinutesWatched": 2,
-     "averageViewDuration": 39,
-     "averageViewPercentage": 60.43999999999999,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "subscribersGained": 0
-    },
-    {
      "video": "kcdZRw2H1nU",
      "views": 6,
      "estimatedMinutesWatched": 0,
@@ -2262,6 +2262,17 @@
      "estimatedMinutesWatched": 1,
      "averageViewDuration": 17,
      "averageViewPercentage": 31.91,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "5VlTJS-VQNI",
+     "views": 5,
+     "estimatedMinutesWatched": 1,
+     "averageViewDuration": 20,
+     "averageViewPercentage": 13.66,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -2339,17 +2350,6 @@
      "estimatedMinutesWatched": 1,
      "averageViewDuration": 19,
      "averageViewPercentage": 43.22,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "subscribersGained": 0
-    },
-    {
-     "video": "5VlTJS-VQNI",
-     "views": 4,
-     "estimatedMinutesWatched": 1,
-     "averageViewDuration": 20,
-     "averageViewPercentage": 13.66,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -3116,6 +3116,12 @@
      "views": 2,
      "estimatedMinutesWatched": 0,
      "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-29",
+     "views": 3,
+     "estimatedMinutesWatched": 0,
+     "subscribersGained": 0
     }
    ]
   },
@@ -3138,7 +3144,7 @@
     },
     {
      "insightTrafficSourceType": "YT_SEARCH",
-     "views": 214,
+     "views": 217,
      "estimatedMinutesWatched": 54
     },
     {
@@ -3193,12 +3199,12 @@
    "rows": [
     {
      "deviceType": "DESKTOP",
-     "views": 166,
+     "views": 167,
      "estimatedMinutesWatched": 217
     },
     {
      "deviceType": "TV",
-     "views": 106,
+     "views": 108,
      "estimatedMinutesWatched": 216
     },
     {
