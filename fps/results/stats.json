@@ -1,7 +1,7 @@
 {
- "collected": "2027-01-01T14:54:56Z",
+ "collected": "2027-01-02T13:37:53Z",
  "channel": {
-  "viewCount": "1257",
+  "viewCount": "1259",
   "subscriberCount": "10",
   "hiddenSubscriberCount": false,
   "videoCount": "116"
@@ -362,7 +362,7 @@
    "published": "2026-11-15T01:30:16Z",
    "privacy": "public",
    "seconds": 43,
-   "views": 7,
+   "views": 8,
    "likes": 0,
    "comments": 0,
    "like_rate": 0.0
@@ -797,10 +797,10 @@
    "published": "2026-11-20T17:30:12Z",
    "privacy": "public",
    "seconds": 54,
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0,
-   "like_rate": null
+   "like_rate": 0.0
   },
   {
    "id": "4I4O7yLhGLg",
@@ -1652,7 +1652,7 @@
    "published": "2026-12-17T01:30:00Z",
    "privacy": "public",
    "seconds": 108,
-   "views": 7,
+   "views": 8,
    "likes": 0,
    "comments": 0,
    "like_rate": 0.0
@@ -2499,6 +2499,17 @@
      "subscribersGained": 0
     },
     {
+     "video": "F4mcyTN3KXs",
+     "views": 2,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 3,
+     "averageViewPercentage": 2.77,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
      "video": "G0nvYL69B9c",
      "views": 2,
      "estimatedMinutesWatched": 0,
@@ -2625,17 +2636,6 @@
      "estimatedMinutesWatched": 0,
      "averageViewDuration": 4,
      "averageViewPercentage": 9.07,
-     "likes": 0,
-     "comments": 0,
-     "shares": 0,
-     "subscribersGained": 0
-    },
-    {
-     "video": "F4mcyTN3KXs",
-     "views": 1,
-     "estimatedMinutesWatched": 0,
-     "averageViewDuration": 0,
-     "averageViewPercentage": 0,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -3122,6 +3122,12 @@
      "views": 3,
      "estimatedMinutesWatched": 0,
      "subscribersGained": 0
+    },
+    {
+     "day": "2026-12-30",
+     "views": 1,
+     "estimatedMinutesWatched": 0,
+     "subscribersGained": 0
     }
    ]
   },
@@ -3144,7 +3150,7 @@
     },
     {
      "insightTrafficSourceType": "YT_SEARCH",
-     "views": 217,
+     "views": 218,
      "estimatedMinutesWatched": 54
     },
     {
@@ -3209,7 +3215,7 @@
     },
     {
      "deviceType": "MOBILE",
-     "views": 1281,
+     "views": 1282,
      "estimatedMinutesWatched": 528
     },
     {
